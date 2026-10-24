@@ -36,7 +36,7 @@ A theme sets, on **every floor**: the floor colour and pattern, the wall pattern
 
 ## Furniture sets
 
-**Buy → Furniture Sets** places a ready-made group in the middle of the room, as one undo step:
+**Buy → Furniture Sets** places a ready-made group, as one undo step. It goes to the free spot nearest the middle of the room: every piece is checked against the furniture already on the floor, the interior walls, the stairwells and the porch, so a set never lands on top of your sofa.
 
 | Set | Contents |
 | --- | --- |
@@ -46,7 +46,7 @@ A theme sets, on **every floor**: the floor colour and pattern, the wall pattern
 | Kitchen Line | Fridge, stove, counter and sink in a row |
 | Lounge Set | Sofa, coffee table, TV stand and a plant |
 
-In a small room the set is squeezed in, keeping its pieces off the walls. A set that can't fit without its pieces overlapping is greyed out with "Room too small".
+In a small room the set is squeezed in, keeping its pieces off the walls. A set that can't fit the room at all is greyed out with "Room too small". If the room is big enough but too full, nothing is placed and a notice says, for example, "No free spot for the Lounge Set — make some room first." Under the [[hard budget|Budget]], a set you can't afford is refused with an "Over budget" notice.
 
 ### Your own sets
 
@@ -58,9 +58,10 @@ A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and wi
 
 ## Surprise me
 
-**Surprise me** (the sparkle button in the mode panel, or **Manage → Layout actions → 🎁 Surprise me**) replaces everything on the active floor with a room-appropriate furniture set plus a few random pieces of decor. Pictures and mirrors are hung on the walls, facing into the room.
+**Surprise me** (the sparkle button in the mode panel, or **Manage → Layout actions → 🎁 Surprise me**) refurnishes the active floor with a room-appropriate furniture set plus a few random pieces of decor. Pictures and mirrors are hung on the walls, facing into the room.
 
-- If the floor has items, it asks "Replace everything on this floor with a surprise layout?" first.
-- It keeps the door of a recessed entrance.
-- It only spends what's left of the $25,000 budget after the other floors.
+- It keeps the structure and the garden: **doors, windows, cameras, stairs and outdoor items** stay where they are, including the door of a recessed entrance. Only the furniture and decor are replaced.
+- The new furniture is fitted around what stays, clear of the stairwells, the porch and the interior walls, and no picture is hung across the porch opening.
+- If the floor has furniture to replace, it asks "Replace the furniture on this floor with a surprise layout?" first.
+- It only spends what's left of the $25,000 budget after the other floors and what it keeps (and, under the [[hard budget|Budget]], after what selling back has lost).
 - Press it again for a different result; Undo brings back what was there.

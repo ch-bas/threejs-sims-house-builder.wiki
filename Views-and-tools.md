@@ -140,6 +140,8 @@ On a touch screen, round **Orbit**, **Pan**, **In**, **Out** and **Fit** buttons
 
 **Enable sounds** in the mode panel turns on short sound effects, made by the browser on the spot (nothing is downloaded): a click when you place an item, one for removing, one for rotating, and a chime when you unlock an achievement. Sounds are off when the editor opens.
 
+Every action plays its sound once, however many items it touches: rotating, duplicating or deleting a whole selection is one cue, not one per item. When the editor declines something, a short low **refused** sound plays instead, so it isn't silent: turning a locked item, a purchase over the [[hard budget|Budget]], a furniture set with no free spot, or a new item on a floor that already holds as many items as it can.
+
 ## The `?debug` overlay
 
 Add `?debug` to the address (`https://ch-bas.github.io/threejs-sims-house-builder/?debug`) to show the renderer's live counters in a corner: draw calls and triangles in the last frame, geometries, textures and shader programs in memory, and frames drawn. The frame count stands still while nothing moves, because the editor only redraws when something changes. It's meant for performance bug reports.

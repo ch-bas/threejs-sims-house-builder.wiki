@@ -38,7 +38,7 @@ Stairs are items in the **Structure** category (DESIGN mode → **Openings**):
 
 Place stairs on the **lower** of the two floors they connect. They climb exactly to the storey above, whatever its height.
 
-In the size panel (Style tab, with the stairs selected) you can switch a stair between **Straight** and **Winder** and set the **up-flight lead-in** (how many steps before the turn). A stair too shallow for its winder fan is laid out straight instead of producing odd treads.
+In the item editor beside the selected stairs, and in the size panel (Style tab), you can switch a stair between **Straight** and **Winder** and set the **up-flight lead-in** (how many steps before the turn). A stair too shallow for its winder fan is laid out straight instead of producing odd treads.
 
 ### Stairwells
 

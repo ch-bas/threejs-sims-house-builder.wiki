@@ -1,6 +1,6 @@
 # Three.js Sims-like House Builder
 
-A house builder that runs entirely in your browser. Lay out a lot, raise walls, add floors and a roof, furnish every room from a catalogue of 69 items, then walk through it in first person or export the plan for print and CAD.
+A house builder that runs entirely in your browser. Lay out a lot, raise walls, add floors and a roof, furnish every room from a catalogue of 69 items, then walk through it in first person, upstairs and out into the street, or export the plan for print and CAD.
 
 There is no account and no server: your house is saved in your browser, and you share it by sending a link.
 
@@ -20,14 +20,14 @@ There is no account and no server: your house is saved in your browser, and you 
 4. [[Roof and dormers|Roof-and-dormers]] — flat, gable and hipped roofs, and dormer windows.
 5. [[Site and neighbours|Site-and-neighbours]] — sloped ground, neighbours, the street, pavement and a recessed porch.
 6. [[Tracing a floor plan|Tracing-a-floor-plan]] — build over a drawing of a real house.
-7. [[Furnishing|Furnishing]] — moving, locking, grouping and copying items, the budget. The [[Catalogue|Catalogue]] lists every item.
+7. [[Furnishing|Furnishing]] — placing, moving, locking, grouping and copying items. The [[Catalogue|Catalogue]] lists every item, and [[Budget|Budget]] covers the budget and the optional hard budget.
 8. [[Templates, themes and sets|Templates-themes-and-sets]] — ready-made houses, colour themes, furniture sets, Surprise me.
 9. [[Floors and stairs|Floors-and-stairs]] — more storeys and the stairs between them.
 10. [[Lighting, weather and time of day|Lighting-weather-and-time]] — the sun, night lamps, rain and snow.
 11. [[Wi-Fi and security planning|Wi-Fi-and-security-planning]] — access point coverage and CCTV vision cones.
 12. [[Views and tools|Views-and-tools]] — the camera, the distance tool, labels, the heatmap, the minimap.
 13. [[The 2D plan|The-2D-plan]] — a top-down plan you can edit.
-14. [[Walkthrough|Walkthrough]] — walk around inside with the keyboard and mouse.
+14. [[Walkthrough|Walkthrough]] — walk the house, climb the stairs, sit down and step outside, with the keyboard and mouse or by touch.
 15. [[Phones and tablets|Phones-and-tablets]] — the touch layout.
 16. [[Achievements and statistics|Achievements-and-statistics]] — the 15 achievements and the numbers behind your house.
 17. [[Saving, sharing and history|Saving-sharing-and-history]] — autosave, the library, share links and restore points.
@@ -48,4 +48,4 @@ The app is a Next.js 15 static export with React 18 and raw Three.js (no react-t
 - [[Development and testing|Development-and-testing]] — commands, CI, checking changes in a browser.
 - [[Releasing|Releasing]] — version bump, changelog, GitHub release, Pages deploy.
 
-The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.20.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.
+The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.21.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.

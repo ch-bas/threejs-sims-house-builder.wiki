@@ -9,7 +9,7 @@ Anything that brings layout data in from outside (the autosave, a JSON import, t
 `parseStoredLayout`:
 
 - upgrades legacy single-floor saves into a one-floor building, and accepts retired fields so old saves still load;
-- **repairs rather than rejects**: names, ids and colours are trimmed, far-away items are pulled in, over-full floors are cut down to the caps (`MAX_ITEMS_PER_FLOOR`, `MAX_INTERIOR_WALLS_PER_FLOOR`, `MAX_ROOM_DIMENSION`), always keeping the porch door and wall, and duplicate ids are fixed;
+- **repairs rather than rejects**: names, ids and colours are trimmed, far-away items are pulled in, over-full floors are cut down to the caps (`MAX_ITEMS_PER_FLOOR`, `MAX_INTERIOR_WALLS_PER_FLOOR`, `MAX_ROOM_DIMENSION`), always keeping the porch door and wall, duplicate ids are fixed, and the optional hard-budget field (`layout.budget`) is repaired by `repairHardBudget` in `lib/budget.ts`, with a write-off that isn't a sane amount clamped;
 - returns `null` only for data that isn't a house at all.
 
 Size is checked before parsing: a share hash longer than 64 KB is refused before a byte is inflated (`MAX_SHARE_HASH_LENGTH` in `lib/share.ts`; links the app makes stay under 12,000 characters), and a JSON file over 8 MB is refused before it's read (`MAX_LAYOUT_JSON_BYTES`).

@@ -37,6 +37,17 @@ Deleting a selected interior wall removes it; deleting a selected outside wall h
 | Position it | Arrow keys (Shift for 1 m), R to rotate |
 | Confirm / cancel | Enter / Esc |
 
+## With the placement preview
+
+After you click a catalogue tile, a see-through copy follows the mouse (see [[Furnishing|Furnishing]]):
+
+| Action | Keys |
+| --- | --- |
+| Place it | Click, or Enter |
+| Place it and keep another in hand | Shift+click, or Shift+Enter |
+| Turn it 90° / the other way | R / Shift+R |
+| Put it back without placing | Esc |
+
 ## View
 
 | Action | Key |
@@ -67,10 +78,13 @@ The 3D camera cones have no key: use the camera-cones button in the mode panel. 
 | Walk | W A S D or arrow keys |
 | Sprint | Hold Shift |
 | Look around | Move the mouse (after clicking the view) |
+| Sit down on the seat in reach / stand up | E |
+| Floor up / floor down (lands you at the stairs) | PgUp / PgDn |
+| One hour earlier / later | [ / ] |
 | Release the mouse pointer | Esc |
 | Leave the walkthrough | Esc again |
 
-While you walk, the single-key shortcuts above are switched off so walking forward doesn't toggle anything. Undo and redo still work.
+While you walk, the other single-key shortcuts above, and copy, paste and duplicate, are switched off so walking forward doesn't toggle anything. Undo and redo still work. See [[Walkthrough|Walkthrough]].
 
 ## While dragging
 

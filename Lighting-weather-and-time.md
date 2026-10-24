@@ -10,7 +10,7 @@ These are view settings, like the camera: they aren't saved with the house or pu
 
 - **The slider** runs from 00:00 to 24:00 in quarter-hour steps. The clock in the panel's title shows the time.
 - **Presets**: **Dawn** (06:00), **Noon** (12:00), **Dusk** (18:00) and **Night** (22:00).
-- **[** and **]** move the clock back or forward an hour, wrapping round midnight. They work during a drag, but not in the walkthrough.
+- **[** and **]** move the clock back or forward an hour, wrapping round midnight. They work during a drag and while you walk through the house.
 - **▶ Speed up time** runs the clock at an hour per second, so a whole day takes 24 seconds. Press **⏸ Stop time** to stop it where it is. The same switch is the fast-forward button in the mode panel ("Speed up time").
 
 ## What changes through the day

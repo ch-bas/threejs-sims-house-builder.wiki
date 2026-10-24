@@ -17,6 +17,9 @@ Yes, if you clear the site's data or cookies. Export anything you want to keep a
 **Why don't the neighbours, the roof or the slope show on the plan?**
 They're 3D only. The 2D plan and the plan exports draw floors: walls, openings, items, stairs, zones and coverage. See [[Site and neighbours|Site-and-neighbours]] and [[Roof and dormers|Roof-and-dormers]].
 
+**How do I walk upstairs or out into the garden?**
+In EXPLORE, walk onto the stairs to climb them, or press PgUp and PgDn. Walk through any outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+
 **My achievements are gone.**
 Achievements are kept in the browser, not in the house, so a different browser or cleared site data starts them again. See [[Achievements and statistics|Achievements-and-statistics]].
 
@@ -36,6 +39,15 @@ Garden items only go on the ground floor. Their tiles say so on upper floors.
 
 **A purchase asks whether to go over budget.**
 The house has a $25,000 budget. You can go over it; the app just checks first.
+
+**Some catalogue tiles are greyed out and say "Over budget".**
+The [[hard budget|Budget]] is on for this house, and those items cost more than you have left. Demolish something to get 80 % of its price back, or switch the hard budget off under the money readout in the mode panel.
+
+**I loaded a template but got no achievements.**
+That's on purpose: loading a house, whether a template, a saved or shared house, a restore point or an import, unlocks nothing. Achievements come from what you build. See [[Achievements and statistics|Achievements-and-statistics]].
+
+**A furniture set says "No free spot".**
+The room is too full for the set anywhere. Move or remove some furniture and try again.
 
 **Loading a template asked me to confirm.**
 Anything that replaces the whole house asks first when the house on screen has work in it. Undo brings your house back either way, and a restore point is taken before the change.
@@ -89,7 +101,7 @@ Add `?debug` to the address, for example `https://ch-bas.github.io/threejs-sims-
 
 - The building is one rectangular footprint (2–20 m a side in Room Settings) with up to four floors. Rooms are made with interior walls inside it.
 - Interior walls are just wall segments: the app doesn't detect rooms from walls that enclose a space. Zones are drawn separately.
-- The walkthrough needs a mouse and keyboard, and a click on the view to start looking around. It doesn't climb stairs.
+- On a desktop, the walkthrough needs a click on the view to start looking around (pointer lock). Neighbours' houses are scenery you walk round, not into.
 - A large floor-plan image can fill the browser's storage on its own.
 - The 2D plan and the exports show floors only: the roof, dormers, the slope of the site and the neighbours are 3D only.
 - Undo history doesn't survive a page reload; restore points do.

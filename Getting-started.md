@@ -15,7 +15,7 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 | Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: **Up**, **Cut** or **Down**. |
 | Bottom left | **Build Tools**: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
 | Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |
-| Bottom right | The **mode panel**: furniture value, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
+| Bottom right | The **mode panel**: furniture value with the **Hard budget** switch under it, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
 
 ### Modes
 
@@ -48,7 +48,7 @@ The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides
 ## Your first room
 
 1. Open **Build → Room Settings** and give the house a name, a width and a depth (2–20 m each). Typed sizes apply when you press Enter or leave the field.
-2. Press **FURNISH**, pick a category in Build Tools, and drag a tile from the catalogue strip onto the lot. It lands where you let go. Clicking a tile instead drops the item in the middle of the room.
+2. Press **FURNISH**, pick a category in Build Tools, and drag a tile from the catalogue strip onto the lot. It lands where you let go. Or click a tile to pick the item up: a see-through copy follows the mouse, and a second click on the lot places it.
 3. Click the item to select it. A small editor opens beside it with Rotate, Mirror, Lock/Unlock, Copy and Centre, size sliders, a colour picker and **Demolish**.
 4. New items are **locked** so you can't knock them by accident. Press **Unlock** in the editor, then drag the item or nudge it with the arrow keys. It locks again when you let go.
 5. Made a mistake? **Ctrl+Z** undoes it (**Ctrl+Shift+Z** or **Ctrl+Y** redoes). Undo covers every change, including loading a template.

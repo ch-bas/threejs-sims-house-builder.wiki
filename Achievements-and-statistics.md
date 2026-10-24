@@ -8,6 +8,8 @@ The chips at the top centre show **Items**, **Floors**, **Room** (width × depth
 
 Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, so you can go over it, but a purchase that would take you over asks first. **Surprise me** only spends what's left. People and pets are free. The door of a recessed entrance isn't counted.
 
+With the **hard budget** switched on, the mode panel shows **Funds Left** instead, you can't buy past the budget, and selling back loses 20 % of the price. See [[Budget|Budget]].
+
 ## Statistics
 
 **Manage → 📊 Statistics** covers the whole building:
@@ -18,9 +20,9 @@ Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, 
 | **Floors** | The number of storeys. |
 | **Floor area** | Width × depth of one floor. |
 | **Total area** | Floor area × number of floors. |
-| **Furniture footprint** | The floor space the indoor items cover, in m² and as a share of the total area, with a **Coverage** bar that turns amber over 70 %. Garden items aren't counted. |
+| **Furniture footprint** | The floor space the indoor items cover, in m² and as a share of the total area, with a **Coverage** bar that turns amber over 70 %. Only what stands on the floor counts: garden items, doors, windows, cameras, hung decor (pictures, mirrors, wall shelves, clocks, curtains and pendant lights) and items standing on a table or another surface are left out. A plant or a lamp on the bare floor still counts. |
 | **Collisions** | Shown only when items on the active floor overlap something, with the count. |
-| **Total cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. |
+| **Total cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. Under the hard budget it includes what selling back has lost. |
 | **By category** | How many items of each category (Seating, Tables and so on). |
 | **By zone** | For each zone on each floor: item count, cost and area. Only when you've drawn zones; see [[Rooms and zones|Rooms-and-zones]]. |
 | **By floor** | Each floor's item count and cost. Only for houses with more than one floor. |
@@ -29,7 +31,7 @@ Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, 
 
 ## Achievements
 
-**Manage → 🏆 Achievements** shows how many you've unlocked out of 15, a progress bar and the full list. Unlocked ones show their icon; locked ones are greyed out with a 🔒. When you earn one, a toast pops up (with a chime if sounds are on).
+**Manage → 🏆 Achievements** shows how many you've unlocked out of 15, a progress bar and the full list. Unlocked ones show their icon; locked ones are greyed out with a 🔒. When you earn one, a toast pops up (with a chime if sounds are on). On a desktop it appears just above the mode panel, without covering the mode buttons. Several earned at once show one at a time, each for its own few seconds.
 
 | Achievement | How to earn it |
 | --- | --- |
@@ -53,8 +55,9 @@ Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, 
 
 Good to know:
 
-- Achievements belong to your **browser**, not to a house. Once unlocked, one stays unlocked even if you delete the items or load another house.
+- Achievements are **earned by building**. Loading a house unlocks nothing: not the house the editor opens with, a template, a saved layout, a share link, a restore point, a JSON import, a house adopted from another tab, or an undo or redo step. That holds after a reload too.
+- Adding to a loaded house still earns what you add. An edit earns an achievement when it newly meets the goal, or when it raises that goal's own count: if a template already has a Wi-Fi access point, loading it doesn't give you Wi-Fi Everywhere, but placing another access point does.
+- Achievements belong to your **browser**, not to a house. Once unlocked, one stays unlocked even if you delete the items or load another house. Several tabs share the same list.
 - They're checked against the whole building on every change.
-- Opening the editor with a saved house or a share link unlocks whatever that house already qualifies for, quietly, without a burst of toasts. The next one you earn by editing does show a toast.
 - The recessed entrance's door and back wall don't count toward Door Installer or Wall Whisperer.
 - Clearing the site's data in the browser resets them.

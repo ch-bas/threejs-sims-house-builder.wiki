@@ -10,6 +10,7 @@
 - [[Tracing a floor plan|Tracing-a-floor-plan]]
 - [[Furnishing|Furnishing]]
 - [[Catalogue|Catalogue]]
+- [[Budget|Budget]]
 - [[Templates, themes and sets|Templates-themes-and-sets]]
 - [[Floors and stairs|Floors-and-stairs]]
 - [[Lighting, weather and time of day|Lighting-weather-and-time]]

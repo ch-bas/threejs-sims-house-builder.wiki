@@ -11,15 +11,36 @@ There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen,
 
 ## Placing an item
 
-- **Drag** a tile onto the lot, in 3D or on the 2D plan. The item lands where you let go.
-- **Click** (or tap) a tile to drop the item in the middle of the room. Garden items drop just outside the back (south) wall instead.
-- **Keyboard**: Tab to a tile and press **Enter**. The item appears in the middle of the room; move it with the arrow keys, turn it with **R**, then **Enter** to confirm or **Esc** to cancel. A hint chip shows the keys while you place.
+There are three ways to put an item down, in 3D or on the [[2D plan|The-2D-plan]].
 
-Doors, windows and wall cameras snap to the nearest wall. Garden items can only go on the ground floor; on an upper floor their tiles say why they're unavailable.
+### The placement preview
+
+**Click** (or tap) a catalogue tile to pick the item up. A see-through copy of it appears in the middle of the view and follows the mouse, or your finger on a touch screen; on the 2D plan it's a dashed outline of its footprint.
+
+- It's tinted **cyan** where it fits and **red** where it would collide with something (see Collisions below). You can still place it on red; it then shows as colliding, like any other item.
+- Doors, windows and wall cameras snap to the nearest wall as you move, and turn to face along it.
+- **Click** or **tap** the view to place it. The new item is selected.
+- **Shift+click** places it and keeps another copy in hand, so you can lay out a row of chairs without going back to the catalogue.
+- **R** turns it by 90° before you place it (**Shift+R** turns it the other way). **Enter** places it where it is.
+- **Esc**, or **Cancel** on the hint chip at the top, puts it back without placing anything.
+
+A hint chip under the header stats says what to do: "Sofa: click to place · Shift+click for another · R rotate · Esc cancel", or "Tap to place the Sofa" on a touch screen. Right and middle drags still orbit and pan the camera while you hold an item; on a touch screen a second finger cancels the tap, so a pinch places nothing. Releasing over a panel keeps the item in hand. Switching between 3D and the plan, or to another floor, keeps it in hand; switching mode, or turning on the wall tool, the distance tool or zone drawing, puts it back.
+
+Nothing is added until you place it, so the placement is a single undo step and a cancel leaves no trace.
+
+### Drag and drop
+
+**Drag** a tile onto the lot. The item lands where you let go.
+
+### From the keyboard
+
+Tab to a tile and press **Enter**. The item appears in the middle of the room; move it with the arrow keys, turn it with **R**, then **Enter** to confirm or **Esc** to cancel. A hint chip shows the keys while you place.
+
+Doors, windows and wall cameras snap to the nearest wall whichever way you place them. Garden items can only go on the ground floor; on an upper floor their tiles say why they're unavailable.
 
 ### The budget
 
-The house has a $25,000 budget. The header shows the running cost, and a purchase that would take you over it asks before going ahead (it's a sandbox, so you can say yes). **Surprise me** only spends what the building has left.
+The house has a $25,000 budget. The header shows the running cost. Normally the budget only advises: a purchase that would take you over it asks before going ahead, and you can say yes. Switch on the **hard budget** to play it as a game instead: you can't buy what you can't afford, and Demolish sells things back at 80 %. See [[Budget|Budget]].
 
 ## Selecting
 
@@ -33,9 +54,9 @@ Selecting an item opens a small editor beside it (a bottom sheet on a phone):
 
 - **Rotate** (90°; a wall camera on a flush mount turns 180°), **Mirror**, **Lock / Unlock**, **Copy** (duplicates it) and **Centre** (moves it to the middle of the room; not for wall-mounted items).
 - **W / D / H** size sliders.
-- Item-specific controls: sofa shape (**Std**, **L** or **U**), and for security cameras the mount (flush or **Stand-off bracket**), **Range** and **FOV**.
+- Item-specific controls: sofa shape (**Std**, **L** or **U**); for stairs a **Straight / Winder** switch and the **Lead-in** (steps before the turn); for windows the **Sill** height; and for security cameras the mount (flush or **Stand-off bracket**), **Range** and **FOV**.
 - **Colour**: a swatch row plus a custom colour. Colours you use are remembered in a recent strip.
-- **Demolish** removes the item.
+- **Demolish** removes the item. Under the hard budget it refunds 80 % of the price; see [[Budget|Budget]].
 
 ![The item editor beside a selected sofa](images/item-popover.png)
 
@@ -85,11 +106,11 @@ With two or more items selected, the **Align** card at the top of the side panel
 
 ## Furniture sets
 
-**Buy → Furniture Sets** places a ready-made group in the middle of the room: Dining Set, Bedroom Set, Office Set, Kitchen Line and Lounge Set. Sets are squeezed to fit the room; one that can't fit is greyed out with a "Room too small" hint. To make your own, select an arrangement and press **Save as set** on the selection chip; it appears under **Your sets**. Details on [[Templates, themes and sets|Templates-themes-and-sets]].
+**Buy → Furniture Sets** places a ready-made group: Dining Set, Bedroom Set, Office Set, Kitchen Line and Lounge Set. The set goes to the free spot nearest the middle of the room, clear of the furniture already there, the walls, the stairwells and the porch. If there's no room for it anywhere, nothing is placed and a notice says "No free spot for the Dining Set — make some room first." Sets are squeezed to fit a small room; one that can't fit at all is greyed out with a "Room too small" hint. To make your own, select an arrangement and press **Save as set** on the selection chip; it appears under **Your sets**. Details on [[Templates, themes and sets|Templates-themes-and-sets]].
 
 ## Surprise me and arranging
 
-- **Surprise me** (mode panel, or Manage → Layout actions) replaces everything on the floor with a room-appropriate set and some decor, within the budget left. See [[Templates, themes and sets|Templates-themes-and-sets]].
+- **Surprise me** (mode panel, or Manage → Layout actions) refurnishes the floor with a room-appropriate set and some decor, within the budget left. Doors, windows, cameras, stairs and garden items stay where they are, and the new furniture is fitted around them. See [[Templates, themes and sets|Templates-themes-and-sets]].
 - **Manage → Layout actions → Arrange** sorts the floor three ways: **🎯 Pack** (packs items into rows), **🏷 By cat** (groups items by category) and **📏 By size** (largest footprint first). Doors, windows, cameras and garden items stay where they are, and so do locked items. Items that can't be packed keep their place.
 - **🗑 Clear floor** removes every item on the floor, after asking.
 
@@ -105,7 +126,7 @@ With two or more items selected, the **Align** card at the top of the side panel
 
 - The Adult is an animated mannequin that stands in a relaxed idle pose. Its colour paints the body, and resizing it scales the whole figure evenly.
 - The mannequin model (about 420 KB) is only downloaded once the house has a person in it or the walkers are on. Until it arrives, or if it can't be downloaded, a simple jointed figure stands in.
-- **Show walkers** (the person button in the mode panel) adds three people who wander around the active floor: they stroll to a point, stop to idle or chat, and walk on. They're not items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
+- **Show walkers** (the person button in the mode panel) adds three people who wander around the active floor. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, idle or chat for a moment, and walk on. They're not items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
 
 ### Lamps, Wi-Fi and cameras
 

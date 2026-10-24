@@ -102,7 +102,7 @@ Hung pieces sit at wall height and only collide with things that reach up to the
 
 ## Outdoor
 
-Garden items go on the ground floor only, outside the house. Clicking a tile drops one just outside the back (south) wall; any part of it inside the house counts as a collision.
+Garden items go on the ground floor only, outside the house. Pick one up from its tile and put it down outside the walls; any part of it inside the house counts as a collision.
 
 | Item | Size | Price | Notes |
 | --- | --- | --- | --- |

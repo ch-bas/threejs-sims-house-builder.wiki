@@ -24,7 +24,9 @@ At the top of the screen are the panels button (which opens the side panels full
 
 ### The ⋯ tray
 
-**⋯** folds out the rest of the controls above the mode bar: the furniture value, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, camera cones, walkers and View options.
+**⋯** folds out the rest of the controls above the mode bar: the furniture value with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, camera cones, walkers and View options.
+
+While the [[hard budget|Budget]] is on, the funds left stay on the dock as a row of their own above the mode bar, with the switch beside them, so you can see why a tile is greyed out without opening the tray.
 
 ## Camera buttons and gestures
 
@@ -38,7 +40,7 @@ A pinch that starts on a piece of furniture zooms the camera instead of dragging
 
 ## Adding and editing items
 
-- **Tap** a catalogue tile to drop the item on the lot.
+- **Tap** a catalogue tile to pick the item up. A see-through copy appears in the middle of the view, cyan where it fits and red where it would collide; a hint at the top says "Tap to place the Sofa". **Tap** the lot (or drag your finger to aim and lift it) to place it there, or press **Cancel** on the hint to put it back. Doors and windows snap to the nearest wall. A second finger cancels the tap, so a pinch never places anything. See [[Furnishing|Furnishing]].
 - **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre), so the item stays in view. Tap or swipe up the handle for the size sliders, colours and **Demolish**.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
 - New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. See [[Furnishing|Furnishing]].
@@ -58,9 +60,20 @@ On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above t
 
 At tablet widths there's no on-screen 2D switch: the **2** key switches views if you have a keyboard, and **Build → Zones → Draw zone** also opens the plan.
 
+## Walking through the house
+
+Press **EXPLORE** in the mode bar to walk through the house by touch:
+
+- **Drag** on the view with one finger to look around.
+- The **thumb stick** at the bottom left walks: push it the way you want to go, a little for a slow walk, all the way for full speed.
+- When a chair, sofa or bed is in reach, a **Sit** button appears at the bottom right; it becomes **Stand** while you sit. Sitting turns you to face the TV.
+- The bar at the top shows the floor and the time, with **✕** to leave. Leaving takes you back to the mode you came from.
+
+Walk onto the stairs to climb them, and through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+
 ## What needs a desktop
 
-- The [[Walkthrough|Walkthrough]] uses pointer lock and the keyboard, so it can't be steered on a touch screen.
 - Multi-select uses Ctrl/⌘+click, and copy/paste and most shortcuts need a keyboard.
+- In the walkthrough, changing floor without the stairs (PgUp/PgDn) and changing the time ([ and ]) need a keyboard; on a touch screen, take the stairs, and set the time before you start.
 
 On phones the scene renders at a slightly lower resolution so orbiting stays smooth; a PNG screenshot taken on a phone comes out at that resolution.
