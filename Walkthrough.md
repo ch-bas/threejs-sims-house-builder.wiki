@@ -16,6 +16,8 @@ When you leave, you go back to the mode you came from (DESIGN or FURNISH), and t
 
 ## The walk HUD
 
+![The walk HUD before the first click: the floor and the clock at the top, the start hint at the bottom](images/walk-hud-desktop.png)
+
 While you walk, a few hints sit over the view:
 
 - **At the top**: the floor you're on and the time of day, with a sun or moon.
@@ -51,6 +53,8 @@ On a touch screen there's no pointer to lock:
 - The **thumb stick** at the bottom left walks: push it the way you want to go. A light push walks slowly, a full push at walking speed.
 - A **Sit** button appears at the bottom right when a seat is in reach, and becomes **Stand** while you're sitting.
 - The bar at the top shows the floor, the time and "Drag to look", with an **✕** button that leaves the walkthrough.
+
+![Walking on a phone: the floor, clock and leave button at the top, the thumb stick at the bottom left](images/walk-touch.png)
 
 See [[Phones and tablets|Phones-and-tablets]].
 

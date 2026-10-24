@@ -8,10 +8,14 @@ The header's **Cost** chip shows the total against the budget, for example "$20,
 
 ## The hard budget
 
-The **Hard budget** switch sits under the money readout in the mode panel (bottom right). Press it to turn the hard budget on or off for this house. While it's on:
+The **Hard budget** switch sits under the money readout in the mode panel (bottom right). Press it to turn the hard budget on or off for this house.
+
+![The hard budget switched on: $260 left, and the Armchair and Sofa tiles greyed out](images/hard-budget.png)
+
+While it's on:
 
 - The readout shows **Funds Left** instead of Furniture Value: what you can still spend. It flashes the amount in green or red each time money comes in or goes out. If the house already cost more than the budget when you switched it on, the readout goes red and negative, and you can only sell until you're back under.
-- **Catalogue tiles you can't afford are greyed out.** Their price is replaced by "Over budget", and resting the mouse on one says how much you have left. The same goes for the camera models in the Security menu.
+- **Catalogue tiles you can't afford are greyed out.** Resting the mouse on one says why, for example "Sofa — Over budget: $260 left". In **Buy → Catalog**, and in the catalogue strip on a touch screen, the tile's price is replaced by "Over budget". Camera models in the Security menu grey out the same way.
 - **Nothing takes you over the budget**, whichever way it comes in: a tile, a paste, a duplicate, a furniture set or Surprise me. A refused purchase plays the short "refused" sound (if sounds are on) and shows a notice such as "Over budget: $1,200 left".
 - **Demolish sells the item back at 80 %** of its price. So do the **Delete** key and the remove button in the Placed Items list, for one item or a whole selection. The other 20 % is lost: it stays spent even though the item has gone.
 

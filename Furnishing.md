@@ -17,6 +17,8 @@ There are three ways to put an item down, in 3D or on the [[2D plan|The-2D-plan]
 
 **Click** (or tap) a catalogue tile to pick the item up. A see-through copy of it appears in the middle of the view and follows the mouse, or your finger on a touch screen; on the 2D plan it's a dashed outline of its footprint.
 
+![Picking up an armchair: cyan on free floor, red over the sofa](images/placement-preview.png)
+
 - It's tinted **cyan** where it fits and **red** where it would collide with something (see Collisions below). You can still place it on red; it then shows as colliding, like any other item.
 - Doors, windows and wall cameras snap to the nearest wall as you move, and turn to face along it.
 - **Click** or **tap** the view to place it. The new item is selected.
@@ -127,6 +129,8 @@ With two or more items selected, the **Align** card at the top of the side panel
 - The Adult is an animated mannequin that stands in a relaxed idle pose. Its colour paints the body, and resizing it scales the whole figure evenly.
 - The mannequin model (about 420 KB) is only downloaded once the house has a person in it or the walkers are on. Until it arrives, or if it can't be downloaded, a simple jointed figure stands in.
 - **Show walkers** (the person button in the mode panel) adds three people who wander around the active floor. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, idle or chat for a moment, and walk on. They're not items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
+
+![Three walkers finding their way round a furnished ground floor](images/walkers.png)
 
 ### Lamps, Wi-Fi and cameras
 

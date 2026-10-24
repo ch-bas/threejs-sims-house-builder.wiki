@@ -69,11 +69,13 @@ Press **EXPLORE** in the mode bar to walk through the house by touch:
 - When a chair, sofa or bed is in reach, a **Sit** button appears at the bottom right; it becomes **Stand** while you sit. Sitting turns you to face the TV.
 - The bar at the top shows the floor and the time, with **✕** to leave. Leaving takes you back to the mode you came from.
 
-Walk onto the stairs to climb them, and through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+Walk onto the stairs to climb them, or tap a floor button at the top to land at the stairs on that floor. Walk through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+
+![Walking on a phone: the floor, clock and leave button at the top, the thumb stick at the bottom left](images/walk-touch.png)
 
 ## What needs a desktop
 
 - Multi-select uses Ctrl/⌘+click, and copy/paste and most shortcuts need a keyboard.
-- In the walkthrough, changing floor without the stairs (PgUp/PgDn) and changing the time ([ and ]) need a keyboard; on a touch screen, take the stairs, and set the time before you start.
+- In the walkthrough, changing the time with [ and ] needs a keyboard; on a touch screen, set the time before you start.
 
 On phones the scene renders at a slightly lower resolution so orbiting stays smooth; a PNG screenshot taken on a phone comes out at that resolution.
