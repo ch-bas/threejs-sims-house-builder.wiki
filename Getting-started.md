@@ -13,7 +13,7 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 | Top left | The **lot badge**: the house name, how many floors it has and which one you're on. The button beside it opens the side panels (also **P**). |
 | Top centre | **Stats**: items, floors, room size, cost against the $25,000 budget, and the save status ("Saved just now", or a warning if saving fails). |
 | Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: **Up**, **Cut** or **Down**. |
-| Bottom left | **Build Tools**: the categories for the current mode, and the **Camera** pad. |
+| Bottom left | **Build Tools**: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
 | Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |
 | Bottom right | The **mode panel**: furniture value, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
 
@@ -40,7 +40,7 @@ The panels button (or **P**) opens a drawer with four tabs:
 
 - **Mouse**: left-drag to orbit, right-drag to pan, wheel to zoom.
 - **Camera pad** (bottom left): the up and down arrows tilt the camera, left and right orbit around the house, the slider zooms, and the centre button fits the room in view.
-- **Presets**: Manage → Camera has Isometric, Top-down, Front, Corner and Fit to room.
+- **Presets**: Manage → Camera has Isometric, Top-down, Front, Corner and Fit to room. More on [[Views and tools|Views-and-tools]].
 - **F** frames the selected item.
 
 The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides the walls facing the camera, **Down** lowers them all for a clear look at the floor.
@@ -57,6 +57,9 @@ Prefer to start from something? **Manage → Templates** has Bedroom, Living Roo
 
 ## Where to go next
 
-- [[Building the house|Building-the-house]] for walls, doors, windows, paint, the roof and the street.
-- [[Furnishing|Furnishing]] for everything about items.
+- [[Building the house|Building-the-house]] for walls, doors, windows and paint, then [[Roof and dormers|Roof-and-dormers]] and [[Site and neighbours|Site-and-neighbours]] for the roof, the street and the neighbours.
+- [[Rooms and zones|Rooms-and-zones]] to divide the house into rooms, and [[Tracing a floor plan|Tracing-a-floor-plan]] if you have a drawing to copy.
+- [[Furnishing|Furnishing]] for everything about items, and the [[Catalogue|Catalogue]] for the full list.
+- [[Templates, themes and sets|Templates-themes-and-sets]] for quick starts.
+- [[Lighting, weather and time of day|Lighting-weather-and-time]] and [[Views and tools|Views-and-tools]] for how the house looks on screen.
 - [[Keyboard shortcuts|Keyboard-shortcuts]] for the full list of keys.

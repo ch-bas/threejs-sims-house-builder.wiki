@@ -1,0 +1,145 @@
+# Views and tools
+
+This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (distance tool, item labels, cost heatmap, outdoor scenery, snapping), the minimap, hover tooltips, sounds and the debug overlay.
+
+None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step.
+
+## The mode panel buttons
+
+The row of buttons under the three modes (bottom right) holds, from left to right:
+
+| Button (tooltip) | What it does |
+| --- | --- |
+| **Undo** / **Redo** | Undo or redo the last change. Same as Ctrl+Z and Ctrl+Shift+Z / Ctrl+Y. |
+| **Speed up time** | Runs the clock at an hour per second. See [[Lighting, weather and time of day|Lighting-weather-and-time]]. 3D only. |
+| **Surprise me** | Refurnishes the floor. See [[Templates, themes and sets|Templates-themes-and-sets]]. |
+| **Show minimap** / **Hide minimap** | The minimap, below. 3D only. |
+| **Snap to grid** / **Snap off** | Dragged items land on a 0.5 m grid. Also **G**. |
+| **Enable sounds** / **Mute sounds** | Sound effects, below. |
+| **Show camera cones** / **Hide camera cones** | Security cameras' 3D vision cones. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]]. 3D only. |
+| **Show walkers** / **Hide walkers** | People who wander around the active floor. See [[Furnishing|Furnishing]]. 3D only. |
+| **View options** (the eye) | Opens the View options menu, below. |
+
+A lit button means the feature is on. Buttons marked 3D only are disabled on the 2D plan, and their tooltip ends with "switch back to 3D view". On a phone, everything except Undo and Redo is in the **⋯** tray, together with a 2D / 3D switch (see [[Phones and tablets|Phones-and-tablets]]).
+
+## The View options menu
+
+Press the eye button to open it. It has two groups of switches; each shows whether it's on. Press **Esc** or click anywhere else to close the menu.
+
+**View**
+
+- **Distance tool** — "Click two floor points in 3D"
+- **Item labels** — "Names above items in 3D"
+- **Cost heatmap** — "Tints the 2D plan by price"
+- **Outdoor scenery** — "Garden, trees and street"
+
+**Snapping**
+
+- **Snap to walls** — "Pull dragged items flush"
+- **Snap to items** — "Line up with neighbours"
+
+### Distance tool
+
+Measures the straight-line distance between two points on the floor.
+
+1. Open **View options** and switch on **Distance tool**. If the 2D plan was showing, the editor switches to 3D, and wall or zone drawing stops, since the tool needs the 3D floor. A chip at the top says "Click a floor point to measure from · Esc to stop".
+2. Click a point on the floor. A green marker appears and the chip says "Click a second point…".
+3. Click a second point. A line joins the two and the chip shows the distance, for example "Distance: 3.42 m".
+4. Click again to start a new measurement from that point.
+
+Clicks go to the floor, even over furniture, so you can measure across a room. **Esc** (or the switch) turns the tool off and clears the markers; changing floor clears them too. Top-down (Manage → Camera) makes it easy to measure precisely.
+
+![The distance tool measuring diagonally across the ground floor from above](images/distance-tool.png)
+
+### Item labels
+
+Shows each item's name on a small tag above it, for every item on the active floor, in 3D. Handy to tell similar pieces apart from a distance. Labels move with their items.
+
+### Cost heatmap
+
+Tints the 2D plan by where the money is. Switching it on also switches to the 2D plan. The floor of the house is divided into a 20 × 20 grid and each cell is coloured by the value of the furniture over it, counting only the part of each item that covers the cell. A small legend in the plan's bottom-right corner shows the range; on smaller windows the mode panel can cover part of it.
+
+The heatmap covers the inside of the house; garden items outside the walls aren't counted. Press **M** to hide the dimension labels if the plan gets busy.
+
+![The cost heatmap over the ground floor, with dimension labels turned off](images/cost-heatmap.png)
+
+### Outdoor scenery
+
+Hides the lawn, paths, bushes, the trees around the lot and the road. Neighbours and the garden items you placed yourself stay. See [[Site and neighbours|Site-and-neighbours]].
+
+### Snap to walls and Snap to items
+
+Both act while you drag an item:
+
+- **Snap to walls**: an item dragged within about 35 cm of an outside wall is pulled flush against it (garden items against its outer face). It doesn't turn the item.
+- **Snap to items** lines its edges up with nearby items.
+
+They work together with **Snap to grid** and take the item's rotation into account. Garden items are never pulled into the house. Doors, windows and cameras always snap to walls, with or without these switches.
+
+## Minimap
+
+**Show minimap** in the mode panel adds a small top-down map of the active floor in the top-right corner of the 3D view, under the floor and walls pills. It shows the floor's walls, items, zones and garden items, the selected item, and the floor-plan image if there is one. While an item is selected, the minimap moves left so the item editor doesn't cover it. It's compact on phones.
+
+![The minimap in the top-right corner of the 3D view](images/minimap.png)
+
+The minimap only exists in 3D; on the 2D plan its button is disabled.
+
+## Hover tooltips
+
+Rest the mouse on an item in 3D and a tooltip shows its icon, name, price and footprint (width × depth). It disappears when you move off. There's no hover on touch screens.
+
+![Item labels switched on, and the tooltip for the refrigerator](images/item-labels.png)
+
+## Dimension labels on the plan
+
+**M** shows or hides the measurements on the 2D plan: the room's width and depth, each item's size and each zone's area. They're on when the editor opens. They don't appear in 3D. See [[The 2D plan|The-2D-plan]].
+
+## Camera
+
+### Mouse and keyboard
+
+- Left-drag to orbit, right-drag to pan, the wheel to zoom.
+- **F** frames the selected item.
+
+### The camera pad
+
+The **Camera** card at the bottom left (under Build Tools):
+
+- **Tilt up** / **Tilt down** (the N and S arrows) tilt the view.
+- **Orbit left** / **Orbit right** (W and E) turn around the house.
+- The centre button (**Fit room**) frames the whole house.
+- The slider zooms; it follows the wheel, and the **−** and **+** ends step it.
+
+The pad drives the 3D camera, so it's disabled on the 2D plan.
+
+### Presets
+
+**Manage → Camera** has:
+
+- **📐 Isometric**, **⬇️ Top-down**, **⬅️ Front** and **↗️ Corner**: fixed viewpoints.
+- **🔍 Fit to room**: frames the whole house, roof included, in the space the panels leave free.
+- **📸 Screenshot PNG**: saves the current view. See [[Export and print|Export-and-print]].
+
+The presets and Fit are 3D only; the screenshot also works on the 2D plan, but not during the walkthrough.
+
+### Touch screens
+
+On a touch screen, round **Orbit**, **Pan**, **In**, **Out** and **Fit** buttons appear down the left edge (in the top bar on short screens). **Orbit** or **Pan** decides what one finger does; two fingers always pinch to zoom and pan. See [[Phones and tablets|Phones-and-tablets]].
+
+## Walls and floors in view
+
+- **Walls pill** (top right): **Up** shows every wall, **Cut** hides the walls between the camera and the room as you orbit, **Down** lowers them all. It changes the view only. See [[Building the house|Building-the-house]].
+- **All** (in the floor pill): shows every storey at once; other floors are see-through, or solid with the walls Up. See [[Floors and stairs|Floors-and-stairs]].
+
+## Tidying the screen
+
+- The **Build Tools** header and the catalogue's header have a small arrow button ("Hide build tools", "Hide catalog") that folds the panel down to its title. Press it again to unfold.
+- **P** shows or hides the side panels.
+
+## Sounds
+
+**Enable sounds** in the mode panel turns on short sound effects, made by the browser on the spot (nothing is downloaded): a click when you place an item, one for removing, one for rotating, and a chime when you unlock an achievement. Sounds are off when the editor opens.
+
+## The `?debug` overlay
+
+Add `?debug` to the address (`https://ch-bas.github.io/threejs-sims-house-builder/?debug`) to show the renderer's live counters in a corner: draw calls and triangles in the last frame, geometries, textures and shader programs in memory, and frames drawn. The frame count stands still while nothing moves, because the editor only redraws when something changes. It's meant for performance bug reports.

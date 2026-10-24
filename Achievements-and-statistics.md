@@ -1,0 +1,60 @@
+# Achievements and statistics
+
+The editor keeps score in three places: the header (items, floors, size, cost against the budget), the **Statistics** panel (areas, coverage, cost by category, zone and floor) and the **Achievements** gallery.
+
+## The header and the budget
+
+The chips at the top centre show **Items**, **Floors**, **Room** (width × depth) and **Cost**, which reads as the total against the budget, for example "$20,240 / $25,000". The mode panel (bottom right) shows the same total as **Furniture Value**.
+
+Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, so you can go over it, but a purchase that would take you over asks first. **Surprise me** only spends what's left. People and pets are free. The door of a recessed entrance isn't counted.
+
+## Statistics
+
+**Manage → 📊 Statistics** covers the whole building:
+
+| Row | What it counts |
+| --- | --- |
+| **Items** | Every item on every floor. |
+| **Floors** | The number of storeys. |
+| **Floor area** | Width × depth of one floor. |
+| **Total area** | Floor area × number of floors. |
+| **Furniture footprint** | The floor space the indoor items cover, in m² and as a share of the total area, with a **Coverage** bar that turns amber over 70 %. Garden items aren't counted. |
+| **Collisions** | Shown only when items on the active floor overlap something, with the count. |
+| **Total cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. |
+| **By category** | How many items of each category (Seating, Tables and so on). |
+| **By zone** | For each zone on each floor: item count, cost and area. Only when you've drawn zones; see [[Rooms and zones|Rooms-and-zones]]. |
+| **By floor** | Each floor's item count and cost. Only for houses with more than one floor. |
+
+![The Statistics panel in the Manage tab](images/statistics.png)
+
+## Achievements
+
+**Manage → 🏆 Achievements** shows how many you've unlocked out of 15, a progress bar and the full list. Unlocked ones show their icon; locked ones are greyed out with a 🔒. When you earn one, a toast pops up (with a chime if sounds are on).
+
+| Achievement | How to earn it |
+| --- | --- |
+| 👟 First Steps | Place your first piece of furniture. |
+| 🪑 Furnished | Have 10 or more items in the building. |
+| 📦 Overstuffed | Have 25 or more items in the building. |
+| 💸 Big Spender | Own over $10,000 of furniture. |
+| 📶 Wi-Fi Everywhere | Place at least one Wi-Fi access point. |
+| 🌤 Sky High | Add a second floor. |
+| 🏙 Penthouse | Stack four floors. |
+| 🪜 Going Up | Place your first staircase. |
+| 🏠 Roof It | Give the building a roof of your own: a style or colour different from the starting gable roof. |
+| 🌿 Green Thumb | Place three or more plants, trees or flowers (house plants, flowerpots, trees, bushes, hedges, flower beds, tulips, sunflowers, rose bushes). |
+| 🚪 Door Installer | Place your first door. |
+| 🪟 Window Watcher | Place three or more windows. |
+| 🧱 Wall Whisperer | Draw at least one interior wall. |
+| 🎨 Decorator | Use at least six different kinds of item in one building. |
+| 🏷️ Open Plan | Have at least 5 items in a building that costs under $3,000 in total. |
+
+![The Achievements gallery](images/achievements.png)
+
+Good to know:
+
+- Achievements belong to your **browser**, not to a house. Once unlocked, one stays unlocked even if you delete the items or load another house.
+- They're checked against the whole building on every change.
+- Opening the editor with a saved house or a share link unlocks whatever that house already qualifies for, quietly, without a burst of toasts. The next one you earn by editing does show a toast.
+- The recessed entrance's door and back wall don't count toward Door Installer or Wall Whisperer.
+- Clearing the site's data in the browser resets them.

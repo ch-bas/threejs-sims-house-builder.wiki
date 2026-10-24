@@ -42,12 +42,14 @@ Deleting a selected interior wall removes it; deleting a selected outside wall h
 | Action | Key |
 | --- | --- |
 | Switch between 3D and the 2D plan | 2 |
-| Dimension labels on or off | M |
+| Dimension labels on the 2D plan on or off | M |
 | Snap to grid on or off | G |
-| Wi-Fi and camera coverage on or off (when the floor has any) | W |
-| Earlier / later time of day | [ / ] |
+| Wi-Fi rings and 2D camera wedges on or off (only when the active floor has a Wi-Fi AP or an older CCTV Camera) | W |
+| One hour earlier / later | [ / ] |
 | Floor up / floor down | PgUp / PgDn |
 | Show or hide the side panels | P |
+
+The 3D camera cones have no key: use the camera-cones button in the mode panel. See [[Views and tools|Views-and-tools]] and [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Drawing tools
 
@@ -55,7 +57,7 @@ Deleting a selected interior wall removes it; deleting a selected outside wall h
 | --- | --- |
 | End the current wall chain | Esc |
 | Leave the wall tool | Esc again |
-| Stop the distance tool | Esc |
+| Stop the distance tool (View options) | Esc |
 | Stop drawing zones | Esc |
 
 ## Walkthrough

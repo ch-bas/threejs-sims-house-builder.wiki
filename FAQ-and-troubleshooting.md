@@ -14,6 +14,12 @@ Local storage belongs to one browser profile on one machine. Send yourself a sha
 **Does clearing my browsing data delete my houses?**
 Yes, if you clear the site's data or cookies. Export anything you want to keep as JSON first. Private or incognito windows forget everything when they close.
 
+**Why don't the neighbours, the roof or the slope show on the plan?**
+They're 3D only. The 2D plan and the plan exports draw floors: walls, openings, items, stairs, zones and coverage. See [[Site and neighbours|Site-and-neighbours]] and [[Roof and dormers|Roof-and-dormers]].
+
+**My achievements are gone.**
+Achievements are kept in the browser, not in the house, so a different browser or cleared site data starts them again. See [[Achievements and statistics|Achievements-and-statistics]].
+
 **Can I import my own 3D models?**
 No. The catalogue's items are built by the app. You can export the whole building as a GLB to use elsewhere.
 
@@ -73,7 +79,7 @@ Print at 100% with "fit to page" or "shrink to fit" turned off. If the sheet say
 Printing opens a new window. Allow pop-ups for the site.
 
 **The editor feels slow.**
-Turn off **Outdoor scenery** (View options), the walkers and the weather, and keep to the walls pill's Cut or Down. On a phone the app already renders at a lower resolution.
+Turn off **Outdoor scenery** (View options), the walkers and the weather, stop **Speed up time**, and keep to the walls pill's Cut or Down. On a phone the app already renders at a lower resolution. See [[Views and tools|Views-and-tools]] and [[Lighting, weather and time of day|Lighting-weather-and-time]].
 
 ### The `?debug` overlay
 

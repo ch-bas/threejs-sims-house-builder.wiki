@@ -10,10 +10,10 @@ The 2D plan is a top-down drawing of the active floor that you can edit, just li
 - Every item on the floor, layered so nothing small hides: rugs at the bottom, then furniture, then tabletop pieces, then hung decor and wall items. Doors and windows are easy to pick even when furniture is close.
 - Stairs as treads with an arrow showing the way up, and on the floor above, the stairwell as a dashed "open below" void.
 - Room zones, tinted and labelled with their area.
-- The floor-plan image on the ground floor, at the opacity and fit you chose.
-- Wi-Fi rings and camera cones when the coverage overlay is on (**W**).
+- The floor-plan image on the ground floor, at the opacity and fit you chose (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
+- Wi-Fi coverage circles and camera wedges while coverage is on (**W**). See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Dimension labels for the room and each item, which **M** turns on and off.
-- A cost heatmap, if you switch on **Cost heatmap** in the View options menu (the eye button). It tints the plan by how much money sits where, with a legend.
+- A cost heatmap, if you switch on **Cost heatmap** in the View options menu (the eye button). It tints the plan by how much money sits where, with a legend. See [[Views and tools|Views-and-tools]].
 
 ## Fitting the plan
 
@@ -35,19 +35,11 @@ Controls that only make sense in 3D (the walls pill, the **All** floors toggles,
 
 ## Room zones
 
-Zones are named, coloured rectangles that say which part of a floor is the kitchen, the bedroom and so on. They tint the plan, the printed blueprint and the SVG export, and the Statistics panel gives each zone's item count, cost and area. An item belongs to a zone when its centre is inside it.
-
-1. Open **Build → Zones** and press **Draw zone**. The plan opens (and the side panel steps aside) if it wasn't already showing.
-2. Drag a rectangle on the plan.
-3. Type a name in the field that appears at the top and press Enter.
-
-While drawing, a chip at the top says you're in zone mode, with **Done** to finish (handy on a touch screen). **Esc**, Done, or leaving the 2D plan all end it. Each floor holds up to 32 zones.
-
-The Zones panel lists the floor's zones: **Rename** one, use its colour box to recolour it, or delete it. A zone name is left off when it's wider than its zone.
+Zones are named, coloured rectangles you drag on the plan to say which part of the floor is the kitchen, the bedroom and so on. Start one with **Build → Zones → ✏️ Draw zone**; a chip at the top says you're drawing, with **Done** to finish, and **Esc** or leaving the plan also ends it. Zones tint the plan, the minimap, the blueprint and the SVG, and the Statistics panel reports each one's items, cost and area. See [[Rooms and zones|Rooms-and-zones]] for the full steps.
 
 ## The minimap
 
-The minimap button in the mode panel shows a small top-down map of the active floor in a corner of the 3D view. On a desktop it steps aside when the item editor opens. It's a 3D-view helper, so it's disabled on the plan.
+The minimap is a small copy of this plan in the corner of the 3D view, switched on from the mode panel. It's a 3D-view helper, so its button is disabled while the plan is showing. See [[Views and tools|Views-and-tools]].
 
 ## Printing and exporting the plan
 

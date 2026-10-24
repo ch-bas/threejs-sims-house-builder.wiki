@@ -4,7 +4,7 @@ Furniture, fittings, garden pieces and people are all **items**: they come from 
 
 ## The catalogue
 
-There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics, Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price.
+There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in Build Tools), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
 
 - **FURNISH** mode shows the furniture categories in Build Tools and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
 - **Buy → Catalog** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
@@ -39,7 +39,7 @@ Selecting an item opens a small editor beside it (a bottom sheet on a phone):
 
 ![The item editor beside a selected sofa](images/item-popover.png)
 
-**Style → size panel** has the same controls and a few more: precise **X / Z** position fields, rotation in degrees, a random colour button, **Sill height** for windows, the **Straight / Winder** switch and up-flight lead-in for stairs, and **Signal Range** / **Coverage Range** for Wi-Fi access points and cameras.
+**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359, **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomize color**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Locking
 
@@ -85,15 +85,13 @@ With two or more items selected, the **Align** card at the top of the side panel
 
 ## Furniture sets
 
-**Buy → Furniture Sets** places a ready-made group in the middle of the room: Dining Set, Bedroom Set, Office Set, Kitchen Line and Lounge Set. Sets are squeezed to fit the room; one that can't fit is greyed out with a "Room too small" hint.
-
-To make your own, select an arrangement and press **Save as set** on the selection chip. It keeps the colours, sizes and groups and appears under **Your sets**, ready to place in any house. Delete a saved set from the same panel.
+**Buy → Furniture Sets** places a ready-made group in the middle of the room: Dining Set, Bedroom Set, Office Set, Kitchen Line and Lounge Set. Sets are squeezed to fit the room; one that can't fit is greyed out with a "Room too small" hint. To make your own, select an arrangement and press **Save as set** on the selection chip; it appears under **Your sets**. Details on [[Templates, themes and sets|Templates-themes-and-sets]].
 
 ## Surprise me and arranging
 
-- **Surprise me** (mode panel, or Manage → Layout actions) replaces everything on the floor with a room-appropriate set and some decor, hanging pictures and mirrors on the walls. It asks first if the floor has items, keeps the entrance door, and stays within the budget left.
-- **Manage → Layout actions → Arrange** sorts the floor three ways: **Pack**, **By cat** (by category) and **By size**. Locked items stay where they are.
-- **Clear floor** removes every item on the floor, after asking.
+- **Surprise me** (mode panel, or Manage → Layout actions) replaces everything on the floor with a room-appropriate set and some decor, within the budget left. See [[Templates, themes and sets|Templates-themes-and-sets]].
+- **Manage → Layout actions → Arrange** sorts the floor three ways: **🎯 Pack** (packs items into rows), **🏷 By cat** (groups items by category) and **📏 By size** (largest footprint first). Doors, windows, cameras and garden items stay where they are, and so do locked items. Items that can't be packed keep their place.
+- **🗑 Clear floor** removes every item on the floor, after asking.
 
 ## The Placed Items list
 
@@ -101,12 +99,19 @@ To make your own, select an arrangement and press **Save as set** on the selecti
 
 ## Special items
 
-- **People**: an Adult (an animated mannequin that stands at ease) and a Pet. The mannequin model (about 420 KB) is only downloaded once the house has a person in it or walkers are on; until then a simple jointed figure stands in. The **walkers** button in the mode panel lets people wander the floor.
-- **Lamps** (table lamp, floor lamp, pendant, lamppost) light up at night. See Style → Time of Day.
-- **Wi-Fi access points** show their signal range as rings, and **security cameras** show a vision cone that turns red when furniture or a person is inside it. **W** toggles the coverage overlay; the camera-cones button in the mode panel toggles the cones. Cameras offer real-world models from the camera menu in the catalogue.
+### People, pets and walkers
+
+**FURNISH → People** has an **Adult** and a **Pet**, both free. They're there to give a sense of scale.
+
+- The Adult is an animated mannequin that stands in a relaxed idle pose. Its colour paints the body, and resizing it scales the whole figure evenly.
+- The mannequin model (about 420 KB) is only downloaded once the house has a person in it or the walkers are on. Until it arrives, or if it can't be downloaded, a simple jointed figure stands in.
+- **Show walkers** (the person button in the mode panel) adds three people who wander around the active floor: they stroll to a point, stop to idle or chat, and walk on. They're not items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
+
+### Lamps, Wi-Fi and cameras
+
+- **Lamps** (Lamp, Floor Lamp, Pendant Light, Lamppost) light up at night. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
+- **Wi-Fi access points** show their signal range as rings, and **security cameras** (FURNISH → Security) show a vision cone that turns red when furniture or a person is inside it. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Statistics and achievements
 
-**Manage → Statistics** shows items, floors, floor area, total area, how much of the floor the furniture covers, cost against the budget, cost by category, and each zone's items, cost and area (see [[The 2D plan|The-2D-plan]] for zones).
-
-**Manage → Achievements** has 15 to unlock, from "First Steps" to "Open Plan". A toast pops up when you earn one.
+**Manage → Statistics** sums up items, areas, coverage, cost against the budget, and cost by category, zone and floor. **Manage → Achievements** has 15 to unlock. Both are described on [[Achievements and statistics|Achievements-and-statistics]].

@@ -8,9 +8,9 @@ The house is a rectangle of outside walls, split into rooms by interior walls yo
 
 - **Layout Name**: the house name, shown in the lot badge and used for file names when you export.
 - **Width** and **Depth**: 2–20 m each. The value applies when you press Enter or leave the field. Doors, windows and wall cameras move with their walls, and zones are kept inside the house.
-- **Storey height**: the active floor's floor-to-floor height, 1–6 m (3 m by default). Try 2.5 m for a basement or 1.1 m for a loft knee wall; everything above stacks on it.
+- **Storey height**: the active floor's floor-to-floor height, 1–6 m (3 m by default). Try 2.5 m for a basement or 1.1 m for a loft knee wall; everything above stacks on it. Once you've changed it, a **Reset** button beside the field puts it back to the standard 3 m.
 - **Floor Color** for the active floor.
-- **Floor Plan Image**: upload a drawing or photo of a plan to trace over. It sits on the ground floor, with an opacity slider, a fit mode (Stretch, Cover or Contain) and an optional 3D displacement effect. The image is kept with the house but left out of share links and restore points, because it can be large.
+- **Floor Plan Image**: upload a drawing of the house to trace over, with opacity, fit and a 3D relief effect. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 
 ## Walls: Up, Cut and Down
 
@@ -22,21 +22,11 @@ The walls pill (top right) only changes the view, never the house:
 
 ![The house with every floor shown and all walls up](images/exterior-all-floors.png)
 
-## Interior walls
+## Interior walls and rooms
 
-In DESIGN mode, press **Walls** in Build Tools. Three things happen: a hint asks you to place the first wall point, the **Paint** panel opens and the **Room Stamp** panel appears.
-
-- **Draw**: click a point on the floor, then click again to lay a wall to it; each click extends the chain. Points snap to existing wall ends and building corners, onto the body of an existing wall (for a clean T-junction), and square to the previous segment.
-- **Stop**: press **Esc** to end the current chain; press it again (or press **Walls** again) to leave the tool. On a touch screen, tap **Walls**.
-- **Select a wall**: click any wall in 3D, in any mode. It's outlined and the Paint panel targets it.
-- **Delete**: with a wall selected, **Delete** removes an interior wall, or hides an exterior one (an open side). Hidden exterior walls are listed crossed out under **Wall visibility** in the Paint panel; click one to bring it back.
-- **Clear interior walls** (Manage → Layout actions) removes every interior wall on the floor, after asking.
+In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends and T-junctions, and the **Room Stamp** panel draws a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) in one go. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. All of this, and the named room zones, is on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
-
-### Room stamps
-
-The **Room Stamp** panel draws a closed outline of interior walls in one go: pick Rectangle, L-Shape, U-Shape, T-Shape, Plus, Hexagon or Octagon, set the width and depth with the sliders, and press **Stamp Room**. The whole stamp is one undo step.
 
 ## Doors and windows
 
@@ -54,29 +44,18 @@ The **Paint** panel opens with the wall tool, or whenever you click a wall:
 - **Wall pattern**: Solid, Siding, Brick, Panel, Paper or Plaster. **Floor pattern**: Solid, Wood, Tile, Carpet or Concrete. All patterns are drawn by the app, so there's nothing to download.
 - **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the colour itself.
 - **Wall colour**: palettes (Pastels, Warm, Cool, Neutral for walls; Wood, Stone, Bold for floors) plus a custom colour.
+- **Wall visibility**: N, E, S, W buttons. An outside wall you've hidden (select it and press Delete) is shown crossed out; click it to bring the wall back.
 
-**Build → Walls & Floor** has the same pattern pickers. **Style → Themes** (Modern, Rustic, Minimalist, Cozy, Tropical) recolours walls, floors and furniture across every floor in one step; Undo reverts it.
+**Build → 🎨 Walls & Floor** in the side panel has the same **Floor Pattern** and **Wall Pattern** lists for the active floor, plus a colour picker for each outside wall (**North wall**, **South wall**, **East wall**, **West wall**). **Style → Themes** (Modern, Rustic, Minimalist, Cozy, Tropical) recolours walls, floors and furniture across every floor in one step; Undo reverts it. See [[Templates, themes and sets|Templates-themes-and-sets]].
 
 ## Roof and dormers
 
-**Build → Roof**:
-
-- **Style**: None, Flat, Gable or Hipped, on top of the highest floor, with a **Colour**.
-- **Dormers** (gable and hipped roofs): **Add dormer**, then choose its slope (north is the street side, south the garden), its face (Ribbon window, Casement pair, French doors + side lights, or French doors + Juliet balcony), its width and offset along the slope, and a finish colour. Width and offset are limited to what fits on the slope.
-
-The roof shows in 3D only. With the walls **Up** you see it on the top floor, or over the whole building with **All** floors.
+**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped** and its colour, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. See [[Roof and dormers|Roof-and-dormers]].
 
 ## Site, street and entrance
 
-**Build → Site** shapes the lot around the house. The street always runs along the north (front) side.
-
-- **Sloped site**: a **Street level** and a **Garden level** in metres, relative to the ground floor (−3 to 6 m). The road, paths and planting follow the slope, and the lot is dug out around the house with earth banks over any buried wall.
-- **Neighbours**: **West** and **East** add party-wall houses either side, built to your eaves and roofed like yours. **Street** continues a row of houses along the road and **Across the road** adds a facing row. Every house differs (width, storeys, roof, brick or render, windows, door, chimney, bay or dormer) but the street is seeded, so the same design always shows the same street, through reloads and share links. **Shuffle street** rolls a new one, and Undo rolls it back.
-- **Frontage**: **Front garden**, or **Pavement** running right up to the front wall, town-terrace style.
-- **Recessed entrance**: a porch set into the front wall on the storey at street level, with side reveals, a soffit, steps up from the street and an ordinary door on the wall across the back. Set its width, depth and offset; the fields stop at what fits. If no storey is at street level, the panel says why it can't be built. The porch's back wall and its door can't be deleted or dragged away while the entrance is on.
-
-The site is drawn in 3D only; the Site and Roof panels say so while the 2D plan is up. The recessed entrance does appear on the 2D plan and the exports.
+**Build → Site** tilts the ground from the street to the garden, adds neighbours either side, along the street and across the road, chooses a front garden or a pavement, and sets the front door back into a recessed porch. See [[Site and neighbours|Site-and-neighbours]].
 
 ## Outdoor scenery
 
-The lawn, path ring, bushes and the trees around the lot are scenery, not items. Turn them off with **Outdoor scenery** in the View options menu (the eye button in the mode panel). Garden items you place yourself (trees, fences, pools and so on) are covered in [[Furnishing|Furnishing]].
+The lawn, path ring, bushes and the trees around the lot are scenery, not items. Turn them off with **Outdoor scenery** in the View options menu (the eye button in the mode panel; see [[Views and tools|Views-and-tools]]). Garden items you place yourself (trees, fences, pools and so on) are covered in [[Furnishing|Furnishing]].

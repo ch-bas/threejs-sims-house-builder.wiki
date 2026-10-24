@@ -15,15 +15,28 @@ There is no account and no server: your house is saved in your browser, and you 
 ## Start here
 
 1. [[Getting started|Getting-started]] — the screen, the camera and your first piece of furniture.
-2. [[Building the house|Building-the-house]] — room size, walls, doors and windows, paint, roof, the street.
-3. [[Furnishing|Furnishing]] — the catalogue, moving and locking items, sets, the budget.
-4. [[Floors and stairs|Floors-and-stairs]] — more storeys and the stairs between them.
-5. [[The 2D plan|The-2D-plan]] — a top-down plan you can edit, and room zones.
-6. [[Walkthrough|Walkthrough]] — walk around inside with the keyboard and mouse.
-7. [[Phones and tablets|Phones-and-tablets]] — the touch layout.
-8. [[Saving, sharing and history|Saving-sharing-and-history]] — autosave, the library, share links and restore points.
-9. [[Export and print|Export-and-print]] — JSON, CSV, GLB, PNG, SVG, DXF and print to scale.
-10. [[Keyboard shortcuts|Keyboard-shortcuts]] and [[FAQ and troubleshooting|FAQ-and-troubleshooting]].
+2. [[Building the house|Building-the-house]] — room size, walls, doors and windows, paint.
+3. [[Rooms and zones|Rooms-and-zones]] — interior walls, room stamps and named zones.
+4. [[Roof and dormers|Roof-and-dormers]] — flat, gable and hipped roofs, and dormer windows.
+5. [[Site and neighbours|Site-and-neighbours]] — sloped ground, neighbours, the street, pavement and a recessed porch.
+6. [[Tracing a floor plan|Tracing-a-floor-plan]] — build over a drawing of a real house.
+7. [[Furnishing|Furnishing]] — moving, locking, grouping and copying items, the budget. The [[Catalogue|Catalogue]] lists every item.
+8. [[Templates, themes and sets|Templates-themes-and-sets]] — ready-made houses, colour themes, furniture sets, Surprise me.
+9. [[Floors and stairs|Floors-and-stairs]] — more storeys and the stairs between them.
+10. [[Lighting, weather and time of day|Lighting-weather-and-time]] — the sun, night lamps, rain and snow.
+11. [[Wi-Fi and security planning|Wi-Fi-and-security-planning]] — access point coverage and CCTV vision cones.
+12. [[Views and tools|Views-and-tools]] — the camera, the distance tool, labels, the heatmap, the minimap.
+13. [[The 2D plan|The-2D-plan]] — a top-down plan you can edit.
+14. [[Walkthrough|Walkthrough]] — walk around inside with the keyboard and mouse.
+15. [[Phones and tablets|Phones-and-tablets]] — the touch layout.
+16. [[Achievements and statistics|Achievements-and-statistics]] — the 15 achievements and the numbers behind your house.
+17. [[Saving, sharing and history|Saving-sharing-and-history]] — autosave, the library, share links and restore points.
+18. [[Export and print|Export-and-print]] — JSON, CSV, GLB, PNG, SVG, DXF and print to scale.
+19. [[Keyboard shortcuts|Keyboard-shortcuts]] and [[FAQ and troubleshooting|FAQ-and-troubleshooting]].
+
+| A street of neighbours | Night, with the lamps on |
+| --- | --- |
+| ![Party-wall neighbours and the street along the road](images/neighbours-street.png) | ![The house at night with lamps lit inside and out](images/night-lamps.png) |
 
 ## For contributors
 

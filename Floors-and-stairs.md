@@ -27,7 +27,7 @@ Both **All** toggles work in 3D only. On the 2D plan you see the active floor.
 
 ## Storey heights
 
-Each floor has its own floor-to-floor height, from 1 m to 6 m (3 m unless you change it), set in **Build → Room Settings → Storey height** for the active floor. Walls, furniture, lamps, the roof, dragging, the walkthrough eye height and the camera all follow it, and the floor list shows each storey's height. A low top storey (say 1.1 m) makes a loft knee wall under the roof.
+Each floor has its own floor-to-floor height, from 1 m to 6 m (3 m unless you change it), set in **Build → Room Settings → Storey height** for the active floor. **Reset** beside the field goes back to 3 m. Walls, furniture, lamps, the roof, dragging, the walkthrough eye height and the camera all follow it, and the floor list shows each storey's height. A low top storey (say 1.1 m) makes a loft knee wall under the roof.
 
 ## Stairs
 
