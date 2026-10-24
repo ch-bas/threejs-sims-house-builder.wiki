@@ -1,0 +1,91 @@
+# FAQ and troubleshooting
+
+## General
+
+**Do I need an account? Is my house uploaded anywhere?**
+No. The app is a static web page. Your house is stored in your browser's local storage, and a share link carries the house inside the link itself. Nothing is sent to a server.
+
+**Which browsers work?**
+Current desktop versions of Chrome, Edge, Firefox and Safari, and their mobile versions, with WebGL and hardware acceleration enabled. If the 3D view can't start, you'll see "WebGL Not Available" with suggestions: enable hardware acceleration, update your graphics drivers, or try another browser.
+
+**Where's my house if I switch computer or browser?**
+Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there. See [[Saving, sharing and history|Saving-sharing-and-history]].
+
+**Does clearing my browsing data delete my houses?**
+Yes, if you clear the site's data or cookies. Export anything you want to keep as JSON first. Private or incognito windows forget everything when they close.
+
+**Can I import my own 3D models?**
+No. The catalogue's items are built by the app. You can export the whole building as a GLB to use elsewhere.
+
+## Editing
+
+**An item won't move, turn or resize.**
+It's locked. Items lock themselves when placed and after every drag. Select it and press **Unlock** in the item editor. See [[Furnishing|Furnishing]].
+
+**An item has turned red and see-through.**
+It overlaps another item, a wall, a stairwell opening, or the porch, or (for a garden item) part of it is inside the house. Move it until the tint goes. The Placed Items list marks every colliding item with ⚠.
+
+**I can't place a tree (or a fence, or a pool) upstairs.**
+Garden items only go on the ground floor. Their tiles say so on upper floors.
+
+**A purchase asks whether to go over budget.**
+The house has a $25,000 budget. You can go over it; the app just checks first.
+
+**Loading a template asked me to confirm.**
+Anything that replaces the whole house asks first when the house on screen has work in it. Undo brings your house back either way, and a restore point is taken before the change.
+
+**Opening a friend's link replaced my house.**
+Open **Manage → Saved Layouts → History** and restore the point taken just before the link opened. Next time, paste the link into the **Paste-board** instead, which keeps their house alongside yours.
+
+**How do I get to the 2D plan on a tablet?**
+On a phone the switch is in the ⋯ tray. At tablet widths, press **2** on a keyboard, or use **Build → Zones → Draw zone**, which opens the plan.
+
+## Saving
+
+**The header says "Storage full — changes not saved".**
+The browser's storage for the site is full (it's usually about 5 MB). The likeliest culprit is a large floor-plan image. In order of preference:
+
+1. Remove or replace the floor-plan image (Build → Room Settings).
+2. Delete saved layouts or received houses you don't need (Manage → Saved Layouts).
+3. Delete recovered copies in History, after downloading any you want.
+4. Export the house as JSON so it's safe whatever happens.
+
+Restore points are already given up automatically before your house is, so deleting them won't help.
+
+**The header says "Saving is blocked in this browser".**
+The browser refuses to let the site store anything: usually a private window, blocked cookies or a strict privacy setting. Export a JSON file to keep your work, or allow site data for the page.
+
+**"Changed in another tab" appeared.**
+The same house is open in another tab, and that tab saved last. **Load** takes its version (Undo reverses this); **✕** keeps yours, which will be saved over it.
+
+## When things go wrong
+
+**The page says "Couldn't load the app".**
+Part of the app couldn't be downloaded, usually because a new version was being published as you loaded. The page reloads itself once automatically; if that doesn't help, it stops on this screen. Press **Reload**. Your saved house isn't touched.
+
+**The page says "Something went sideways".**
+The editor hit an error. Press **Reload**; that usually fixes it. If it fails again straight after reloading, the saved house itself may be what fails to open, and the screen offers **Start fresh, keep a copy**: your house is moved aside as a recovered copy (restore or download it from History) and you get an empty lot.
+
+**Printing gives the wrong scale.**
+Print at 100% with "fit to page" or "shrink to fit" turned off. If the sheet says "Not to scale", the chosen scale doesn't fit the paper; pick Auto, a smaller scale, or larger paper.
+
+**Print does nothing.**
+Printing opens a new window. Allow pop-ups for the site.
+
+**The editor feels slow.**
+Turn off **Outdoor scenery** (View options), the walkers and the weather, and keep to the walls pill's Cut or Down. On a phone the app already renders at a lower resolution.
+
+### The `?debug` overlay
+
+Add `?debug` to the address, for example `https://ch-bas.github.io/threejs-sims-house-builder/?debug`, to see the renderer's counters: draw calls and triangles in the last frame, live geometries, textures and shader programs, and frames rendered. The frame count stands still while nothing changes, because the editor only draws when something moves. This is useful to include in a performance bug report.
+
+## Known limitations
+
+- The building is one rectangular footprint (2–20 m a side in Room Settings) with up to four floors. Rooms are made with interior walls inside it.
+- Interior walls are just wall segments: the app doesn't detect rooms from walls that enclose a space. Zones are drawn separately.
+- The walkthrough needs a mouse and keyboard, and a click on the view to start looking around. It doesn't climb stairs.
+- A large floor-plan image can fill the browser's storage on its own.
+- The 2D plan and the exports show floors only: the roof, dormers, the slope of the site and the neighbours are 3D only.
+- Undo history doesn't survive a page reload; restore points do.
+
+Found something else? Please [open an issue](https://github.com/ch-bas/threejs-sims-house-builder/issues) with your browser, OS, and the steps to reproduce.

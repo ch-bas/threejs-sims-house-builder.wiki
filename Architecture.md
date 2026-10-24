@@ -1,0 +1,81 @@
+# Architecture
+
+The app is a Next.js 15 static export (`output: 'export'`) with React 18, raw Three.js (no react-three-fiber), Tailwind and a little Zustand. There's no backend and no runtime data fetching: everything runs in the browser, persistence is `localStorage`, and sharing is a URL. The project is deliberately light on runtime dependencies; please open an issue before adding one.
+
+This page is the map. For a file-by-file list see the README's [Module layout](https://github.com/ch-bas/threejs-sims-house-builder#module-layout), and for the reasoning behind individual decisions its [Design notes](https://github.com/ch-bas/threejs-sims-house-builder#design-notes).
+
+## Where the code lives
+
+```
+app/                      Next.js shell: layout (with the head script), page, error boundaries
+components/ui/            shadcn-style primitives (button, card, native select, …)
+components/room-organizer/
+  room-organizer.tsx      the orchestrator: wires hooks into contexts and composes the panels
+  lib/                    pure domain logic
+  three/                  Three.js scene builders
+  hooks/                  React glue: state, scene lifecycle, interaction
+  contexts/               React contexts for the editor and the selection
+  panels/                 presentational UI
+  canvas-2d/              the 2D renderer
+  plotcraft/              the SVG icon set
+```
+
+## The layers
+
+The layering inside `components/room-organizer/` is strict. Put new code in the lowest layer it can live in.
+
+- **`lib/`**: pure domain logic. No React, no Three.js. Types, the catalogue and constants, geometry and collision, snapping, schema migration and repair, persistence, the share-URL codec, themes, achievements, storeys, the site and street, dormers, stairs, version history and restore points, zones, and the plan exporters (`lib/plan-export/`: SVG, DXF, print to scale). Almost all unit tests are here.
+- **`three/`**: Three.js scene builders. No React. Furniture mesh builders live in `three/builders/builders-<category>.ts` and are registered in `three/furniture-builders.ts`. Also the room, walls, interior walls and openings, roof and dormers, terrain, entrance, neighbours, procedural CanvasTexture patterns, lighting, weather, overlays, and the GLB building export. The engine imports Three.js only through `three/three-runtime.ts`, which re-exports the named symbols the app uses so the bundler can drop the rest; to use a new symbol, add it there.
+- **`hooks/`**: the React glue. The layout store and reducer, undo history, the scene lifecycle (`use-three-scene.ts`), the effects that rebuild scene pieces (`use-scene-effects.ts`), dragging in both views (`use-item-drag.ts`, fed by `use-canvas-2d-interaction.ts` in 2D), placement, keyboard shortcuts, walkthrough, persistence and import/export.
+- **`contexts/`**: `RoomEditorContext` (layout, actions, history, collisions, engine state), `EditorViewContext` (carries the view store), `SelectionContext` (single and multi-select), and `HeldEditorContexts` (freezes the editor and selection for the closed drawer so it doesn't re-render).
+- **`panels/`**: presentational components. They read state through contexts and store selectors, not props; props are kept for one-off callbacks with side effects.
+- **`canvas-2d/render.ts`**: the pure top-down renderer behind the 2D plan, the minimap, the printed blueprint and the thumbnails. `get2DViewTransform` and `canvasToWorld` are the only source of plan ↔ world coordinates: never work out the scale or offsets anywhere else.
+
+## The data model
+
+`RoomLayout` is a **building**: it owns `floors[]`, the roof and dormers, the footprint (`width` × `height`, where `height` is the depth), the terrain, neighbours, frontage and entrance, the floor-plan image, and a house `id`. Each `FloorLayout` owns its items, interior walls, zones, floor and wall finishes, hidden walls and storey height. Types are in `lib/types.ts`.
+
+## State flow
+
+All changes to the house go through actions on `hooks/layout-reducer.ts`:
+
+```
+panel / hook  →  action  →  layoutReducer  →  layoutStore  →  selectors re-render subscribers
+                                                   │
+                                                   ├→ use-history (snapshots for undo)
+                                                   ├→ use-layout-persistence (autosave, restore points)
+                                                   └→ use-scene-effects (rebuild what changed)
+```
+
+- **Item actions target the active floor** through the reducer's `withActiveFloor` helper. New item operations should follow the same pattern.
+- **Undo is snapshot-based** at the layout level (`use-history.ts`, debounced, 50 entries), so any reducer action is undoable without extra code.
+- **No-op actions return the same state object.** A refused or unchanged mutation must hand back its input, or it creates an undo entry and an autosave with nothing visible. `patchItem` treats a `null` patch as "refused".
+- **Rules live in the reducer, not in callers.** Geometry changes refuse locked items, and wall-mounted items (doors, windows, cameras) are re-settled onto a wall after every move, align or rotate. A lock pins position, not existence: removal paths ignore locks.
+- **Collision checks** go through `hasCollisions(item, items, width, depth, { keepOut, interiorWalls, … })`. The porch and stairwell keep-out come from `useFloorKeepOut`, and hung decor uses its mount band (`lib/mount-band.ts`).
+
+## Stores
+
+Fast-changing state sits in Zustand stores read through selectors, so a change re-renders only the components showing it:
+
+- **`layoutStore`** (`hooks/use-layout-store.ts`) holds the layout and reuses `layoutReducer` unchanged. `use-layout-state.ts` is a thin adapter over it.
+- **The editor view store** (`hooks/editor-view-store.ts`) holds view settings, the catalogue search, the game mode and the time auto-cycle. Its context carries only the store, so components select the fields they need (`useViewSettings('view2D')`) instead of the whole view. It also applies view invariants, such as zone drawing only existing on the 2D plan.
+- **The save status** (saving, last saved, save error) has its own small store that only the header subscribes to.
+
+`SidebarDrawer` and `BottomHud` are memoised and get stable callbacks through `useEvent`, so an edit to the house doesn't re-render ~70 catalogue tiles.
+
+## Responsive layout
+
+The HUD has desktop, tablet and phone layouts. The media queries live in `lib/hud-layout.ts` and must match `app/globals.css`. Panels that cover the canvas carry `data-scene-occluder`; the camera framing (`lib/scene-insets.ts`) and the 2D plan fit (`lib/plan-view-fit.ts`) use those rectangles to place the house in the free space. The Design notes cover the details.
+
+## Adding a furniture item
+
+1. Add the catalogue entry to `FURNITURE_CATALOG` in `lib/constants.ts`.
+2. Write a mesh builder in `three/builders/builders-<category>.ts` and register it in `three/furniture-builders.ts`.
+
+Placement, dragging, collision, persistence, sharing and undo then work without further changes. Check it in 3D and on the 2D plan.
+
+## A feature that changes the plan
+
+The 2D plan, minimap, blueprint, SVG and DXF all draw from floor data and know nothing about the 3D-only build. A feature that changes the footprint or the usable floor must be drawn in all of them, or the plan misleads. Shared plan maths lives in `lib/plan-export/plan-geometry.ts`.
+
+See also [[Rendering|Rendering]] and [[Data safety|Data-safety]].

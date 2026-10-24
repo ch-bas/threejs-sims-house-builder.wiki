@@ -1,0 +1,55 @@
+# Export and print
+
+Every export is in **Manage → Export / share**, except the screenshot, which is in **Manage → Camera**. Files are named after the house, plus the floor where it matters: `maple-cottage-ground-floor.svg`, `maple-cottage-all-floors.dxf`. Names in any alphabet are kept (`дом-мечты.glb`); characters that aren't safe in a file name are dropped.
+
+![The Export / share buttons with the print options open](images/export-and-library.png)
+
+## What each button does
+
+| Button | Gives you | Covers |
+| --- | --- | --- |
+| **JSON** | The complete house as a `.json` file, floor-plan image included. Re-import it with **Import**. | The whole house |
+| **Import** | Loads a `.json` file. Asks first if the house on screen has work in it; Undo brings it back. Files far too large to be a house are refused. | The whole house |
+| **CSV** | An inventory: one row per item with floor, size, price, position, rotation, mirrored, locked and zone. | Every floor |
+| **Schedule** | A schedule CSV: items grouped per floor with quantities and totals. | Every floor |
+| **GLB** | A 3D model (glTF binary) of the whole building: every storey, the roof and dormers, every wall and item, with parts named after the house, floor and item. Opens in any glTF viewer or Blender. | The whole building, whatever the view shows |
+| **Print** | The raster blueprint, in a new window, ready to print or save as PDF. | The active floor |
+| **SVG** | A scalable vector plan with dimensions, a north arrow, a scale bar, zones, Wi-Fi and camera coverage, and an item schedule under the plan. | The active floor |
+| **DXF** | A CAD drawing in metres (AutoCAD 2000 format). | The active floor |
+| **SVG · all floors** | Every floor stacked on one sheet, each with its schedule. Only for houses with more than one floor. | Every floor |
+| **DXF · all floors** | Every floor side by side, on the same layers. Only for houses with more than one floor. | Every floor |
+| **Print / PDF (to scale)** | A print-to-scale sheet with a title block; see below. | The active floor, or every floor |
+| **Link** | A share link; see [[Saving, sharing and history|Saving-sharing-and-history]]. | The whole house, without the floor-plan image |
+
+Both CSV files start with a byte-order mark, so Excel opens them with the right characters.
+
+**Screenshot PNG** (Manage → Camera) saves what's on screen, 3D or the 2D plan, at the canvas's resolution. It's disabled during the walkthrough.
+
+## The DXF
+
+The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD and other CAD software. Its layers are WALLS, INTERIOR, OPENINGS, FURNITURE, LABELS, STAIRWELL, COVERAGE and DIMENSIONS, so you can switch parts off. Units are metres.
+
+## Print to scale
+
+**Print / PDF (to scale)** folds open a set of options:
+
+- **Paper**: A4, A3 or Letter.
+- **Orientation**: Auto, Portrait or Landscape.
+- **Scale**: Auto (the largest standard scale that fits) or a fixed 1:20, 1:25, 1:50, 1:75, 1:100, 1:125, 1:200, 1:250, 1:500 or 1:1000.
+- **Include items outside the walls** (on by default). Turning it off leaves out the garden, so one far-off tree can't force a tiny scale. Doors, windows and wall cameras always stay.
+- **Item schedule under each plan**: a table of the items, which may run onto the next page without changing the plan's scale.
+- **Every floor, one per page** (houses with more than one floor): each storey on its own page, all at one shared scale so they line up page to page.
+
+Under the options, a line shows the result, for example "1:100 (A4 portrait)". If a fixed scale can't fit the paper, it says "Not to scale" and the sheet is shrunk to fit.
+
+**Print** opens the sheet in a new window and the browser's print dialog; choose "Save as PDF" to get a file. Allow pop-ups for the site if nothing appears.
+
+For the best results, print at 100% (no "fit to page") so the declared scale is true on paper.
+
+## The blueprint
+
+The plain **Print** button is quicker: a raster drawing of the active floor, sized to its content, with zones and coverage. Garden items are on it too; if some are so far out that the house would shrink below half its size, they're listed under "Off the plan" with their distance instead. It also prints an empty floor.
+
+## What the plans include
+
+All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: outside and interior walls, doors (swinging the right way when mirrored) and windows, items, stairs with their treads and the stairwell void on the floor above, the recessed entrance, zones, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.

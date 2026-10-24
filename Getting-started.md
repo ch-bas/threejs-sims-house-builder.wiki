@@ -1,0 +1,62 @@
+# Getting started
+
+Open <https://ch-bas.github.io/threejs-sims-house-builder/> in a desktop browser (phones and tablets work too, see [[Phones and tablets|Phones-and-tablets]]). The first time, a welcome dialog lists a few tips; press **Let's build** to close it. It won't come back.
+
+You start on an empty 8 m × 8 m lot with one storey, a road along the front and a garden behind. Everything you do is saved in your browser as you go.
+
+![The editor on a desktop screen](images/editor-3d.png)
+
+## The screen
+
+| Where | What it is |
+| --- | --- |
+| Top left | The **lot badge**: the house name, how many floors it has and which one you're on. The button beside it opens the side panels (also **P**). |
+| Top centre | **Stats**: items, floors, room size, cost against the $25,000 budget, and the save status ("Saved just now", or a warning if saving fails). |
+| Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: **Up**, **Cut** or **Down**. |
+| Bottom left | **Build Tools**: the categories for the current mode, and the **Camera** pad. |
+| Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |
+| Bottom right | The **mode panel**: furniture value, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
+
+### Modes
+
+- **DESIGN** shows the structure tools: **Openings** (doors, windows, stairs) and **Walls** (draw interior walls, paint, stamp room shapes). It opens the side panel's Build tab.
+- **FURNISH** shows the furniture categories (Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Decor, Tech, Security, Outdoor, People). It opens the Buy tab.
+- **EXPLORE** hides the build tools and walks you through the house in first person. See [[Walkthrough|Walkthrough]].
+
+Switching mode picks the matching side-panel tab; a tab you choose yourself afterwards stays until the next mode change.
+
+### The side panels
+
+The panels button (or **P**) opens a drawer with four tabs:
+
+- **Build**: floors, Room Settings (name, width, depth, storey height, floor colour, floor-plan image), Walls & Floor patterns, Zones, Roof, Site.
+- **Buy**: the full catalogue with search and category filters, Furniture Sets, and the Placed Items list.
+- **Style**: Themes, Time of Day and weather, and the size panel for the selected item.
+- **Manage**: Camera presets and Screenshot PNG, Layout actions (arrange, Surprise me, lock all, clear, export and share), Templates, Saved Layouts, Statistics, Achievements and the Shortcuts card.
+
+![The four side-panel tabs: Build, Buy, Style and Manage](images/drawer-tabs.png)
+
+## Moving the camera
+
+- **Mouse**: left-drag to orbit, right-drag to pan, wheel to zoom.
+- **Camera pad** (bottom left): the up and down arrows tilt the camera, left and right orbit around the house, the slider zooms, and the centre button fits the room in view.
+- **Presets**: Manage → Camera has Isometric, Top-down, Front, Corner and Fit to room.
+- **F** frames the selected item.
+
+The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides the walls facing the camera, **Down** lowers them all for a clear look at the floor.
+
+## Your first room
+
+1. Open **Build → Room Settings** and give the house a name, a width and a depth (2–20 m each). Typed sizes apply when you press Enter or leave the field.
+2. Press **FURNISH**, pick a category in Build Tools, and drag a tile from the catalogue strip onto the lot. It lands where you let go. Clicking a tile instead drops the item in the middle of the room.
+3. Click the item to select it. A small editor opens beside it with Rotate, Mirror, Lock/Unlock, Copy and Centre, size sliders, a colour picker and **Demolish**.
+4. New items are **locked** so you can't knock them by accident. Press **Unlock** in the editor, then drag the item or nudge it with the arrow keys. It locks again when you let go.
+5. Made a mistake? **Ctrl+Z** undoes it (**Ctrl+Shift+Z** or **Ctrl+Y** redoes). Undo covers every change, including loading a template.
+
+Prefer to start from something? **Manage → Templates** has Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment and a furnished Two-Story Home. Loading one over a house with work in it asks first, and Undo brings your house back.
+
+## Where to go next
+
+- [[Building the house|Building-the-house]] for walls, doors, windows, paint, the roof and the street.
+- [[Furnishing|Furnishing]] for everything about items.
+- [[Keyboard shortcuts|Keyboard-shortcuts]] for the full list of keys.

@@ -1,0 +1,1 @@
+[Open the app](https://ch-bas.github.io/threejs-sims-house-builder/) · [Source on GitHub](https://github.com/ch-bas/threejs-sims-house-builder) · [Report an issue](https://github.com/ch-bas/threejs-sims-house-builder/issues) · MIT licence
