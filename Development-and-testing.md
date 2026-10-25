@@ -2,7 +2,7 @@
 
 ## Setting up
 
-You need Node.js 22 or newer (the jsdom test environment needs it; CI uses 22) and npm.
+You need Node.js 22.22.2 or newer and npm. `package.json` declares it under `engines`, and `.nvmrc` pins Node 22, which is what CI uses; on Node 20 the jsdom tests crash.
 
 ```bash
 git clone https://github.com/ch-bas/threejs-sims-house-builder.git
@@ -16,37 +16,48 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Dev server at <http://localhost:3000> (Next moves to 3001 if 3000 is taken). |
-| `npm run build` | Production build. The app is a static export, so the output is plain files in `out/`. |
-| `npm run typecheck` | `tsc --noEmit`. |
-| `npm run lint` | ESLint over `app/`, `components/` and `lib/`. |
+| `npm run build` | Production build. The app is a static export, so the output is plain files in `out/`. A `postbuild` step then adds the Content-Security-Policy to every page (see below). |
+| `npm start` | Serves the built `out/` folder locally (`serve`, fetched by `npx`). `next start` doesn't work on a static export. |
+| `npm run typecheck` | `next typegen && tsc --noEmit`: Next writes its route types first, then TypeScript checks the whole project. |
+| `npm run lint` | ESLint 10 over `app/`, `components/` and `lib/`, configured in the flat `eslint.config.mjs`. |
 | `npm run test` | The Vitest unit suite, once. |
 | `npm run test:watch` | Vitest in watch mode. |
 
-To try a production build locally, serve the `out/` folder with any static file server (for example `npx serve out`). `next start` doesn't serve a static export. Setting `GITHUB_PAGES=true` during the build adds the `/threejs-sims-house-builder` base path used on GitHub Pages.
+Setting `GITHUB_PAGES=true` during the build adds the `/threejs-sims-house-builder` base path used on GitHub Pages.
+
+### The Content-Security-Policy
+
+GitHub Pages can't send headers, so the policy is a `<meta http-equiv="Content-Security-Policy">` that `scripts/add-csp.mjs` writes into every HTML file in `out/` after the build. Only the app's own scripts run: the few inline scripts Next writes are allowed by their hash, computed from that build, and nothing loads from other sites. The step fails the build if a page has an inline event handler (an `on…=` attribute), because the policy would silently block it; attach handlers in code instead. It's safe to run twice.
 
 ## The CI gates
 
-`.github/workflows/ci.yml` runs on every pull request and every push to `main`:
+`.github/workflows/ci.yml` is the only workflow. Its `test` job runs on every pull request and every push to `main`:
 
 1. `npm ci`
-2. `npx tsc --noEmit`
-3. `npm run lint -- --max-warnings=0`
-4. `npm run test`
-5. `npm run build`
+2. `npm audit --omit=dev --audit-level=high`: no production dependency may have a known high or critical advisory
+3. `npm run typecheck`
+4. `npm run lint -- --max-warnings=0`: a warning fails CI
+5. `npm run test`
+6. `npm run build` with `GITHUB_PAGES=true`, so a pull request checks the very build `main` deploys
+7. `node scripts/add-csp.mjs`, the Content-Security-Policy step
 
-Branch protection on `main` requires this check, so every change lands through a pull request. Run the same three locally before pushing:
+Branch protection on `main` requires this check, so every change lands through a pull request. On `main`, the deploy and release jobs only run after it passes; see [[Releasing|Releasing]]. Run the checks locally before pushing:
 
 ```bash
 npm run typecheck && npm run lint -- --max-warnings=0 && npm run test
 ```
 
+Add `npm audit --omit=dev --audit-level=high` when you've changed dependencies, and `npm run build` when you've touched anything the static export or the policy depends on (`app/`, inline scripts, `next.config.mjs`).
+
 ## Code conventions
 
-- **TypeScript is strict**, with no `any`, plus `exactOptionalPropertyTypes` and `verbatimModuleSyntax`. Pass an optional field through with a conditional spread (`...(x.terrain ? { terrain: x.terrain } : {})`) rather than `terrain: x.terrain`. Where `undefined` genuinely means "clear", say so in the input type rather than casting at the call site. In tests, leave a key out instead of setting it to `undefined`.
+- **TypeScript 6, strict**, with no `any`, plus `exactOptionalPropertyTypes` and `verbatimModuleSyntax`. Pass an optional field through with a conditional spread (`...(x.terrain ? { terrain: x.terrain } : {})`) rather than `terrain: x.terrain`. Where `undefined` genuinely means "clear", say so in the input type rather than casting at the call site. In tests, leave a key out instead of setting it to `undefined`.
 - **Lint is type-aware**: unhandled promises, non-exhaustive `switch`es over unions (a `default:` counts) and value imports of types all fail CI.
+- **ESLint** runs on a flat config (`eslint.config.mjs`) with the same rules as before the move to ESLint 10: Next's core web vitals set plus the project's own.
 - **Imports** are alphabetised (`import/order`, no blank lines between groups). `no-console` allows only `console.warn` and `console.error`.
 - **Layers**: pure logic in `lib/`, Three.js in `three/`, React glue in `hooks/`, UI in `panels/`. See [[Architecture|Architecture]].
 - Don't add runtime dependencies without opening an issue first.
+- **New modules** get a line in [docs/architecture.md](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/docs/architecture.md) in the same pull request; `lib/docs-drift.test.ts` fails otherwise. See [[Architecture|Architecture]].
 
 ## Unit tests
 

@@ -129,7 +129,7 @@ Garden items go on the ground floor only, outside the house. Pick one up from it
 
 | Item | Size | Price | Notes |
 | --- | --- | --- | --- |
-| Adult | 0.5 × 0.3 × 1.75 | free | An animated mannequin; its colour paints the body. |
+| Adult | 0.5 × 0.3 × 1.75 | free | An animated, dressed mannequin; its colour is the top. |
 | Pet | 0.45 × 0.65 × 0.4 | free | A dog. |
 
 People are there for scale. See [[Furnishing|Furnishing]] for the mannequin model and the walkers.

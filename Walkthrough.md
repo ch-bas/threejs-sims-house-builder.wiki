@@ -64,6 +64,7 @@ See [[Phones and tablets|Phones-and-tablets]].
 - You can't walk through furniture, interior walls or outside walls: you slide along sofas and partitions, and pass through doorways. Rugs are walked over.
 - Every wall and the roof stand up while you walk, whatever the walls pill says; your Up, Cut or Down choice comes back when you leave.
 - Lower storeys have a ceiling.
+- If the walkers are on, they keep wandering, sitting down and giving way to each other on the floor you're on. They don't block you or step aside for you: you walk through them. See [[Furnishing|Furnishing]].
 - Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
 - Undo and redo still work; the other editing shortcuts, including copy, paste and duplicate, are switched off.
 

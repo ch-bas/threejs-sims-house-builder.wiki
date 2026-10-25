@@ -30,7 +30,7 @@ While an item is dragged, its meshes are moved directly and nothing is dispatche
 Every path that removes something from the scene must free its GPU resources through the helpers in `three/builder-utils.ts`: `disposeObject` and `removeAndDispose` (geometries, materials, textures, shadow maps), and `disposeScene` when the editor unmounts. Skipping them leaks GPU memory on every rebuild.
 
 - Procedural textures (wall and floor patterns) are cached in an LRU (`three/texture-lru.ts`) that disposes what it evicts.
-- Placed and walking people share the cached `people.glb` geometry. It's marked with `markSharedGeometry` (a WeakSet that `disposeObject` skips) and released when the editor unmounts.
+- Placed and walking people share the cached `people.glb` geometry. It's marked with `markSharedGeometry` (a WeakSet that `disposeObject` skips) and released when the editor unmounts. Outfits don't copy it: at load its triangles are sorted into body regions, and each person draws a view of the same index and attributes with one material per run of same-coloured regions (at most five draws per mesh). Hair is built once and hung on each clone's head bone. Don't mutate a person's geometry.
 - Clone rigged people with `SkeletonUtils.clone`, never plain `.clone()`: a plain clone shares the live skeleton and breaks anything that serialises the graph, such as the GLB export.
 
 ## Lighting and shadows

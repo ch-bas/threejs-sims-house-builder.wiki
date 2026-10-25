@@ -3,7 +3,7 @@
 ## General
 
 **Do I need an account? Is my house uploaded anywhere?**
-No. The app is a static web page. Your house is stored in your browser's local storage, and a share link carries the house inside the link itself. Nothing is sent to a server.
+No. The app is a static web page. Your house is stored in your browser's local storage, and a share link carries the house inside the link itself. Nothing is sent to a server, and the site's Content-Security-Policy stops the page from loading anything from other sites.
 
 **Which browsers work?**
 Current desktop versions of Chrome, Edge, Firefox and Safari, and their mobile versions, with WebGL and hardware acceleration enabled. If the 3D view can't start, you'll see "WebGL Not Available" with suggestions: enable hardware acceleration, update your graphics drivers, or try another browser.
@@ -77,6 +77,9 @@ The browser refuses to let the site store anything: usually a private window, bl
 The same house is open in another tab, and that tab saved last. **Load** takes its version (Undo reverses this); **✕** keeps yours, which will be saved over it.
 
 ## When things go wrong
+
+**A link opened a page saying "Nothing built here".**
+The address doesn't exist on the site, often a typo or an old bookmark. Press **Back to the builder**; your saved house is still there.
 
 **The page says "Couldn't load the app".**
 Part of the app couldn't be downloaded, usually because a new version was being published as you loaded. The page reloads itself once automatically; if that doesn't help, it stops on this screen. Press **Reload**. Your saved house isn't touched.

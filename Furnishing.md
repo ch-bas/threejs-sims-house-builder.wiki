@@ -126,11 +126,19 @@ With two or more items selected, the **Align** card at the top of the side panel
 
 **FURNISH → People** has an **Adult** and a **Pet**, both free. They're there to give a sense of scale.
 
-- The Adult is an animated mannequin that stands in a relaxed idle pose. Its colour paints the body, and resizing it scales the whole figure evenly.
-- The mannequin model (about 420 KB) is only downloaded once the house has a person in it or the walkers are on. Until it arrives, or if it can't be downloaded, a simple jointed figure stands in.
-- **Show walkers** (the person button in the mode panel) adds three people who wander around the active floor. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, idle or chat for a moment, and walk on. They're not items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
+- The Adult is an animated mannequin that stands in a relaxed idle pose, dressed in a top, trousers or shorts and shoes, with a skin tone and a hair style (short, buzzed, long, a bun, or bald). Its colour is the colour of the top; the rest of the outfit follows from the item itself, so a person keeps their look when you reload or move them. Resizing it scales the whole figure evenly.
+- The mannequin model (about 730 KB) is only downloaded once the house has a person in it or the walkers are on. Until it arrives, or if it can't be downloaded, a simple jointed figure stands in.
+
+![Five placed people, each dressed differently, in a furnished living room](images/people-dressed.png)
+
+- **Show walkers** (the person button in the mode panel) adds three people, each dressed differently, who wander around the active floor. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, and idle or chat for a moment; now and then they dance, reach for something or pick something up instead. They walk on afterwards.
+- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. Each place takes one walker; a sofa or bench has places for more than one, side by side. Corner sofas aren't used. Moving or removing the seat stands the sitter up.
+- **Walkers give way to each other.** A walker with someone just ahead stops, waits a moment, then carries on or heads somewhere else.
+- Walkers aren't items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
 
 ![Three walkers finding their way round a furnished ground floor](images/walkers.png)
+
+![Two walkers sitting in the armchairs while a third walks past](images/walkers-sitting.png)
 
 ### Lamps, Wi-Fi and cameras
 

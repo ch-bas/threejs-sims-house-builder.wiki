@@ -2,12 +2,16 @@
 
 The app is a Next.js 15 static export (`output: 'export'`) with React 18, raw Three.js (no react-three-fiber), Tailwind and a little Zustand. There's no backend and no runtime data fetching: everything runs in the browser, persistence is `localStorage`, and sharing is a URL. The project is deliberately light on runtime dependencies; please open an issue before adding one.
 
-This page is the map. For a file-by-file list see the README's [Module layout](https://github.com/ch-bas/threejs-sims-house-builder#module-layout), and for the reasoning behind individual decisions its [Design notes](https://github.com/ch-bas/threejs-sims-house-builder#design-notes).
+This page is the map. For a file-by-file list see [docs/architecture.md](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/docs/architecture.md) in the repository, and for the reasoning behind individual decisions [docs/design-notes.md](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/docs/design-notes.md).
+
+`docs/architecture.md` is kept honest by a unit test, `lib/docs-drift.test.ts`: it fails when a source file under `components/room-organizer/` has no line there, or when the furniture count it states (or the README's) differs from the catalogue. A new module gets its line in the same pull request.
 
 ## Where the code lives
 
 ```
-app/                      Next.js shell: layout (with the head script), page, error boundaries
+app/                      Next.js shell: layout (with the head script), page, error boundaries, the 404 page, icons and manifest
+docs/                     architecture.md (the module layout, file by file) and design-notes.md
+scripts/                  the CSP post-build step, and the icon and people.glb generators
 components/ui/            shadcn-style primitives (button, card, native select, …)
 components/room-organizer/
   room-organizer.tsx      the orchestrator: wires hooks into contexts and composes the panels
@@ -24,8 +28,8 @@ components/room-organizer/
 
 The layering inside `components/room-organizer/` is strict. Put new code in the lowest layer it can live in.
 
-- **`lib/`**: pure domain logic. No React, no Three.js. Types, the catalogue and constants, geometry and collision, snapping, schema migration and repair, persistence, the share-URL codec, themes, achievements, storeys, the site and street, dormers, stairs, version history and restore points, zones, the walkthrough's world (`walk-world.ts`: floors, treads and the lot; `walk-collision.ts`: furniture, shell and neighbour colliders; `walk-spawn.ts`; `walk-interact.ts` for seats), walker navigation (`npc-path.ts`, a grid with A*), the hard budget (`budget.ts`), the placement preview's maths (`placement-ghost.ts`), and the plan exporters (`lib/plan-export/`: SVG, DXF, print to scale). Almost all unit tests are here.
-- **`three/`**: Three.js scene builders. No React. Furniture mesh builders live in `three/builders/builders-<category>.ts` and are registered in `three/furniture-builders.ts`. Also the room, walls, interior walls and openings, roof and dormers, terrain, entrance, neighbours, procedural CanvasTexture patterns, lighting, weather, overlays, and the GLB building export. The engine imports Three.js only through `three/three-runtime.ts`, which re-exports the named symbols the app uses so the bundler can drop the rest; to use a new symbol, add it there.
+- **`lib/`**: pure domain logic. No React, no Three.js. Types, the catalogue and constants, geometry and collision, snapping, schema migration and repair, persistence, the share-URL codec, themes, achievements, storeys, the site and street, dormers, stairs, version history and restore points, zones, the walkthrough's world (`walk-world.ts`: floors, treads and the lot; `walk-collision.ts`: furniture, shell and neighbour colliders; `walk-spawn.ts`; `walk-interact.ts` for seats), walker navigation (`npc-path.ts`, a grid with A*) and the seats walkers can sit on (`npc-seats.ts`), the hard budget (`budget.ts`), the placement preview's maths (`placement-ghost.ts`), and the plan exporters (`lib/plan-export/`: SVG, DXF, print to scale). Almost all unit tests are here.
+- **`three/`**: Three.js scene builders. No React. Furniture mesh builders live in `three/builders/builders-<category>.ts` and are registered in `three/furniture-builders.ts`. The people model (`people-model.ts`) and how each person is dressed (`people-outfits.ts`: the shared mannequin geometry is split into body regions, one material per region, with hair hung on the head bone). Also the room, walls, interior walls and openings, roof and dormers, terrain, entrance, neighbours, procedural CanvasTexture patterns, lighting, weather, overlays, and the GLB building export. The engine imports Three.js only through `three/three-runtime.ts`, which re-exports the named symbols the app uses so the bundler can drop the rest; to use a new symbol, add it there.
 - **`hooks/`**: the React glue. The layout store and reducer, undo history, the scene lifecycle (`use-three-scene.ts`), the effects that rebuild scene pieces (`use-scene-effects.ts`), dragging in both views (`use-item-drag.ts`, fed by `use-canvas-2d-interaction.ts` in 2D), placement and the placement preview (`use-placement-ghost.ts`), keyboard shortcuts, the walkthrough, the walkers (`use-npcs.ts`), achievements, persistence and import/export.
 - **`contexts/`**: `RoomEditorContext` (layout, actions, history, collisions, engine state), `EditorViewContext` (carries the view store), `SelectionContext` (single and multi-select), and `HeldEditorContexts` (freezes the editor and selection for the closed drawer so it doesn't re-render).
 - **`panels/`**: presentational components. They read state through contexts and store selectors, not props; props are kept for one-off callbacks with side effects.
@@ -65,7 +69,7 @@ Fast-changing state sits in Zustand stores read through selectors, so a change r
 
 ## Responsive layout
 
-The HUD has desktop, tablet and phone layouts. The media queries live in `lib/hud-layout.ts` and must match `app/globals.css`. Panels that cover the canvas carry `data-scene-occluder`; the camera framing (`lib/scene-insets.ts`) and the 2D plan fit (`lib/plan-view-fit.ts`) use those rectangles to place the house in the free space. The Design notes cover the details.
+The HUD has desktop, tablet and phone layouts. The media queries live in `lib/hud-layout.ts` and must match `app/globals.css`. Panels that cover the canvas carry `data-scene-occluder`; the camera framing (`lib/scene-insets.ts`) and the 2D plan fit (`lib/plan-view-fit.ts`) use those rectangles to place the house in the free space. The [design notes](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/docs/design-notes.md) cover the details.
 
 ## Adding a furniture item
 
