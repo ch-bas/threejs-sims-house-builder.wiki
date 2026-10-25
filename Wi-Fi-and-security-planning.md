@@ -18,7 +18,7 @@ Placing your first access point earns the "Wi-Fi Everywhere" achievement.
 
 ## Security cameras
 
-Cameras have their own category: **FURNISH → Security** (or **Buy → Catalog → Security** in the side panel). Instead of item tiles, it shows five camera types, each with the number of real models behind it:
+Cameras have their own category: **FURNISH → Security** (or **Buy → Catalogue → Security** in the side panel). Instead of item tiles, it shows five camera types, each with the number of real models behind it:
 
 | Type | Description in the menu | Example model |
 | --- | --- | --- |

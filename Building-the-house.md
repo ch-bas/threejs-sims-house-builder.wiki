@@ -9,12 +9,12 @@ The house is a rectangle of outside walls, split into rooms by interior walls yo
 - **Layout Name**: the house name, shown in the lot badge and used for file names when you export.
 - **Width** and **Depth**: 2–20 m each. The value applies when you press Enter or leave the field. Doors, windows and wall cameras move with their walls, and zones are kept inside the house.
 - **Storey height**: the active floor's floor-to-floor height, 1–6 m (3 m by default). Try 2.5 m for a basement or 1.1 m for a loft knee wall; everything above stacks on it. Once you've changed it, a **Reset** button beside the field puts it back to the standard 3 m.
-- **Floor Color** for the active floor.
+- **Floor colour** for the active floor.
 - **Floor Plan Image**: upload a drawing of the house to trace over, with opacity, fit and a 3D relief effect. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 
 ## Walls: Up, Cut and Down
 
-The walls pill (top right) only changes the view, never the house:
+The walls pill (top right) only changes the view, never the house. Its first button, **2D**, switches to the [[2D plan|The-2D-plan]]; the other three choose how the walls stand:
 
 - **Up**: every wall standing. With **All** floors on, this shows the whole building with its roof.
 - **Cut**: the walls between you and the room are hidden as you orbit. This is the usual working view.

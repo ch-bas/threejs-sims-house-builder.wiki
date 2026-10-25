@@ -39,7 +39,7 @@ Garden items are solid outside, like furniture is indoors.
 
 ## Sitting down
 
-Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and press **E**. You sit down facing the nearest TV in front of the seat, or the way the seat faces if there's no TV. Press **E** again, or take a step, to stand up where you were. A garden bench works too.
+Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and press **E**. You sit down facing the nearest TV in front of the seat, or the way the seat faces if there's no TV. Press **E** again, or take a step, to stand up where you were. A garden bench works too. Sitting and standing ease you into place, unless the system's "reduce motion" setting is on, in which case they happen in one step.
 
 ## Time of day
 
@@ -63,7 +63,7 @@ See [[Phones and tablets|Phones-and-tablets]].
 - Your eye height follows the storey height of the floor you're on.
 - You can't walk through furniture, interior walls or outside walls: you slide along sofas and partitions, and pass through doorways. Rugs are walked over.
 - Every wall and the roof stand up while you walk, whatever the walls pill says; your Up, Cut or Down choice comes back when you leave.
-- Lower storeys have a ceiling.
+- Lower storeys have a ceiling. On the top storey the ceiling is plain plaster just under the roof, not the underside of the shingles, and each dormer opens into the room, so you can see its window from inside.
 - If the walkers are on, they keep wandering, sitting down and giving way to each other on the floor you're on. They don't block you or step aside for you: you walk through them. See [[Furnishing|Furnishing]].
 - Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
 - Undo and redo still work; the other editing shortcuts, including copy, paste and duplicate, are switched off.

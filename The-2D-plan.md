@@ -1,6 +1,6 @@
 # The 2D plan
 
-The 2D plan is a top-down drawing of the active floor that you can edit, just like the 3D view. Press **2** to switch between them. On a phone, the 2D/3D switch is in the **⋯** tray (see [[Phones and tablets|Phones-and-tablets]]).
+The 2D plan is a top-down drawing of the active floor that you can edit, just like the 3D view. Press **2**, or the **2D** switch at the head of the walls pill (top right), to switch between them; the switch stays lit while the plan is showing. On a phone, the 2D/3D switch is in the **⋯** tray instead (see [[Phones and tablets|Phones-and-tablets]]).
 
 ![The 2D plan of the ground floor, with zones, stairs and the garden](images/plan-2d.png)
 
@@ -31,7 +31,7 @@ The plan is measured once when you press and stays still while you drag, so drag
 - A drag released over a panel or off the plan is cancelled and the item goes back.
 - There's no pinch zoom on the plan; a second finger cancels a drag in progress.
 
-Controls that only make sense in 3D (the walls pill, the **All** floors toggles, the minimap, walkers, camera cones and the time of day) are disabled on the plan, with a "switch back to 3D view" tooltip.
+Controls that only make sense in 3D (the walls pill's **Up**, **Cut** and **Down**, the **All** floors toggles, the minimap, walkers, camera cones and the time of day) are disabled on the plan, with a "switch back to 3D view" tooltip.
 
 ## Room zones
 

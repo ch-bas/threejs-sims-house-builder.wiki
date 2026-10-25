@@ -20,11 +20,11 @@ From top to bottom:
 2. **Catalogue row**: tiles with each item's name and price, scrolling sideways.
 3. **Mode bar**: **Undo**, **Redo**, **EXPLORE / DESIGN / FURNISH**, and **⋯**.
 
-At the top of the screen are the panels button (which opens the side panels full-screen), the floor buttons with **+** and **All**, and the walls pill (**Up**, **Cut**, **Down**).
+At the top of the screen are the panels button (which opens the side panels full-screen), the floor buttons with **+** and **All**, and the walls pill (**Up**, **Cut**, **Down**). On a phone the pill has no 2D switch; that one is in the tray.
 
 ### The ⋯ tray
 
-**⋯** folds out the rest of the controls above the mode bar: the furniture value with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, camera cones, walkers and View options.
+**⋯** folds out the rest of the controls above the mode bar: the cost with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, camera cones, walkers and View options.
 
 While the [[hard budget|Budget]] is on, the funds left stay on the dock as a row of their own above the mode bar, with the switch beside them, so you can see why a tile is greyed out without opening the tray.
 
@@ -58,7 +58,7 @@ Status messages and achievement toasts show one at a time near the top and never
 
 On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above the dock. There's no pinch zoom on the plan.
 
-At tablet widths there's no on-screen 2D switch: the **2** key switches views if you have a keyboard, and **Build → Zones → Draw zone** also opens the plan.
+On a tablet, as on a desktop, the **2D** switch sits at the head of the walls pill (top right): tap it to show the plan and again to go back to 3D. No keyboard needed. A phone on its side counts as a phone and keeps the switch in the tray.
 
 ## Walking through the house
 

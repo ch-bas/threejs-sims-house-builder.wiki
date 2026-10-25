@@ -56,7 +56,7 @@ Anything that replaces the whole house asks first when the house on screen has w
 Open **Manage → Saved Layouts → History** and restore the point taken just before the link opened. Next time, paste the link into the **Paste-board** instead, which keeps their house alongside yours.
 
 **How do I get to the 2D plan on a tablet?**
-On a phone the switch is in the ⋯ tray. At tablet widths, press **2** on a keyboard, or use **Build → Zones → Draw zone**, which opens the plan.
+Tap the **2D** switch at the head of the walls pill (top right); tap it again to go back to 3D. On a phone the switch is in the ⋯ tray.
 
 ## Saving
 

@@ -6,7 +6,7 @@ Nothing leaves your computer unless you send it. The house is stored in your bro
 
 ## Autosave
 
-Every change is saved about a second and a half after you stop. The header shows the state: "Auto-save on", "Saving…", "Saved just now" or "Saved 3m ago".
+Every change is saved about a second and a half after you stop. The header shows the state: "Auto-save on", "Saving…", "Saved just now", "Saved 40 s ago" or "Saved 3 min ago".
 
 If a save fails, the header says so in place of "Saved" and explains why:
 
@@ -51,7 +51,7 @@ To keep a friend's house without replacing yours, paste their link into **Manage
 - one when you close the page;
 - one before anything replaces the whole house: opening a share link, loading a template, a saved layout or a received house, restoring another point, importing JSON, or loading another tab's version.
 
-Each row names the house it belongs to, says how long ago it was taken and what changed since the previous one (items and floors added or removed), with a thumbnail. **Restore** brings it back, and Undo reverses the restore.
+Each row names the house it belongs to, says how long ago it was taken ("3 min ago", "2 h ago", "4 days ago") and what changed since the previous one (items and floors added or removed), with a thumbnail. **Restore** brings it back, and Undo reverses the restore.
 
 Restore points are the first thing given up when storage runs short, so they never stop your house from saving. They don't include the floor-plan image; restoring puts the image back only if it's the same one that point was taken with. The history keeps the ten most recent points.
 

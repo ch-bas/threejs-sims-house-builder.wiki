@@ -4,7 +4,7 @@ Every house has a **$25,000** budget, shared by all its floors. By default it on
 
 ## The soft budget (the default)
 
-The header's **Cost** chip shows the total against the budget, for example "$20,240 / $25,000", and the mode panel shows the same total as **Furniture Value**. A purchase that would take you over the budget asks "Place it anyway?" first; it's a sandbox, so you can say yes. **Surprise me** only spends what's left. People and pets are free, and the door of a recessed entrance isn't counted.
+The header's **Cost** chip shows the total against the budget, for example "$20,240 / $25,000", and the mode panel shows the same total, labelled **Cost**. A purchase that would take you over the budget asks "Place it anyway?" first; it's a sandbox, so you can say yes. **Surprise me** only spends what's left. People and pets are free, and the door of a recessed entrance isn't counted.
 
 ## The hard budget
 
@@ -14,16 +14,17 @@ The **Hard budget** switch sits under the money readout in the mode panel (botto
 
 While it's on:
 
-- The readout shows **Funds Left** instead of Furniture Value: what you can still spend. It flashes the amount in green or red each time money comes in or goes out. If the house already cost more than the budget when you switched it on, the readout goes red and negative, and you can only sell until you're back under.
-- **Catalogue tiles you can't afford are greyed out.** Resting the mouse on one says why, for example "Sofa — Over budget: $260 left". In **Buy → Catalog**, and in the catalogue strip on a touch screen, the tile's price is replaced by "Over budget". Camera models in the Security menu grey out the same way.
+- The readout shows **Funds Left** instead of Cost: what you can still spend. It flashes the amount in green or red each time money comes in or goes out. If the house already cost more than the budget when you switched it on, the readout goes red and negative, and you can only sell until you're back under.
+- **Catalogue tiles you can't afford are greyed out.** Resting the mouse on one says why, for example "Sofa — Over budget: $260 left". In **Buy → Catalogue**, and in the catalogue strip on a touch screen, the tile's price is replaced by "Over budget". Camera models in the Security menu grey out the same way.
 - **Nothing takes you over the budget**, whichever way it comes in: a tile, a paste, a duplicate, a furniture set or Surprise me. A refused purchase plays the short "refused" sound (if sounds are on) and shows a notice such as "Over budget: $1,200 left".
 - **Demolish sells the item back at 80 %** of its price. So do the **Delete** key and the remove button in the Placed Items list, for one item or a whole selection. The other 20 % is lost: it stays spent even though the item has gone.
+- **Clearing and refurnishing sell back too.** **🗑 Clear floor**, removing a floor (the **✕** on its button) and **Surprise me** sell the furniture they take away at 80 %, like Demolish, rather than refunding it in full. The Clear floor and remove-floor confirms say so: "With the hard budget on, the furniture sells back at 80%." Surprise me counts that loss before it decides what it can afford.
 
 Undo still works under the hard budget. Undoing a purchase gives the money back, and undoing a sale takes it back.
 
 ### What's spent
 
-What you have spent is the price of everything standing in the house, plus what you've lost selling things back. The header's Cost chip, **Manage → Statistics → Total cost** and the cards in Saved Layouts all include that loss while the hard budget is on.
+What you have spent is the price of everything standing in the house, plus what you've lost selling things back. The header's Cost chip, **Manage → Statistics → Cost** and the cards in Saved Layouts all include that loss while the hard budget is on.
 
 ### Switching it off
 

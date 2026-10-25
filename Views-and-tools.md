@@ -112,6 +112,8 @@ The **Camera** card at the bottom left (under Build Tools):
 
 The pad drives the 3D camera, so it's disabled on the 2D plan.
 
+The camera glides to a stop after you let go. With the system's "reduce motion" setting on, it stops at once; see [[Accessibility|Accessibility]].
+
 ### Presets
 
 **Manage → Camera** has:
@@ -128,12 +130,12 @@ On a touch screen, round **Orbit**, **Pan**, **In**, **Out** and **Fit** buttons
 
 ## Walls and floors in view
 
-- **Walls pill** (top right): **Up** shows every wall, **Cut** hides the walls between the camera and the room as you orbit, **Down** lowers them all. It changes the view only. See [[Building the house|Building-the-house]].
+- **Walls pill** (top right): the **2D** switch at its head shows the [[2D plan|The-2D-plan]] and goes back to 3D (also **2**; on a phone it's in the ⋯ tray). **Up** shows every wall, **Cut** hides the walls between the camera and the room as you orbit, **Down** lowers them all. It changes the view only. See [[Building the house|Building-the-house]].
 - **All** (in the floor pill): shows every storey at once; other floors are see-through, or solid with the walls Up. See [[Floors and stairs|Floors-and-stairs]].
 
 ## Tidying the screen
 
-- The **Build Tools** header and the catalogue's header have a small arrow button ("Hide build tools", "Hide catalog") that folds the panel down to its title. Press it again to unfold.
+- The **Build Tools** header and the catalogue's header have a small arrow button ("Hide build tools", "Hide catalogue") that folds the panel down to its title. Press it again to unfold.
 - **P** shows or hides the side panels.
 
 ## Sounds

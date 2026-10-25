@@ -28,7 +28,7 @@ Choosing one **replaces the whole house**: its size, floors and furniture. If th
 | --- | --- | --- | --- |
 | Modern | Cool greys, sleek surfaces, accent blues. | Tile | Solid |
 | Rustic | Warm browns, weathered wood, earthy tones. | Wood planks | Wood panel |
-| Minimalist | Whites, blacks, and one accent color. | Concrete | Plaster |
+| Minimalist | Whites, blacks, and one accent colour. | Concrete | Plaster |
 | Cozy | Soft browns, oranges, plush textures. | Carpet | Wallpaper |
 | Tropical | Vibrant greens, sea blues, sandy tones. | Tile | Plaster |
 
@@ -64,4 +64,5 @@ A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and wi
 - The new furniture is fitted around what stays, clear of the stairwells, the porch and the interior walls, and no picture is hung across the porch opening.
 - If the floor has furniture to replace, it asks "Replace the furniture on this floor with a surprise layout?" first.
 - It only spends what's left of the $25,000 budget after the other floors and what it keeps (and, under the [[hard budget|Budget]], after what selling back has lost).
+- Under the hard budget, the furniture it replaces is sold back at 80 %, as if you had demolished it.
 - Press it again for a different result; Undo brings back what was there.

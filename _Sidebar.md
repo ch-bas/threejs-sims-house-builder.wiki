@@ -22,6 +22,7 @@
 - [[Achievements and statistics|Achievements-and-statistics]]
 - [[Saving, sharing and history|Saving-sharing-and-history]]
 - [[Export and print|Export-and-print]]
+- [[Accessibility|Accessibility]]
 - [[Keyboard shortcuts|Keyboard-shortcuts]]
 - [[FAQ and troubleshooting|FAQ-and-troubleshooting]]
 

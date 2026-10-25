@@ -7,7 +7,7 @@ Furniture, fittings, garden pieces and people are all **items**: they come from 
 There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in Build Tools), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
 
 - **FURNISH** mode shows the furniture categories in Build Tools and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
-- **Buy → Catalog** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
+- **Buy → Catalogue** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
 
 ## Placing an item
 
@@ -62,7 +62,7 @@ Selecting an item opens a small editor beside it (a bottom sheet on a phone):
 
 ![The item editor beside a selected sofa](images/item-popover.png)
 
-**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359, **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomize color**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
+**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359, **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomise colour**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Locking
 
@@ -112,13 +112,13 @@ With two or more items selected, the **Align** card at the top of the side panel
 
 ## Surprise me and arranging
 
-- **Surprise me** (mode panel, or Manage → Layout actions) refurnishes the floor with a room-appropriate set and some decor, within the budget left. Doors, windows, cameras, stairs and garden items stay where they are, and the new furniture is fitted around them. See [[Templates, themes and sets|Templates-themes-and-sets]].
+- **Surprise me** (mode panel, or Manage → Layout actions) refurnishes the floor with a room-appropriate set and some decor, within the budget left. Doors, windows, cameras, stairs and garden items stay where they are, and the new furniture is fitted around them. Under the hard budget, the furniture it replaces is sold back at 80 %. See [[Templates, themes and sets|Templates-themes-and-sets]].
 - **Manage → Layout actions → Arrange** sorts the floor three ways: **🎯 Pack** (packs items into rows), **🏷 By cat** (groups items by category) and **📏 By size** (largest footprint first). Doors, windows, cameras and garden items stay where they are, and so do locked items. Items that can't be packed keep their place.
-- **🗑 Clear floor** removes every item on the floor, after asking.
+- **🗑 Clear floor** removes every item on the floor, after asking. Under the hard budget it sells them back at 80 %, and the confirm says so. See [[Budget|Budget]].
 
 ## The Placed Items list
 
-**Buy → Placed Items** lists everything on the active floor with a filter box. Each row can rotate or remove its item, and colliding items are flagged.
+**Buy → Placed Items** lists everything on the active floor with a filter box. Each row can rotate or remove its item, and colliding items are flagged. Click a row to select its item, or reach it with **Tab** and press **Enter** or **Space**.
 
 ## Special items
 

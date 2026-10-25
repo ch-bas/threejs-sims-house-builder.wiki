@@ -38,7 +38,7 @@ If a dormer no longer fits (for example after you shrink the house or make the t
 
 - The roof and dormers are drawn in 3D only. On the 2D plan the Roof panel says "Shown in the 3D view only." and stays usable.
 - With the walls pill on **Up** you see the roof on the top floor. With **All** floors on as well, you see the whole building roofed. On **Cut** or **Down**, or while you're working on a lower floor, the roof is out of the way.
-- In the [[Walkthrough|Walkthrough]] the roof is always on.
+- In the [[Walkthrough|Walkthrough]] the roof is always on. From the top storey you see a plain ceiling under it, opening into each dormer so its window shows from inside; the house from outside and the GLB export are unchanged.
 - The **GLB** export includes the roof and the dormers. The plan exports (SVG, DXF, print) don't, as they're floor plans.
 
 Changing the roof to a style or colour of your own earns the "Roof It" achievement (see [[Achievements and statistics|Achievements-and-statistics]]).

@@ -10,7 +10,7 @@ Every export is in **Manage → Export / share**, except the screenshot, which i
 | --- | --- | --- |
 | **JSON** | The complete house as a `.json` file, floor-plan image included. Re-import it with **Import**. | The whole house |
 | **Import** | Loads a `.json` file. Asks first if the house on screen has work in it; Undo brings it back. Files far too large to be a house are refused. | The whole house |
-| **CSV** | An inventory: one row per item with floor, size, price, position, rotation, mirrored, locked and zone. | Every floor |
+| **CSV** | An inventory: one row per item with floor, size, colour, price, position, rotation, mirrored, locked and zone. | Every floor |
 | **Schedule** | A schedule CSV: items grouped per floor with quantities and totals. | Every floor |
 | **GLB** | A 3D model (glTF binary) of the whole building: every storey, the roof and dormers, every wall and item, with parts named after the house, floor and item. Opens in any glTF viewer or Blender. | The whole building, whatever the view shows |
 | **Print** | The raster blueprint, in a new window, ready to print or save as PDF. | The active floor |

@@ -4,7 +4,7 @@ The editor keeps score in three places: the header (items, floors, size, cost ag
 
 ## The header and the budget
 
-The chips at the top centre show **Items**, **Floors**, **Room** (width × depth) and **Cost**, which reads as the total against the budget, for example "$20,240 / $25,000". The mode panel (bottom right) shows the same total as **Furniture Value**.
+The chips at the top centre show **Items**, **Floors**, **Room** (width × depth, for example "10 m × 8 m") and **Cost**, which reads as the total against the budget, for example "$20,240 / $25,000". The mode panel (bottom right) shows the same total, labelled **Cost**.
 
 Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, so you can go over it, but a purchase that would take you over asks first. **Surprise me** only spends what's left. People and pets are free. The door of a recessed entrance isn't counted.
 
@@ -12,17 +12,17 @@ With the **hard budget** switched on, the mode panel shows **Funds Left** instea
 
 ## Statistics
 
-**Manage → 📊 Statistics** covers the whole building:
+**Manage → 📊 Statistics** opens with the words **Whole house**: every figure covers the whole building, except the collision count, which is for the floor you're on and says so ("Collisions on Ground Floor").
 
 | Row | What it counts |
 | --- | --- |
 | **Items** | Every item on every floor. |
 | **Floors** | The number of storeys. |
-| **Floor area** | Width × depth of one floor. |
-| **Total area** | Floor area × number of floors. |
+| **Area per floor** | Width × depth of one floor. |
+| **Total floor area** | Area per floor × number of floors. |
 | **Furniture footprint** | The floor space the indoor items cover, in m² and as a share of the total area, with a **Coverage** bar that turns amber over 70 %. Only what stands on the floor counts: garden items, doors, windows, cameras, hung decor (pictures, mirrors, wall shelves, clocks, curtains and pendant lights) and items standing on a table or another surface are left out. A plant or a lamp on the bare floor still counts. |
-| **Collisions** | Shown only when items on the active floor overlap something, with the count. |
-| **Total cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. Under the hard budget it includes what selling back has lost. |
+| **Collisions on** *floor* | Shown only when items on the active floor overlap something, with the count and the floor's name. |
+| **Cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. Under the hard budget it includes what selling back has lost. |
 | **By category** | How many items of each category (Seating, Tables and so on). |
 | **By zone** | For each zone on each floor: item count, cost and area. Only when you've drawn zones; see [[Rooms and zones|Rooms-and-zones]]. |
 | **By floor** | Each floor's item count and cost. Only for houses with more than one floor. |

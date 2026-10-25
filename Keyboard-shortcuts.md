@@ -62,6 +62,17 @@ After you click a catalogue tile, a see-through copy follows the mouse (see [[Fu
 
 The 3D camera cones have no key: use the camera-cones button in the mode panel. See [[Views and tools|Views-and-tools]] and [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
+## Side panels
+
+| Action | Keys |
+| --- | --- |
+| Show or hide the side panels | P |
+| Next / previous tab (Build, Buy, Style, Manage), with a tab focused | Right arrow / Left arrow |
+| First / last tab | Home / End |
+| Select a Placed Items row | Tab to it, then Enter or Space |
+
+The tabs are a single Tab stop: Tab lands on the open tab, the arrow keys move between tabs and open the one they reach, and they don't nudge the selection while a tab has focus. See [[Accessibility|Accessibility]].
+
 ## Drawing tools
 
 | Action | Key |

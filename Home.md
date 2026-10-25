@@ -32,7 +32,8 @@ There is no account and no server: your house is saved in your browser, and you 
 16. [[Achievements and statistics|Achievements-and-statistics]] — the 15 achievements and the numbers behind your house.
 17. [[Saving, sharing and history|Saving-sharing-and-history]] — autosave, the library, share links and restore points.
 18. [[Export and print|Export-and-print]] — JSON, CSV, GLB, PNG, SVG, DXF and print to scale.
-19. [[Keyboard shortcuts|Keyboard-shortcuts]] and [[FAQ and troubleshooting|FAQ-and-troubleshooting]].
+19. [[Accessibility|Accessibility]] — reduced motion, the keyboard and screen readers.
+20. [[Keyboard shortcuts|Keyboard-shortcuts]] and [[FAQ and troubleshooting|FAQ-and-troubleshooting]].
 
 | A street of neighbours | Night, with the lamps on |
 | --- | --- |
@@ -48,4 +49,4 @@ The app is a Next.js 15 static export with React 18 and raw Three.js (no react-t
 - [[Development and testing|Development-and-testing]] — commands, CI, checking changes in a browser.
 - [[Releasing|Releasing]] — version bump, changelog, GitHub release, Pages deploy.
 
-The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.22.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.
+The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.23.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.

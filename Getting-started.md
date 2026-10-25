@@ -12,10 +12,10 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 | --- | --- |
 | Top left | The **lot badge**: the house name, how many floors it has and which one you're on. The button beside it opens the side panels (also **P**). |
 | Top centre | **Stats**: items, floors, room size, cost against the $25,000 budget, and the save status ("Saved just now", or a warning if saving fails). |
-| Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: **Up**, **Cut** or **Down**. |
+| Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: the **2D** switch, then **Up**, **Cut** or **Down**. |
 | Bottom left | **Build Tools**: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
 | Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |
-| Bottom right | The **mode panel**: furniture value with the **Hard budget** switch under it, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
+| Bottom right | The **mode panel**: the cost with the **Hard budget** switch under it, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
 
 ### Modes
 
@@ -43,7 +43,7 @@ The panels button (or **P**) opens a drawer with four tabs:
 - **Presets**: Manage → Camera has Isometric, Top-down, Front, Corner and Fit to room. More on [[Views and tools|Views-and-tools]].
 - **F** frames the selected item.
 
-The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides the walls facing the camera, **Down** lowers them all for a clear look at the floor.
+The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides the walls facing the camera, **Down** lowers them all for a clear look at the floor. The **2D** button at the head of the pill switches to the top-down plan and back.
 
 ## Your first room
 

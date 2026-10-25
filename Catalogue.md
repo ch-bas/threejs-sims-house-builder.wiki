@@ -2,7 +2,7 @@
 
 Every item in the editor, by category, with its starting size (width × depth × height, in metres) and price. You can resize and recolour any of them after placing it. For how to place, move and edit items, see [[Furnishing|Furnishing]].
 
-**Where to find them**: in **FURNISH** mode the Build Tools panel lists the furniture categories and the catalogue strip shows the chosen category's items. **DESIGN → Openings** has the Structure items. **Buy → Catalog** in the side panel lists everything with a search box and category chips. The Build Tools label for Electronics is **Tech**.
+**Where to find them**: in **FURNISH** mode the Build Tools panel lists the furniture categories and the catalogue strip shows the chosen category's items. **DESIGN → Openings** has the Structure items. **Buy → Catalogue** in the side panel lists everything with a search box and category chips. The Build Tools label for Electronics is **Tech**.
 
 ## Seating
 
