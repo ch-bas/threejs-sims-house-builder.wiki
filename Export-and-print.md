@@ -42,7 +42,7 @@ The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD an
 
 Under the options, a line shows the result, for example "1:100 (A4 portrait)". If a fixed scale can't fit the paper, it says "Not to scale" and the sheet is shrunk to fit.
 
-**Print** opens the sheet in a new window and the browser's print dialog; choose "Save as PDF" to get a file. Allow pop-ups for the site if nothing appears.
+**Print** opens the sheet in a new window and the browser's print dialog; choose "Save as PDF" to get a file. If the browser blocks the window, the editor says so; allow pop-ups for the site and try again.
 
 For the best results, print at 100% (no "fit to page") so the declared scale is true on paper.
 

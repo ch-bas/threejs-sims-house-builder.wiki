@@ -18,7 +18,11 @@ Everything here is a normal change: one Undo reverses it.
 | 🏠 Studio Apartment | 7 × 6 m | Bed, sofa, desk, kitchen corner and more in one open room |
 | 🏡 Two-Story Home | 6 × 5 m | Two floors joined by stairs: sofa, TV and kitchen downstairs, bed and wardrobe upstairs |
 
-Choosing one **replaces the whole house**: its size, floors and furniture. If the house on screen has any work in it, the editor asks first. Before replacing it, a restore point of your house is taken (see [[Saving, sharing and history|Saving-sharing-and-history]]), and a line under the list confirms, for example "Loaded the Kitchen template. Undo brings back the house it replaced." You can pick the same template again to start it over.
+Every template has a front door and windows, so in EXPLORE you can walk out onto the lot. Wardrobes and kitchens face into the room.
+
+Choosing one **replaces the whole house**: its size, floors and furniture. Your hard budget switch and what earlier sales wrote off stay yours. If the house on screen has any work in it, the editor asks first. Before replacing it, a restore point of your house is taken (see [[Saving, sharing and history|Saving-sharing-and-history]]), and a line under the list confirms, for example "Loaded the Kitchen template. Undo brings back the house it replaced." You can pick the same template again to start it over.
+
+Under the [[hard budget|Budget]], the furniture the template replaces sells back at 80 %, and a template you can't afford is refused with a message saying what it costs and what is left.
 
 ## Themes
 
@@ -32,7 +36,7 @@ Choosing one **replaces the whole house**: its size, floors and furniture. If th
 | Cozy | Soft browns, oranges, plush textures. | Carpet | Wallpaper |
 | Tropical | Vibrant greens, sea blues, sandy tones. | Tile | Plaster |
 
-A theme sets, on **every floor**: the floor colour and pattern, the wall pattern, the four outside wall colours, and the colour of every piece of furniture by its category (all seating one colour, all tables another, and so on). It doesn't add or move anything, and it doesn't touch the roof or the site. Use Undo to go back.
+A theme sets, on **every floor**: the floor colour and pattern, the wall pattern, the four outside wall colours, and the colour of every piece of furniture by its category (all seating one colour, all tables another, and so on). Water, foliage, flowers, stepping stones and pendant-light shades keep their own colours, so a theme won't turn a pond grey or a hedge orange. It doesn't add or move anything, and it doesn't touch the roof or the site. Use Undo to go back. Clicking the theme that's already applied changes nothing and adds no undo step.
 
 ## Furniture sets
 
@@ -54,7 +58,7 @@ In a small room the set is squeezed in, keeping its pieces off the walls. A set 
 2. Press **Save as set** on the selection chip at the top of the view and type a name.
 3. The set appears under **Your sets** in the Furniture Sets panel, and you can place it in any house.
 
-A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and windows in a set land on the nearest wall, and garden pieces land outside. Delete a set with the button on its row. Your sets are kept in this browser, separate from any house, so they don't travel with share links or JSON files.
+A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and windows in a set land on the nearest wall, and garden pieces land outside. On an upper floor the garden pieces are left out, and a set made only of garden pieces says they go on the ground floor. Delete a set with the button on its row. Your sets are kept in this browser, separate from any house, so they don't travel with share links or JSON files.
 
 ## Surprise me
 
@@ -63,6 +67,8 @@ A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and wi
 - It keeps the structure and the garden: **doors, windows, cameras, stairs and outdoor items** stay where they are, including the door of a recessed entrance. Only the furniture and decor are replaced.
 - The new furniture is fitted around what stays, clear of the stairwells, the porch and the interior walls, and no picture is hung across the porch opening.
 - If the floor has furniture to replace, it asks "Replace the furniture on this floor with a surprise layout?" first.
-- It only spends what's left of the $25,000 budget after the other floors and what it keeps (and, under the [[hard budget|Budget]], after what selling back has lost).
+- It stays within what's left of the $25,000 budget after the other floors and what it keeps (and, under the [[hard budget|Budget]], after what selling back has lost): it picks a set you can afford, or decor only. If that would still go over, it asks "Place it anyway?" as a catalogue buy does; under the hard budget it says "Over budget" and plays the refused sound.
 - Under the hard budget, the furniture it replaces is sold back at 80 %, as if you had demolished it.
 - Press it again for a different result; Undo brings back what was there.
+
+Templates, themes, furniture sets and Surprise me are all switched off in EXPLORE, which never edits the house. See [[Walkthrough|Walkthrough]].

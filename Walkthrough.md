@@ -6,7 +6,7 @@
 
 ## Starting and stopping
 
-1. Press **EXPLORE** in the mode panel (bottom right). The build tools disappear, the selection is cleared and editing shortcuts stop working, so walking can't change the house.
+1. Press **EXPLORE** in the mode panel (bottom right). The build tools disappear, the selection is cleared and editing is locked, so walking can't change the house (see EXPLORE doesn't edit the house below).
 2. You arrive just inside the entrance, looking into the house: the porch's door if the house has a recessed entrance, otherwise a door on the street side, otherwise any outside door. A house without an outside door starts you at the top of the stairs, or in the roomiest spot on the floor. You never start inside a piece of furniture.
 3. **Click the view** to start looking around. The browser locks the mouse pointer to the page, and moving the mouse turns your head. If the browser refuses the first click, the hint at the bottom says "Click again to look around".
 4. Walk with **W A S D** or the **arrow keys**. Hold **Shift** to go twice as fast.
@@ -39,7 +39,7 @@ Garden items are solid outside, like furniture is indoors.
 
 ## Sitting down
 
-Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and press **E**. You sit down facing the nearest TV in front of the seat, or the way the seat faces if there's no TV. Press **E** again, or take a step, to stand up where you were. A garden bench works too. Sitting and standing ease you into place, unless the system's "reduce motion" setting is on, in which case they happen in one step.
+Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and press **E**. The seat has to be on your side of the wall: you can't sit on a seat behind a wall or a partition, or on an indoor sofa from the lawn outside. You sit down facing the nearest TV in front of the seat, if it's in the same room, or the way the seat faces if not. You sit at the same height as the walkers on the same sofa, chair or bench, and a resized seat raises you both. Press **E** again, or take a step, to stand up where you were. A garden bench works too. Sitting and standing ease you into place, unless the system's "reduce motion" setting is on, in which case they happen in one step.
 
 ## Time of day
 
@@ -63,10 +63,28 @@ See [[Phones and tablets|Phones-and-tablets]].
 - Your eye height follows the storey height of the floor you're on.
 - You can't walk through furniture, interior walls or outside walls: you slide along sofas and partitions, and pass through doorways. Rugs are walked over.
 - Every wall and the roof stand up while you walk, whatever the walls pill says; your Up, Cut or Down choice comes back when you leave.
-- Lower storeys have a ceiling. On the top storey the ceiling is plain plaster just under the roof, not the underside of the shingles, and each dormer opens into the room, so you can see its window from inside.
+- Lower storeys have a ceiling. Under a roof, the attic ceiling on the top storey is plain plaster just under the roof, not the underside of the shingles, and each dormer opens into the room, so you can see its window from inside.
+- Every template has a front door and windows, so you can walk out of any of them onto the lot.
+- On a low attic or loft, pictures and curtains hang below the ceiling instead of poking through it. See [[Furnishing|Furnishing]].
+- Camera cones hide with their storey while you walk, and no longer show through floors and ceilings.
 - If the walkers are on, they keep wandering, sitting down and giving way to each other on the floor you're on. They don't block you or step aside for you: you walk through them. See [[Furnishing|Furnishing]].
 - Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
-- Undo and redo still work; the other editing shortcuts, including copy, paste and duplicate, are switched off.
+- Keys typed into a search field stay in that field: on a touch walk, Esc doesn't leave EXPLORE and E doesn't sit you down.
+
+## EXPLORE doesn't edit the house
+
+EXPLORE is for looking around, whichever view you're in. Controls that would change the house are disabled, with the hint "Not while exploring — switch to DESIGN or FURNISH to change the house", and the same note shows at the top of the side panels.
+
+**Off in EXPLORE:**
+
+- the editing shortcuts: rotate, nudge, duplicate, copy, paste and delete;
+- the item panel's editing controls;
+- clicks on the 2D plan, which only select;
+- the Up, Cut and Down walls pill (the walls stay up while you walk);
+- Surprise me, Add floor and the Hard budget switch;
+- the side panels' Arrange, Clear floor, Lock all, Import, Templates, Saved Layouts, themes and the Build and Buy tabs, and Restore and the delete buttons in Storage & backup.
+
+**Still on:** undo and redo, the exports, Back up all, time of day and the weather.
 
 ## Limitations
 

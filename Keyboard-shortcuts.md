@@ -37,6 +37,16 @@ Deleting a selected interior wall removes it; deleting a selected outside wall h
 | Position it | Arrow keys (Shift for 1 m), R to rotate |
 | Confirm / cancel | Enter / Esc |
 
+## In a question
+
+While the editor asks you something, these keys answer it and don't reach the house behind it:
+
+| Action | Keys |
+| --- | --- |
+| Press the highlighted button | Enter |
+| Cancel | Esc |
+| Move between the buttons | Tab |
+
 ## With the placement preview
 
 After you click a catalogue tile, a see-through copy follows the mouse (see [[Furnishing|Furnishing]]):

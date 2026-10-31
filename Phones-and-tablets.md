@@ -44,7 +44,7 @@ A pinch that starts on a piece of furniture zooms the camera instead of dragging
 - **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre), so the item stays in view. Tap or swipe up the handle for the size sliders, colours and **Demolish**.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
 - New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. See [[Furnishing|Furnishing]].
-- A drag that ends over the controls is cancelled and the item goes back.
+- A drag that ends over the controls is cancelled and the item goes back. So is a drag when you turn the phone.
 
 ## Walls on a phone
 

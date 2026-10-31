@@ -16,7 +16,7 @@ In **DESIGN** mode, press **Walls** in Build Tools. A hint asks you to place the
 - **Stop**: **Esc** ends the current chain; press **Esc** again, or **Walls** again, to leave the tool. On a touch screen, tap **Walls** to stop.
 - Clicks on furniture place wall points rather than selecting the furniture while the tool is on.
 
-Each wall belongs to the active floor. Doors and windows dropped near an interior wall cut through it just as they do through an outside wall.
+Each wall belongs to the active floor. Doors and windows dropped near an interior wall cut through it just as they do through an outside wall. Interior walls don't run through a recessed porch: a drawn wall that crosses it stops at its edge, either side of the recess, and one wholly inside it isn't added.
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
 
@@ -34,7 +34,7 @@ The **Room Stamp** panel draws a closed room outline of interior walls in one go
 2. Set **W** and **D** with the sliders, from 1.5 m up to 0.5 m less than the house's width or depth.
 3. Press **Stamp Room**. The outline is drawn centred in the house.
 
-The whole stamp is one undo step. On a phone the Paint and Room Stamp panels fold to their headers; unfold one at a time.
+The whole stamp is one undo step. A stamp that crosses a recessed porch stops at its edge, like a drawn wall. On a phone the Paint and Room Stamp panels fold to their headers; unfold one at a time.
 
 ## Zones
 
@@ -53,10 +53,11 @@ The Zones panel lists the active floor's zones, each with its item count, cost a
 - clicking the name renames it; Enter keeps the new name, Esc cancels;
 - the delete button at the end of the row deletes it.
 
-A floor holds up to 32 zones; **Draw zone** is disabled once you reach that. Zones are kept inside the house when you resize it.
+A floor holds up to 32 zones; **Draw zone** is disabled once you reach that. Zones are kept inside the house when you resize it. A zone drawn wall to wall ends exactly at the wall, whatever the floor's size, and renaming or recolouring it leaves its size alone.
 
 ### What zones do
 
 - They tint the 2D plan, the minimap, the printed blueprint and the SVG export, with the zone's name and area (the name is left off when it's wider than the zone).
 - An item belongs to a zone when its centre is inside it. The CSV inventory lists each item's zone.
+- **Arrange** (Manage → Layout actions) keeps each room's furniture in its zone, and packs what stands outside every zone into the space left over. See [[Furnishing|Furnishing]].
 - **Manage → Statistics** has a "By zone" list: each zone's item count, cost and area, with the floor's name when the house has more than one floor. See [[Achievements and statistics|Achievements-and-statistics]].

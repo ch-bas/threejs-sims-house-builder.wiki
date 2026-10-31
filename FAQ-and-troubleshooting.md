@@ -9,10 +9,10 @@ No. The app is a static web page. Your house is stored in your browser's local s
 Current desktop versions of Chrome, Edge, Firefox and Safari, and their mobile versions, with WebGL and hardware acceleration enabled. If the 3D view can't start, you'll see "WebGL Not Available" with suggestions: enable hardware acceleration, update your graphics drivers, or try another browser.
 
 **Where's my house if I switch computer or browser?**
-Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there. See [[Saving, sharing and history|Saving-sharing-and-history]].
+Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there. To move everything at once, use **Manage → Storage & backup → Back up all** and **Restore…**. See [[Saving, sharing and history|Saving-sharing-and-history]].
 
 **Does clearing my browsing data delete my houses?**
-Yes, if you clear the site's data or cookies. Export anything you want to keep as JSON first. Private or incognito windows forget everything when they close.
+Yes, if you clear the site's data or cookies. Keep what matters with **Manage → Storage & backup → Back up all** first, or export a house as JSON. Private or incognito windows forget everything when they close.
 
 **Why don't the neighbours, the roof or the slope show on the plan?**
 They're 3D only. The 2D plan and the plan exports draw floors: walls, openings, items, stairs, zones and coverage. See [[Site and neighbours|Site-and-neighbours]] and [[Roof and dormers|Roof-and-dormers]].
@@ -37,11 +37,23 @@ It overlaps another item, a wall, a stairwell opening, or the porch, or (for a g
 **I can't place a tree (or a fence, or a pool) upstairs.**
 Garden items only go on the ground floor. Their tiles say so on upper floors.
 
+**I removed something by mistake.**
+Press **Undo** on the "Removed…" notice, or Ctrl+Z. See [[Furnishing|Furnishing]].
+
+**I can't change anything: controls say "Not while exploring".**
+EXPLORE never edits the house. Press **DESIGN** or **FURNISH** to go back to editing. See [[Walkthrough|Walkthrough]].
+
+**I can't sit on a seat I can see.**
+It's behind a wall or a partition, or you're outside looking in through a window. Walk round to its side of the wall. See [[Walkthrough|Walkthrough]].
+
+**Arrange put things where I didn't expect.**
+On a floor with zones, Arrange keeps each room's furniture in its zone and packs the rest into the space left over. Lock anything you want left alone. See [[Furnishing|Furnishing]].
+
 **A purchase asks whether to go over budget.**
 The house has a $25,000 budget. You can go over it; the app just checks first.
 
 **Some catalogue tiles are greyed out and say "Over budget".**
-The [[hard budget|Budget]] is on for this house, and those items cost more than you have left. Demolish something to get 80 % of its price back, or switch the hard budget off under the money readout in the mode panel.
+The [[hard budget|Budget]] is on for this house, and those items cost more than you have left. Clicking one shows the reason. Demolish something to get 80 % of its price back, or switch the hard budget off under the money readout in the mode panel.
 
 **I loaded a template but got no achievements.**
 That's on purpose: loading a house, whether a template, a saved or shared house, a restore point or an import, unlocks nothing. Achievements come from what you build. See [[Achievements and statistics|Achievements-and-statistics]].
@@ -52,8 +64,14 @@ The room is too full for the set anywhere. Move or remove some furniture and try
 **Loading a template asked me to confirm.**
 Anything that replaces the whole house asks first when the house on screen has work in it. Undo brings your house back either way, and a restore point is taken before the change.
 
-**Opening a friend's link replaced my house.**
-Open **Manage → Saved Layouts → History** and restore the point taken just before the link opened. Next time, paste the link into the **Paste-board** instead, which keeps their house alongside yours.
+**A template was refused as over budget.**
+With the hard budget on, a template is a purchase. Your house sells back at 80 % first, and the message says what the template costs and what would then be left. See [[Budget|Budget]].
+
+**Opening a friend's link asked me "Open the shared house?"**
+You have a house of your own, so the app asks before replacing it. **Keep mine** changes nothing. **Open it** opens theirs; the notice's **Undo** brings yours back, and it's kept in **Manage → Saved Layouts → History**. To keep their house alongside yours, paste the link into the **Paste-board** instead.
+
+**A share link won't open.**
+A notice says why: it was cut off when it was copied (ask for it again, or copy all of it), it's far too large, or it came from a newer version of the app (reload the page). Your own house stays as it was.
 
 **How do I get to the 2D plan on a tablet?**
 Tap the **2D** switch at the head of the walls pill (top right); tap it again to go back to 3D. On a phone the switch is in the ⋯ tray.
@@ -61,7 +79,7 @@ Tap the **2D** switch at the head of the walls pill (top right); tap it again to
 ## Saving
 
 **The header says "Storage full — changes not saved".**
-The browser's storage for the site is full (it's usually about 5 MB). The likeliest culprit is a large floor-plan image. In order of preference:
+The browser's storage for the site is full (it's usually about 5 MB). The likeliest culprit is a large floor-plan image. **Manage → Storage & backup** shows what's using the room. In order of preference:
 
 1. Remove or replace the floor-plan image (Build → Room Settings).
 2. Delete saved layouts or received houses you don't need (Manage → Saved Layouts).
@@ -69,6 +87,9 @@ The browser's storage for the site is full (it's usually about 5 MB). The likeli
 4. Export the house as JSON so it's safe whatever happens.
 
 Restore points are already given up automatically before your house is, so deleting them won't help.
+
+**A saved copy was refused: "it would leave no room for autosave".**
+The copy would fit, but the house you're editing would then stop saving. Delete some saved layouts or remove the floor-plan image and try again.
 
 **The header says "Saving is blocked in this browser".**
 The browser refuses to let the site store anything: usually a private window, blocked cookies or a strict privacy setting. Export a JSON file to keep your work, or allow site data for the page.

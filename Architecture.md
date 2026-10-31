@@ -28,7 +28,7 @@ components/room-organizer/
 
 The layering inside `components/room-organizer/` is strict. Put new code in the lowest layer it can live in.
 
-- **`lib/`**: pure domain logic. No React, no Three.js. Types, the catalogue and constants, geometry and collision, snapping, schema migration and repair, persistence, the share-URL codec, themes, achievements, storeys, the site and street, dormers, stairs, version history and restore points, zones, the walkthrough's world (`walk-world.ts`: floors, treads and the lot; `walk-collision.ts`: furniture, shell and neighbour colliders; `walk-spawn.ts`; `walk-interact.ts` for seats), walker navigation (`npc-path.ts`, a grid with A*) and the seats walkers can sit on (`npc-seats.ts`), the hard budget (`budget.ts`), the one way lengths and ages are written (`format.ts`), the "reduce motion" query (`reduced-motion.ts`), the placement preview's maths (`placement-ghost.ts`), and the plan exporters (`lib/plan-export/`: SVG, DXF, print to scale). Almost all unit tests are here.
+- **`lib/`**: pure domain logic. No React, no Three.js. Types, the catalogue and constants, geometry and collision, snapping, schema migration and repair, persistence, the share-URL codec, themes, achievements, storeys, the site and street, dormers, stairs, version history and restore points, zones, the walkthrough's world (`walk-world.ts`: floors, treads and the lot; `walk-collision.ts`: furniture, shell and neighbour colliders; `walk-spawn.ts`; `walk-interact.ts` for seats), walker navigation (`npc-path.ts`, a grid with A*) and the seats walkers can sit on (`npc-seats.ts`), the hard budget (`budget.ts`), the one way lengths and ages are written (`format.ts`), the "reduce motion" query (`reduced-motion.ts`), the placement preview's maths (`placement-ghost.ts`), the in-app question queue and notices (`confirm-dialog.ts`, `editor-notices.ts`), the storage meter and one-file backup (`storage-meter.ts`, `backup.ts`), which floor undo lands on (`history-floor.ts`), the one table of seat heights (`seat-surface.ts`) and the one key guard (`isTypingTarget` in `walk-input.ts`), and the plan exporters (`lib/plan-export/`: SVG, DXF, print to scale). Almost all unit tests are here.
 - **`three/`**: Three.js scene builders. No React. Furniture mesh builders live in `three/builders/builders-<category>.ts` and are registered in `three/furniture-builders.ts`. The people model (`people-model.ts`) and how each person is dressed (`people-outfits.ts`: the shared mannequin geometry is split into body regions, one material per region, with hair hung on the head bone). Also the room, walls, interior walls and openings, roof and dormers, terrain, entrance, neighbours, procedural CanvasTexture patterns, lighting, weather, overlays, and the GLB building export. The engine imports Three.js only through `three/three-runtime.ts`, which re-exports the named symbols the app uses so the bundler can drop the rest; to use a new symbol, add it there.
 - **`hooks/`**: the React glue. The layout store and reducer, undo history, the scene lifecycle (`use-three-scene.ts`), the effects that rebuild scene pieces (`use-scene-effects.ts`), dragging in both views (`use-item-drag.ts`, fed by `use-canvas-2d-interaction.ts` in 2D), placement and the placement preview (`use-placement-ghost.ts`), keyboard shortcuts, the walkthrough, the walkers (`use-npcs.ts`), achievements, persistence and import/export.
 - **`contexts/`**: `RoomEditorContext` (layout, actions, history, collisions, engine state), `EditorViewContext` (carries the view store), `SelectionContext` (single and multi-select), and `HeldEditorContexts` (freezes the editor and selection for the closed drawer so it doesn't re-render).
@@ -52,7 +52,7 @@ panel / hook  →  action  →  layoutReducer  →  layoutStore  →  selectors 
 ```
 
 - **Item actions target the active floor** through the reducer's `withActiveFloor` helper. New item operations should follow the same pattern.
-- **Undo is snapshot-based** at the layout level (`use-history.ts`, debounced, 50 entries), so any reducer action is undoable without extra code.
+- **Undo is snapshot-based** at the layout level (`use-history.ts`, debounced, 50 entries), so any reducer action is undoable without extra code. Undo and redo go through the store's `restoreLayout`, which picks the floor (`lib/history-floor.ts`). A whole-house load calls `history.commitNow()` first, so a recent edit keeps its own step.
 - **No-op actions return the same state object.** A refused or unchanged mutation must hand back its input, or it creates an undo entry and an autosave with nothing visible. `patchItem` treats a `null` patch as "refused".
 - **Rules live in the reducer, not in callers.** Geometry changes refuse locked items, and wall-mounted items (doors, windows, cameras) are re-settled onto a wall after every move, align or rotate. A lock pins position, not existence: removal paths ignore locks.
 - **Collision checks** go through `hasCollisions(item, items, width, depth, { keepOut, interiorWalls, … })`. The porch and stairwell keep-out come from `useFloorKeepOut`, and hung decor uses its mount band (`lib/mount-band.ts`).
@@ -66,6 +66,20 @@ Fast-changing state sits in Zustand stores read through selectors, so a change r
 - **The save status** (saving, last saved, save error) has its own small store that only the header subscribes to.
 
 `SidebarDrawer` and `BottomHud` are memoised and get stable callbacks through `useEvent`, so an edit to the house doesn't re-render ~70 catalogue tiles.
+
+## Questions and refusals
+
+Native `window.confirm`, `alert` and `prompt` freeze the render loop and the autosave, so the app doesn't use them. Both channels below are plain module-level queues, because many callers are hooks outside any provider or effects that run long after the click.
+
+- **`askConfirm(options)`** (`lib/confirm-dialog.ts`) returns a promise of the answer; one host, `panels/confirm-dialog.tsx`, shows the oldest open question. The dialog traps focus, Enter presses the focused button, Escape cancels, and a short grace period stops the rest of the opening gesture from answering. `danger: true` starts focus on Cancel. Window key handlers check `confirmOpen()` and stand back. The answer takes time, so read current state again after it.
+- **`notifyRefused(message, playCue)`** (`lib/editor-notices.ts`) plays the `refused` cue and shows an error notice, so no refusal is silent and none plays its cue twice. Don't add a second `playCue` at a call site. Components can use `hooks/use-refusal.ts`.
+- **`notify(message, tone, options)`** shows a status notice, with an optional action button. **`notifyWithUndo`** adds an Undo that only runs while the state it was raised for is still on screen.
+
+Under the hard budget, purchases go through `purchaseRefusal` and `refuseOverBudget`.
+
+## EXPLORE never edits
+
+EXPLORE is a game mode, not just the 3D walk, so gate edits on it rather than on the walkthrough being active: `useExploring()` (`hooks/use-exploring.ts`) for a single control, with `NOT_WHILE_EXPLORING` as its hint, and `EditLock` in `panels/sidebar-drawer.tsx` around a whole panel.
 
 ## Responsive layout
 

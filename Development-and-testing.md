@@ -111,7 +111,7 @@ await browser.close();
 Tips:
 
 - After an edit, wait at least 1.5 s (the autosave debounce) before reading `localStorage`.
-- Accept `window.confirm` prompts with `page.on('dialog', (d) => d.accept())`.
+- Questions are in-app dialogs, not native ones: answer them with `page.getByRole('alertdialog')` and its buttons.
 - Mobile layouts: use a Playwright device such as `devices['iPhone 13']` and `tap()` rather than `click()`.
 - You can simulate a lost GPU with the `WEBGL_lose_context` extension, and a stale deploy by routing a `/_next/static/chunks/` request to a 404.
 

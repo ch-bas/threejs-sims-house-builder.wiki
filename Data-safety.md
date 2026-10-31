@@ -9,10 +9,14 @@ Anything that brings layout data in from outside (the autosave, a JSON import, t
 `parseStoredLayout`:
 
 - upgrades legacy single-floor saves into a one-floor building, and accepts retired fields so old saves still load;
-- **repairs rather than rejects**: names, ids and colours are trimmed, far-away items are pulled in, over-full floors are cut down to the caps (`MAX_ITEMS_PER_FLOOR`, `MAX_INTERIOR_WALLS_PER_FLOOR`, `MAX_ROOM_DIMENSION`), always keeping the porch door and wall, duplicate ids are fixed, and the optional hard-budget field (`layout.budget`) is repaired by `repairHardBudget` in `lib/budget.ts`, with a write-off that isn't a sane amount clamped;
+- **repairs rather than rejects**: names, ids and colours are trimmed, far-away items are pulled in, Wi-Fi and camera ranges are capped at 1 km (`MAX_RANGE_M`), over-full floors are cut down to the caps (`MAX_ITEMS_PER_FLOOR`, `MAX_INTERIOR_WALLS_PER_FLOOR`, `MAX_ROOM_DIMENSION`), always keeping the porch door and wall, duplicate ids are fixed, and the optional hard-budget field (`layout.budget`) is repaired by `repairHardBudget` in `lib/budget.ts`, with a write-off that isn't a sane amount clamped;
 - returns `null` only for data that isn't a house at all.
 
-Size is checked before parsing: a share hash longer than 64 KB is refused before a byte is inflated (`MAX_SHARE_HASH_LENGTH` in `lib/share.ts`; links the app makes stay under 12,000 characters), and a JSON file over 8 MB is refused before it's read (`MAX_LAYOUT_JSON_BYTES`).
+Saved sets get the same treatment: `parseCustomSet` repairs a set with a negative price or other bad values, so it can't fake the budget. Item types are looked up in type-keyed tables with `Object.hasOwn`, because a crafted type such as "constructor" once crashed the editor.
+
+Size is checked before parsing: a share hash longer than 64 KB is refused before a byte is inflated (`MAX_SHARE_HASH_LENGTH` in `lib/share.ts`; links the app makes stay under 12,000 characters), and a JSON file over 8 MB is refused before it's read (`MAX_LAYOUT_JSON_BYTES`). A link that won't open says why: `readShareHash` returns `too-large`, `newer-version` or `unreadable`, and `shareFailureMessage` words it.
+
+A share link no longer overwrites a house with work in it without asking. `use-layout-persistence.ts` opens the local save, asks through `askConfirm` with **Keep mine** focused and the backdrop inert, and clears the hash only once answered, so a reload asks again.
 
 ## Storage
 
@@ -26,9 +30,11 @@ The keys, all prefixed `standalone-room-organizer-`:
 | `layout-recovery-<savedAt>-<random>` | Recovered copies of saves that failed to load (two kept) |
 | `layout-versions`, `layout-versions-meta` | The restore-point ring |
 | `layout-pasteboard` | Received houses (30 kept) |
-| `library:_index`, `library:<slug>` | Saved layouts |
+| `library:_index`, `library:<slug>`, `library:u_<name>` | Saved layouts. A name that doesn't reduce to its own ASCII slug gets a Unicode slot under `u_`; older slots still load |
 | `custom-sets` | User furniture sets |
 | `achievements`, `recent-colors`, `sidebar-tab`, `welcome-dismissed` | Small preferences |
+
+`lib/storage-meter.ts` sorts every key into a tenant for **Manage → Storage & backup**. `other` is whatever another project wrote: GitHub Pages serves many projects from one origin, and they share the quota.
 
 ### Eviction order
 
@@ -36,15 +42,33 @@ The keys, all prefixed `standalone-room-organizer-`:
 
 Recovered copies outrank restore points. If a recovery copy still can't be written, autosave stays suspended, so the unreadable save is never overwritten by the fallback house.
 
+The open house outranks the library. `saveNamedLayout` refuses a copy that would leave autosave too little room to grow (`autosaveHeadroom`), with the reason `'autosave-room'`. That check evicts nothing; the save itself may. A save that adds nothing is never refused for room.
+
+### When saves happen
+
+Autosave is debounced, but `use-layout-persistence.ts` also flushes on `pagehide`, on unmount and when the page turns `hidden`: mobile browsers discard a background tab without firing `pagehide`. `pagehide` forces a restore point; `hidden` stays within the cadence, so switching tabs after every edit can't push older points out of the ring.
+
+A crash must not save the house that caused it. The error screens call `noteEditorCrashed()` while they render, so the unmount flush writes the last settled layout instead of the one on screen.
+
 ## Restore points
 
 The ring (`lib/version-history.ts`) keeps at most ten points within a size budget of about 512 KB:
 
 - **Cadence**: at most one every five minutes of editing, per house, plus a forced one on `pagehide`.
-- **Before replacement**: every whole-layout replacement calls `snapshotBeforeReplace(outgoing)` (`lib/restore-point.ts`) first: share link, template, saved layout, received house, History restore, JSON import, cross-tab adopt. Undo, redo and in-place edits don't. A new "load something over the current house" path must do the same, and should ask through `confirmReplace`, which only asks when the current house holds work.
+- **Before replacement**: every whole-layout replacement calls `snapshotBeforeReplace(outgoing)` (`lib/restore-point.ts`) first: share link, template, saved layout, received house, History restore, JSON import, cross-tab adopt. Undo, redo and in-place edits don't. A new "load something over the current house" path must do the same, and should ask through `confirmReplace`, which only asks when the current house holds work. It resolves asynchronously, so read the current layout again after the answer.
 - **No floor-plan images.** A data URL alone can be megabytes, so restore points never carry `floorPlanImage`. On restore, the History panel re-attaches the current image only when its `floorPlanFingerprint` matches the one the point was taken with.
 - **Stable ids.** Entries are looked up by an `id` written once, never by `savedAt`, which may be clamped after a clock change.
 - **Deduplication.** An unchanged design doesn't use up a slot.
+
+## Backups
+
+`lib/backup.ts` writes one versioned file (`format: 'house-builder-backup'`, `BACKUP_VERSION`) holding the open house, library, restore points, recovery copies, received houses, custom sets and an explicit list of settings keys (`BACKUP_SETTINGS_KEYS`).
+
+- **Validated whole first.** `parseBackup` checks the entire file before anything is written, and every house goes through `parseStoredLayout`. A file from a newer version is refused.
+- **Add-only.** `restoreBackup` never replaces or deletes a house, set or setting. A library name that's taken becomes "name (backup)", a house already held is skipped, the backup's open house goes to the library, and a setting is written only where none is stored. It never writes the main save.
+- **Restore order.** Library first; received houses, sets, settings and restore points fill what their caps leave; recovery copies come last, into free room only, so they can't take room anything else needs.
+- **Only known keys.** A crafted file can't plant arbitrary keys or reach another site's data.
+- **Report honestly.** `describeRestore` says only what happened: what was added, what wasn't and why, and how many older restore points gave way.
 
 ## House ids
 
@@ -58,6 +82,7 @@ Every new house is called "My Home", so names can't tell houses apart. The store
 - If the stored blob exists but fails to load, it's copied to a dated recovery key before the fallback layout's autosave can overwrite it. Untouched houses are never kept, and copies are deduplicated by content (ignoring the id). The History panel lists them with Restore, Download and Delete (`panels/recovery-entry.tsx`).
 - A shared link that fails to apply falls back to the local save, not to the default layout.
 - The error boundary (`app/error.tsx`) offers Reload first. Only if the crash recurs straight after a reload does it offer "Start fresh, keep a copy", which moves the save aside as a recovered copy.
+- A crash never saves the house that caused it: see When saves happen above.
 - A JavaScript chunk that 404s or hangs (stale HTML after a deploy) triggers one automatic reload per ten minutes, guarded by a `sessionStorage` stamp shared between the head script in `app/layout.tsx` and `lib/chunk-reload.ts`. If it keeps failing, the page stops on "Couldn't load the app" instead of looping.
 
 ## Several tabs
@@ -68,5 +93,7 @@ Autosave is last-writer-wins across tabs. `use-layout-persistence.ts` listens fo
 
 - Ingesting data? Route it through `parseStoredLayout`, with a size check first.
 - Writing to storage? Use `safe-storage`, and `setItemEvictingSnapshots` for anything that can be large.
-- Replacing the whole house? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then apply.
+- Replacing the whole house? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then `history.commitNow()`, `applyLayout`, `markLayoutLoaded()`.
+- Asking or refusing? `askConfirm` and `notifyRefused`, never a native dialog. See [[Architecture|Architecture]].
+- Adding a stored key? Decide its storage-meter tenant, and whether a backup carries it.
 - Adding a layout field? Teach the schema to validate and repair it, keep it optional so old saves still load, and add tests in `lib/schema.test.ts`.

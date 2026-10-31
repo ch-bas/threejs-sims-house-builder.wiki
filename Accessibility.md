@@ -2,6 +2,8 @@
 
 The editor follows a few of your system settings and works with the keyboard and a screen reader as well as the mouse. This page covers what that means in practice.
 
+Questions open in a dialog inside the editor. Focus moves into it and stays there, **Enter** presses the highlighted button, **Esc** cancels, and keys you press don't reach the house behind it. For anything destructive, and for the share-link question, the safe answer starts highlighted.
+
 ## Reduced motion
 
 Turn on your system's "reduce motion" setting (on a Mac: System Settings → Accessibility → Display → Reduce motion; on Windows: Settings → Accessibility → Visual effects → Animation effects off) and the scene stops its ambient movement:

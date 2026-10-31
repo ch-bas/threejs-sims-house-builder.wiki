@@ -38,7 +38,7 @@ Nothing is added until you place it, so the placement is a single undo step and 
 
 Tab to a tile and press **Enter**. The item appears in the middle of the room; move it with the arrow keys, turn it with **R**, then **Enter** to confirm or **Esc** to cancel. A hint chip shows the keys while you place.
 
-Doors, windows and wall cameras snap to the nearest wall whichever way you place them. Garden items can only go on the ground floor; on an upper floor their tiles say why they're unavailable.
+Doors, windows and wall cameras snap to the nearest wall whichever way you place them. Garden items can only go on the ground floor; on an upper floor their tiles say why they're unavailable, and clicking one or pressing Enter on it shows the reason in a notice.
 
 ### The budget
 
@@ -62,11 +62,11 @@ Selecting an item opens a small editor beside it (a bottom sheet on a phone):
 
 ![The item editor beside a selected sofa](images/item-popover.png)
 
-**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359, **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomise colour**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
+**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m, or as far as the item's own size if that's larger, so a 4.5 m Pine Tree isn't cut down by the first nudge), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359, **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomise colour**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Locking
 
-Every item **locks itself** when you place it and again after every drag, so finished furniture can't be nudged by accident. A locked item can't be moved, turned, resized or mirrored: its controls are greyed out with an "unlock to…" hint.
+Every item **locks itself** when you place it and again after every drag, so finished furniture can't be nudged by accident. A locked item can't be moved, turned, resized or mirrored, and a locked sofa can't change shape: the controls are greyed out with an "unlock to…" hint.
 
 - To move something, select it, press **Unlock**, then drag it or use the arrow keys.
 - **Manage → Layout actions → Lock all / Unlock all** works on the whole floor.
@@ -77,7 +77,7 @@ Every item **locks itself** when you place it and again after every drag, so fin
 
 - **Drag** an unlocked item. With several items selected, dragging any one of them moves them all by the same amount; locked members stay put.
 - **Arrow keys** nudge by 0.1 m, or 1 m with **Shift**.
-- **R** rotates by 90°, **Shift+R** by 15°. With several items selected, each one turns.
+- **R** rotates by 90°, **Shift+R** by 15°. With several items selected, each one turns; doors and windows in the selection stay on their walls.
 - Releasing a drag over a panel, or off the canvas, cancels it and puts the item back.
 - Each drag, nudge or turn is one undo step.
 
@@ -90,7 +90,9 @@ Every item **locks itself** when you place it and again after every drag, so fin
 
 Items that overlap each other, poke through a wall or interior wall, sit over a stairwell or stand in the porch turn red and see-through. The Placed Items list (Buy tab) marks them with a red row and ⚠, and the stats count them.
 
-The check is sensible about what can share space: a rug goes under furniture, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. Garden items collide as soon as any part of them is inside the house.
+The check is sensible about what can share space: a rug goes under furniture, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. A chair, armchair or bench counts as colliding when it stands inside a dresser, nightstand, coffee table or counter; seats still tuck under desks and tables when the seat clears the tabletop. Garden items collide as soon as any part of them is inside the house.
+
+On a low storey, such as a 1.2 m loft, paintings, mirrors, clocks, wall shelves and curtains hang lower, and get shorter if they must, rather than poking through the ceiling. Collisions test them where they're drawn.
 
 ## Copy, paste and duplicate
 
@@ -108,13 +110,24 @@ With two or more items selected, the **Align** card at the top of the side panel
 
 ## Furniture sets
 
-**Buy → Furniture Sets** places a ready-made group: Dining Set, Bedroom Set, Office Set, Kitchen Line and Lounge Set. The set goes to the free spot nearest the middle of the room, clear of the furniture already there, the walls, the stairwells and the porch. If there's no room for it anywhere, nothing is placed and a notice says "No free spot for the Dining Set — make some room first." Sets are squeezed to fit a small room; one that can't fit at all is greyed out with a "Room too small" hint. To make your own, select an arrangement and press **Save as set** on the selection chip; it appears under **Your sets**. Details on [[Templates, themes and sets|Templates-themes-and-sets]].
+**Buy → Furniture Sets** places a ready-made group: Dining Set, Bedroom Set, Office Set, Kitchen Line and Lounge Set. The set goes to the free spot nearest the middle of the room, clear of the furniture already there, the walls, the stairwells and the porch. If there's no room for it anywhere, nothing is placed and a notice says "No free spot for the Dining Set — make some room first." On an upper floor a set leaves its garden pieces out, and a set made only of garden pieces says they go on the ground floor. Sets are squeezed to fit a small room; one that can't fit at all is greyed out with a "Room too small" hint. To make your own, select an arrangement and press **Save as set** on the selection chip; it appears under **Your sets**. Details on [[Templates, themes and sets|Templates-themes-and-sets]].
 
 ## Surprise me and arranging
 
-- **Surprise me** (mode panel, or Manage → Layout actions) refurnishes the floor with a room-appropriate set and some decor, within the budget left. Doors, windows, cameras, stairs and garden items stay where they are, and the new furniture is fitted around them. Under the hard budget, the furniture it replaces is sold back at 80 %. See [[Templates, themes and sets|Templates-themes-and-sets]].
-- **Manage → Layout actions → Arrange** sorts the floor three ways: **🎯 Pack** (packs items into rows), **🏷 By cat** (groups items by category) and **📏 By size** (largest footprint first). Doors, windows, cameras and garden items stay where they are, and so do locked items. Items that can't be packed keep their place.
-- **🗑 Clear floor** removes every item on the floor, after asking. Under the hard budget it sells them back at 80 %, and the confirm says so. See [[Budget|Budget]].
+- **Surprise me** (mode panel, or Manage → Layout actions) refurnishes the floor with a room-appropriate set you can afford plus some decor, or decor only if no set fits the money left. If it would still go over the budget it asks first; under the hard budget it refuses. Doors, windows, cameras, stairs and garden items stay where they are, and the new furniture is fitted around them. Under the hard budget, the furniture it replaces is sold back at 80 %. See [[Templates, themes and sets|Templates-themes-and-sets]].
+- **Manage → Layout actions → Arrange** sorts the floor three ways: **🎯 Pack** (packs items into rows), **🏷 By cat** (groups items by category) and **📏 By size** (largest footprint first).
+  - **What stays put:** doors, windows, cameras, garden items and locked items, along with paintings, mirrors, clocks, shelves and curtains, which keep their wall, and stairs, which stay where their stairwell is. Items that can't be packed keep their place.
+  - **What it works around:** the porch, the stairwell hole on the floor above the stairs, and interior walls.
+  - **Zones:** on a floor with zones, each room's furniture stays in its zone, and what stands outside every zone is packed into the space left over. See [[Rooms and zones|Rooms-and-zones]].
+- **🗑 Clear floor** removes every item on the floor, after asking. Under the hard budget it sells them back at 80 %, and the question says so. See [[Budget|Budget]].
+
+## Removing items
+
+Removing is quick to take back. **Demolish**, the remove button in the Placed Items list, **Delete** and **Clear floor** all show a notice saying what went, with an **Undo** button: "Removed Sofa", or how many items went.
+
+![The notice after a removal: Removed Sofa, with an Undo button](images/removal-undo.png)
+
+**Undo** on the notice takes back just that removal. The notice stays while the pointer or the keyboard focus is on it. If you've changed the house since, its button no longer applies and tells you to use the toolbar's Undo (Ctrl+Z) instead, so it can never undo a later edit.
 
 ## The Placed Items list
 
@@ -132,7 +145,7 @@ With two or more items selected, the **Align** card at the top of the side panel
 ![Five placed people, each dressed differently, in a furnished living room](images/people-dressed.png)
 
 - **Show walkers** (the person button in the mode panel) adds three people, each dressed differently, who wander around the active floor. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, and idle or chat for a moment; now and then they dance, reach for something or pick something up instead. They walk on afterwards.
-- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. Each place takes one walker; a sofa or bench has places for more than one, side by side. Corner sofas aren't used. Moving or removing the seat stands the sitter up.
+- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. They sit at the same height as you do in the walkthrough, and a resized seat raises you both. Each place takes one walker; a sofa or bench has places for more than one, side by side. Corner sofas aren't used. Moving or removing the seat stands the sitter up.
 - **Walkers give way to each other.** A walker with someone just ahead stops, waits a moment, then carries on or heads somewhere else.
 - Walkers aren't items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
 
