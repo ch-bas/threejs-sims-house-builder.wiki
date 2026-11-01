@@ -1,6 +1,6 @@
 # Roof and dormers
 
-The roof sits on top of the highest floor and covers the whole footprint. Choose its style and colour, and add dormers to a sloping roof, in **Build → Roof** in the side panel.
+The roof sits on top of the highest floor and covers the whole footprint, L-shaped or not. Choose its style and colour, and add dormers to a sloping roof, in **Build → Roof** in the side panel.
 
 ![The Roof panel with two dormers](images/roof-panel.png)
 
@@ -10,6 +10,8 @@ The roof sits on top of the highest floor and covers the whole footprint. Choose
 - **Colour**: a colour picker for the roof covering. It only appears when there is a roof. Gable and hipped roofs are shingled; the shingles take the colour.
 
 A gable roof has two slopes and "sheds along the longer side", as the panel puts it: its slopes face the two longer walls and the triangular gable ends sit on the short walls. A hipped roof slopes on all four sides. A flat roof has no slopes, so it takes no dormers.
+
+An L-shaped house takes **Flat** or **No roof** for now. **Gable** and **Hipped** are greyed out, and the panel says "A gable or hipped roof can't cover an L-shaped house yet. Remove the corner cut-out first." To cut a corner out of a house with a pitched roof, change the roof first. See [[Building the house|Building-the-house]].
 
 ![The same house with a flat, a gable and a hipped roof](images/roof-styles.png)
 

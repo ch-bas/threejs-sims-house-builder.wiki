@@ -1,6 +1,6 @@
 # Building the house
 
-The house is a rectangle of outside walls, split into rooms by interior walls you draw, with doors and windows cut into either kind. Each floor has its own walls, finishes and furniture; the roof sits on the top floor. Most of this lives in **DESIGN** mode and the side panel's **Build** tab.
+The house is a rectangle of outside walls, or an L if you cut a corner out, split into rooms by interior walls you draw, with doors and windows cut into either kind. Each floor has its own walls, finishes and furniture; the roof sits on the top floor. Most of this lives in **DESIGN** mode and the side panel's **Build** tab.
 
 ## Room size and storey height
 
@@ -8,9 +8,50 @@ The house is a rectangle of outside walls, split into rooms by interior walls yo
 
 - **Layout Name**: the house name, shown in the lot badge and used for file names when you export.
 - **Width** and **Depth**: 2–20 m each. The value applies when you press Enter or leave the field. Doors, windows and wall cameras move with their walls, and zones are kept inside the house.
+- **House shape**: Rectangle, or an L with one corner cut out. See [L-shaped house](#l-shaped-house).
 - **Storey height**: the active floor's floor-to-floor height, 1–6 m (3 m by default). Try 2.5 m for a basement or 1.1 m for a loft knee wall; everything above stacks on it. Once you've changed it, a **Reset** button beside the field puts it back to the standard 3 m.
 - **Floor colour** for the active floor.
 - **Floor Plan Image**: upload a drawing of the house to trace over, with opacity, fit and a 3D relief effect. See [[Tracing a floor plan|Tracing-a-floor-plan]].
+
+## L-shaped house
+
+**Build → Room Settings → House shape** cuts a corner out of the building, on every floor. Choose **L: front left corner out**, **L: front right corner out**, **L: back left corner out** or **L: back right corner out**. The front is the street side, the top edge of the 2D plan. **Rectangle** fills the corner in again.
+
+![An L-shaped house with a flat roof, seen from the garden, with a table and a bench in the cut corner](images/l-shaped-house.png)
+
+**Cut width** and **Cut depth** appear under the list. A new cut takes about half the house each way. Each size is at least 1 m, and the cut has to leave 2 m of house on each wing. The two new walls take the colour of the side they face, and hiding a side in **Wall visibility** hides its new wall too.
+
+When you cut a corner, on every floor:
+
+- Indoor items in the corner move to the nearest clear spot, and doors and windows settle on a wall that's left.
+- Interior walls stop at the corner's edge.
+- Zones are trimmed to the new shape. A zone with nothing left is removed.
+- Garden items stay where they are. The corner is outside, so a table or a tree can stand there.
+
+A notice says what moved, for example "Moved 3 items out of the cut corner. Removed 1 zone in the cut corner.", with **Undo**. Filling a corner in leaves any garden item there standing indoors, and the notice says that too.
+
+The whole editor follows the real outline: furniture, doors, walls, zones, Statistics areas, the walkthrough, the 2D plan and every export. The header's **Room** chip still shows the overall width and depth.
+
+### What an L-shaped house can't do
+
+- **Roof**: flat or none. **Gable** and **Hipped** are greyed out in the Roof panel, and the panel says "A gable or hipped roof can't cover an L-shaped house yet. Remove the corner cut-out first." See [[Roof and dormers|Roof-and-dormers]].
+- **Dormers**: none, because they need a sloping roof.
+
+### When a cut is refused
+
+The house stays as it was and a notice gives the reason:
+
+| Notice | What to do |
+| --- | --- |
+| "A gable or hipped roof can't cover an L-shaped house yet. Choose a flat roof or no roof first." | Change **Build → Roof** first. |
+| "A cut-out has to leave 2 m of house on each wing." | Make the cut smaller. |
+| "The Stairs stands in that corner. Move it first." | Move the stairs, on whichever floor they're on. |
+| "The Double Bed is locked and would have to move. Unlock it first." | Unlock the item, or move it yourself. |
+| "There is no clear spot left for the Sofa. Make room or remove it first." | Clear some floor. |
+| "The Door would land on the Window. Move one of them first." | Move one of the two openings. |
+| "That corner would cut through the recessed entrance. Move the entrance first." | Move the entrance along the wall in **Build → Site**. |
+
+Making the house smaller is refused the same way when the cut would no longer fit: "The house has to keep 2 m on each wing beside its cut corner."
 
 ## Walls: Up, Cut and Down
 
@@ -24,7 +65,7 @@ The walls pill (top right) only changes the view, never the house. Its first but
 
 ## Interior walls and rooms
 
-In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends and T-junctions, and the **Room Stamp** panel draws a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) in one go. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Interior walls can also be drawn, selected and demolished on the [[2D plan|The-2D-plan]]. All of this, and the named room zones, is on [[Rooms and zones|Rooms-and-zones]].
+In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
 
@@ -42,15 +83,23 @@ The **Paint** panel opens with the wall tool, or whenever you click a wall:
 
 - **Walls / Floor** switches what you're painting.
 - **Wall pattern**: Solid, Siding, Brick, Panel, Paper or Plaster. **Floor pattern**: Solid, Wood, Tile, Carpet or Concrete. All patterns are drawn by the app, so there's nothing to download.
-- **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the colour itself.
+- **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the colour itself, on one face or both: see [Painting each side of a wall](#painting-each-side-of-a-wall).
 - **Wall colour**: palettes (Pastels, Warm, Cool, Neutral for walls; Wood, Stone, Bold for floors) plus a custom colour.
 - **Wall visibility**: N, E, S, W buttons. An outside wall you've hidden (select it and press Delete) is shown crossed out; click it to bring the wall back.
 
 **Build → 🎨 Walls & Floor** in the side panel has the same **Floor Pattern** and **Wall Pattern** lists for the active floor, plus a colour picker for each outside wall (**North wall**, **South wall**, **East wall**, **West wall**). **Style → Themes** (Modern, Rustic, Minimalist, Cozy, Tropical) recolours walls, floors and furniture across every floor in one step; Undo reverts it. See [[Templates, themes and sets|Templates-themes-and-sets]].
 
+### Painting each side of a wall
+
+Select an interior wall and three buttons appear under **Apply To**: **Side A**, **Side B** and **Both**. Each side's dot shows its colour now. The side you clicked is already chosen, so the next colour goes on the face you were looking at: in 3D that's the face towards the camera, and on the plan the side of the line you clicked. Choose **Both** to paint the two faces at once. A wall painted back to one colour is a plain wall again.
+
+### Room floors
+
+A room can have its own floor, separate from the storey's. Name it as a zone, then choose a pattern and colour on its row in **Build → Zones**. See [[Rooms and zones|Rooms-and-zones]].
+
 ## Roof and dormers
 
-**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped** and its colour, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. See [[Roof and dormers|Roof-and-dormers]].
+**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped** and its colour, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. An L-shaped house takes a flat roof or none. See [[Roof and dormers|Roof-and-dormers]].
 
 ## Site, street and entrance
 

@@ -32,13 +32,40 @@ No. The catalogue's items are built by the app. You can export the whole buildin
 It's locked. Items lock themselves when placed and after every drag. Select it and press **U** or **Unlock** in the item editor. See [[Furnishing|Furnishing]].
 
 **An item has turned red and see-through.**
-It overlaps another item, a wall, a stairwell opening, or the porch, or (for a garden item) part of it is inside the house. Move it until the tint goes. The item editor and the Style tab say which, and the Placed Items list marks every colliding item with ⚠.
+It overlaps another item, a wall, a stairwell opening, the porch or the cut corner of an L-shaped house ("Part of it is outside the room."), or (for a garden item) part of it is inside the house. Move it until the tint goes. The item editor and the Style tab say which, and the Placed Items list marks every colliding item with ⚠.
 
 **Can I draw walls on the 2D plan?**
 Yes. Press **Walls** in DESIGN mode and click or tap on the plan. Click an interior wall to select it, then use **Demolish wall** in the Paint panel or **Delete**. See [[Rooms and zones|Rooms-and-zones]].
 
+**How do I move a wall I've already drawn?**
+Select it and drag it, or drag the round handle on either end. Joined walls, doors, windows and hung decor come along, and one Undo takes it all back. In 3D the first press only selects the wall. See [[Rooms and zones|Rooms-and-zones]].
+
+**How do I make a wall an exact length?**
+With the wall started, type the length and press Enter, or press **Type length** on the chip. See [[Rooms and zones|Rooms-and-zones]].
+
+**My wall won't go where I point it.**
+It turns in 15° steps and lands on a 0.1 m grid. Hold **Shift** to draw it free.
+
+**Can each side of a wall have its own colour?**
+Yes, on interior walls. Select the wall and choose **Side A** or **Side B** in the Paint panel. See [[Building the house|Building-the-house]].
+
+**Can one room have a different floor?**
+Yes. Name the room as a zone, then set a pattern and colour on its row in **Build → Zones**. See [[Rooms and zones|Rooms-and-zones]].
+
+**How do I make an L-shaped house?**
+**Build → Room Settings → House shape**. It takes a flat roof or none, so change a gable or hipped roof first. See [[Building the house|Building-the-house]].
+
+**I can't choose a gable or hipped roof.**
+The house is L-shaped. Pitched roofs only cover a rectangle for now, so dormers aren't available either. Set **House shape** back to **Rectangle** first.
+
+**A zone has no handles.**
+It was made from a closed room and follows its walls. Move the walls to change it. See [[Rooms and zones|Rooms-and-zones]].
+
+**A closed room isn't listed.**
+Check the walls really meet: a gap leaves the space open. A room a zone already stands on has its name, and a floor with over 120 walls isn't searched for rooms. See [[Rooms and zones|Rooms-and-zones]].
+
 **How do I change a zone without redrawing it?**
-Press **Draw zone**, click the zone, and drag its handles or its middle. See [[Rooms and zones|Rooms-and-zones]].
+Press **Draw zone**, click the zone, and drag its handles or its middle. A zone that follows its walls changes when you move the walls. See [[Rooms and zones|Rooms-and-zones]].
 
 **A zone's area is smaller than its width times its depth.**
 It crosses a recessed porch. The porch is outside the house, so its area is left out.
@@ -135,8 +162,9 @@ Add `?debug` to the address, for example `https://ch-bas.github.io/threejs-sims-
 
 ## Known limitations
 
-- The building is one rectangular footprint (2–20 m a side in Room Settings) with up to four floors. Rooms are made with interior walls inside it.
-- Interior walls are just wall segments: the app doesn't detect rooms from walls that enclose a space. Zones are drawn separately.
+- The building is one footprint (2–20 m a side in Room Settings), a rectangle or an L with one corner cut out, with up to four floors. Rooms are made with interior walls inside it.
+- An L-shaped house takes a flat roof or none, and no dormers.
+- Rooms aren't worked out on a floor with over 120 interior walls.
 - On a desktop, the walkthrough needs a click on the view to start looking around (pointer lock). Neighbours' houses are scenery you walk round, not into.
 - A large floor-plan image can fill the browser's storage on its own.
 - The 2D plan and the exports show floors only: the roof, dormers, the slope of the site and the neighbours are 3D only.

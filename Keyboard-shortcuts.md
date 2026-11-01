@@ -89,16 +89,23 @@ The tabs are a single Tab stop: Tab lands on the open tab, the arrow keys move b
 
 ## Moving between options
 
-The walls pill's **Up**, **Cut** and **Down**, Paint's tabs and **Apply To**, and the Weather buttons are each one Tab stop. Use the arrow keys to move between their options.
+The walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and **Side A / Side B / Both**, and the Weather buttons are each one Tab stop. Use the arrow keys to move between their options. Holding an arrow key moves one step, not several.
 
 ## Drawing tools
 
 | Action | Key |
 | --- | --- |
+| Type a wall's exact length, with a wall started | 0–9, point or comma |
+| Place the typed length, the way the preview points | Enter |
+| Close the length field and keep the wall you're drawing | Esc |
+| Draw free of the 15° steps and the 0.1 m grid | Hold Shift |
 | End the current wall chain | Esc |
 | Leave the wall tool | Esc again, or Walls |
+| Put a room stamp back | Esc |
 | Stop the distance tool (View options) | Esc |
 | Stop drawing zones, which also takes the handles off a zone | Esc |
+
+With a wall started, digits go to the length field, so **2** types a 2 instead of switching to the plan. See [[Rooms and zones|Rooms-and-zones]].
 
 ## Walkthrough
 
@@ -117,4 +124,9 @@ While you walk, the other single-key shortcuts above, and copy, paste and duplic
 
 ## While dragging
 
-Shortcuts that change the house (undo, delete, rotate, nudge, duplicate, paste, switching floor or view) wait until you drop the item. View keys such as snapping, labels and time of day work during a drag.
+Shortcuts that change the house (undo, delete, rotate, nudge, duplicate, paste, switching floor or view) wait until you drop the item or the wall. View keys such as snapping, labels and time of day work during a drag.
+
+| Action | Key |
+| --- | --- |
+| Move a wall free of the 15° steps and the 0.1 m grid | Hold Shift |
+| Put a dragged wall back | Esc |

@@ -1,6 +1,6 @@
 # Floors and stairs
 
-A house can have up to four floors: the ground floor and three above it. All floors share the building's footprint and roof, but each has its own items, interior walls, zones, wall colours, floor finish and storey height.
+A house can have up to four floors: the ground floor and three above it. All floors share the building's footprint and roof, so a corner cut out for an L-shaped house is cut on every floor, but each has its own items, interior walls, zones, wall colours, floor finish and storey height.
 
 ## Working with floors
 
@@ -31,7 +31,8 @@ Each floor has its own floor-to-floor height, from 1 m to 6 m (3 m unless you ch
 
 ## Stairs
 
-Stairs are items in the **Structure** category (DESIGN mode → **Openings**):
+Stairs are items in the **Structure** category (DESIGN mode → **Openings**). They can't stand in the cut corner of an L-shaped house, and a cut through them is refused, on any floor: moving a flight would drag its stairwell under what stands upstairs.
+
 
 - **Stairs**: a straight flight of 14 steps with stringers and handrails.
 - **Winder Stairs**: a half-turn dog-leg: an up flight, a fan of winder treads, and a return flight.
@@ -47,6 +48,7 @@ In the item editor beside the selected stairs, and in the size panel (Style tab)
 The floor above gets a hole only where a tread comes within 2.0 m of headroom under it, not over the whole stair. For a winder that's an L over the turn and the return flight. A stairwell has one shape everywhere: the hole you see, where furniture may not stand and where you can't walk all match, on every storey height, and a winder against a wall no longer cuts a whole box out of the floor above. The stairwell:
 
 - is cut through the slab in 3D, and lined in the walkthrough so it doesn't open onto the sky;
+- isn't counted as part of a closed room, and a room's own floor stops at it;
 - appears on the floor above in the 2D plan, the minimap, the blueprint and the SVG/DXF exports as a dashed "open below" void;
 - counts as a collision for furniture placed over it on the floor above, and Arrange keeps furniture out of it;
 - stops you in the walkthrough, so you can't step into the hole.

@@ -48,9 +48,13 @@ A pinch that starts on a piece of furniture zooms the camera instead of dragging
 
 ## Walls on a phone
 
-Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and tap **Walls** again to stop. This works in 3D and on the 2D plan. The Paint and Room Stamp panels fold to their headers so the house stays visible; tap anywhere on a folded bar to unfold it, one at a time. An unfolded panel folds the catalogue row away, and in landscape it becomes a narrow column on the left, beside the house. Their buttons, swatches and sliders are finger-sized.
+Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and tap **Walls** again to stop. This works in 3D and on the 2D plan. The chip shows the wall's length and angle, and **Type length** opens a number field for an exact length; press **Place** or an arrow on the chip to lay the wall. The Paint and Room Stamp panels fold to their headers so the house stays visible; tap anywhere on a folded bar to unfold it, one at a time. An unfolded panel folds the catalogue row away, and in landscape it becomes a narrow column on the left, beside the house. Their buttons, swatches and sliders are finger-sized.
 
-On the plan, tap an interior wall to select it; the target is wider than the wall. Unfold Paint and press **Demolish wall** to remove it. Zones have handles sized for fingers: see [[Rooms and zones|Rooms-and-zones]].
+For a room stamp, unfold Room Stamp and press **Stamp Room**. The chip says "Tap to place · drag to size": tap the floor to drop the room, or drag a finger from corner to corner.
+
+On the plan, tap an interior wall to select it; the target is wider than the wall. Paint unfolds for it, set to the side you tapped, with **Side A**, **Side B** and **Both**, and **Demolish wall** to remove it. Then drag the wall or its round end handles to move it: tap first, drag second. There's no Shift on a touch screen, so drawn and moved walls always keep the 15° steps and the 0.1 m grid.
+
+Zones have handles sized for fingers, and with **Draw zone** on a tap on an unnamed room names it: see [[Rooms and zones|Rooms-and-zones]].
 
 ## Notices
 
@@ -62,7 +66,7 @@ On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above t
 
 On a tablet, as on a desktop, the **2D** switch sits at the head of the walls pill (top right): tap it to show the plan and again to go back to 3D. No keyboard needed. A phone on its side counts as a phone and keeps the switch in the tray.
 
-The plan's walls, zones and door symbols work here as on a computer. See [[The 2D plan|The-2D-plan]].
+The plan's walls, room stamps, zones and door symbols work here as on a computer. See [[The 2D plan|The-2D-plan]].
 
 ## Touch tablets
 

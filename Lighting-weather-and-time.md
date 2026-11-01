@@ -15,13 +15,13 @@ These are view settings, like the camera: they aren't saved with the house or pu
 
 ## What changes through the day
 
-- **The sun** rises in the east at 06:00, is highest at noon and sets in the west at 18:00. Walls, the roof, the trees and the furniture cast shadows that move with it, and the house shadows its lawn.
+- **The sun** rises in the east at 06:00, is highest at noon and sets in the west at 18:00. It's white at noon and warm at dawn and dusk, and paints match their swatches in daylight. Walls, the roof, the trees and the furniture cast shadows that move with it, and the house shadows its lawn. Outside walls that face the sun take it directly, so trees and eaves cast shadows on them.
 - **The sky** is a gradient from the horizon up: blue at noon, warm orange and lavender at dawn and dusk, near-black over navy at night. Dusk fades gradually rather than switching off at 18:00.
-- **At night** stars come out as it gets darker (they twinkle gently while time is sped up) and a moon rises after dusk, is highest at midnight and sets before dawn.
+- **At night** stars come out as it gets darker (they twinkle gently while time is sped up) and a moon rises after dusk, is highest at midnight and sets before dawn. Once the twilight is over the moon takes over from the sun, with a cool light that casts shadows of its own. Stars and moon stay in the sky however large the house is.
 
 ## Lamps at night
 
-Four catalogue items give off light after sunset:
+Four catalogue items give off light from an hour before sunset:
 
 | Item | Where in the catalogue |
 | --- | --- |
@@ -30,7 +30,7 @@ Four catalogue items give off light after sunset:
 | Pendant Light | FURNISH → Decor (hangs from the ceiling of its storey) |
 | Lamppost | FURNISH → Outdoor |
 
-Between 18:00 and 06:00 they cast a warm light on the floor, walls and furniture around them, fading in as the daylight goes. Set the time to **Night** to see it best, with the walls on **Cut** so you can look inside.
+They start at 17:00 and go out at 07:00, an hour after sunrise, casting a warm light on the floor, walls and furniture around them. They fade in over the evening and reach full strength about 19:30, and fade out the same way before morning. Set the time to **Night** to see it best, with the walls on **Cut** so you can look inside.
 
 ![Night, with a floor lamp, a table lamp and the pendant lit inside and the lamppost lit outside](images/night-lamps.png)
 

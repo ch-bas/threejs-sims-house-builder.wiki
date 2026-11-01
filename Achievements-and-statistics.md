@@ -18,13 +18,14 @@ With the **hard budget** switched on, the mode panel shows **Funds Left** instea
 | --- | --- |
 | **Items** | Every item on every floor. |
 | **Floors** | The number of storeys. |
-| **Area per floor** | Width × depth of one floor. |
+| **Area per floor** | The floor area of one storey: width × depth, less the corner of an L-shaped house. |
 | **Total floor area** | Area per floor × number of floors. |
 | **Furniture footprint** | The floor space the indoor items cover, in m² and as a share of the total area, with a **Coverage** bar that turns amber over 70 %. Only what stands on the floor counts: garden items, doors, windows, cameras, hung decor (pictures, mirrors, wall shelves, clocks, curtains and pendant lights) and items standing on a table or another surface are left out. A plant or a lamp on the bare floor still counts. |
 | **Collisions on** *floor* | Shown only when items on the active floor overlap something, with the count and the floor's name. |
 | **Cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. Under the hard budget it includes what selling back has lost. |
 | **By category** | How many items of each category (Seating, Tables and so on). |
-| **By zone** | For each zone on each floor: item count, cost and area. Only when you've drawn zones; see [[Rooms and zones|Rooms-and-zones]]. |
+| **Rooms** | The rooms your interior walls close on each floor, with their areas, named after the zone over them or "Room 1", "Room 2" and so on. Only when a floor has interior walls, and not on a floor with over 120 of them; see [[Rooms and zones|Rooms-and-zones]]. |
+| **By zone** | For each zone on each floor: item count, cost and area. Only when you've made zones; see [[Rooms and zones|Rooms-and-zones]]. |
 | **By floor** | Each floor's item count and cost. Only for houses with more than one floor. |
 
 ![The Statistics panel in the Manage tab](images/statistics.png)

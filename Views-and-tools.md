@@ -48,7 +48,7 @@ Measures the straight-line distance between two points on the floor.
 3. Click a second point. A line joins the two and the chip shows the distance, for example "Distance: 3.42 m".
 4. Click again to start a new measurement from that point.
 
-Clicks go to the floor, even over furniture, so you can measure across a room. **Esc** (or the switch) turns the tool off and clears the markers; changing floor clears them too. Top-down (Manage → Camera) makes it easy to measure precisely.
+Clicks go to the floor, even over furniture, so you can measure across a room. A right-click places no point: it pans the camera. **Esc** (or the switch) turns the tool off and clears the markers; changing floor clears them too. Top-down (Manage → Camera) makes it easy to measure precisely.
 
 ![The distance tool measuring diagonally across the ground floor from above](images/distance-tool.png)
 
@@ -100,7 +100,7 @@ Rest the mouse on an item in 3D and a tooltip shows its icon, name, price and fo
 ### Mouse and keyboard
 
 - Left-drag to orbit, right-drag to pan, the wheel to zoom.
-- **F** frames the selected item.
+- **F** frames the selected item. It looks past partitions, and frames an item outside the house from outside.
 
 ### The camera pad
 
@@ -112,6 +112,8 @@ The **Camera** card at the bottom left (under the Build Tools or Furniture panel
 - The slider zooms; it follows the wheel, and the **−** and **+** ends step it.
 
 The pad drives the 3D camera, so it's disabled on the 2D plan. On a touch tablet, pinch replaces the zoom row.
+
+The orbit view uses a 40° lens, close to architectural photography: verticals stay calm and the house keeps true proportions. The camera can tilt lower than it used to, nearly to the horizon, which shows more sky, and it stays above the ground on a sloped site. The [[walkthrough|Walkthrough]] keeps a wide view, because a long lens indoors feels like tunnel vision.
 
 The camera glides to a stop after you let go. With the system's "reduce motion" setting on, it stops at once; see [[Accessibility|Accessibility]].
 

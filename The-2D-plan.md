@@ -1,16 +1,16 @@
 # The 2D plan
 
-The 2D plan is a top-down drawing of the active floor that you can edit, just like the 3D view. Press **2**, or the **2D** switch at the head of the walls pill (top right), to switch between them; the switch stays lit while the plan is showing. On a phone, the 2D/3D switch is in the **⋯** tray instead (see [[Phones and tablets|Phones-and-tablets]]).
+The 2D plan is a top-down drawing of the active floor that you can edit, just like the 3D view. It draws the house's real outline, L-shaped or not. Press **2**, or the **2D** switch at the head of the walls pill (top right), to switch between them; the switch stays lit while the plan is showing. On a phone, the 2D/3D switch is in the **⋯** tray instead (see [[Phones and tablets|Phones-and-tablets]]).
 
 ![The 2D plan of the ground floor, with zones, stairs and the garden](images/plan-2d.png)
 
 ## What it shows
 
-- The outside and interior walls, and the recessed entrance if there is one.
+- The outside and interior walls, the recessed entrance if there is one, and the cut corner of an L-shaped house, which shows as open ground.
 - Doors and windows as proper plan symbols: a gap in the wall, then a door's leaf and swing arc or a window's double line. A mirrored door swings from the other jamb. The minimap and the printed blueprint draw the same symbols, and the ink turns light on a dark floor so they stay readable.
 - Every item on the floor, layered so nothing small hides: rugs at the bottom, then furniture, then tabletop pieces, then hung decor and wall items. Doors and windows are easy to pick even when furniture is close, and a door's open leaf can be clicked as well as its gap.
 - Stairs as treads with an arrow showing the way up, with a hatch over the treads that sit under the stairwell, and on the floor above, the stairwell as a dashed "open below" void. See [[Floors and stairs|Floors-and-stairs]].
-- Room zones, tinted and labelled with their area.
+- Room zones, tinted and labelled with their area, in the room's true shape. A room with a floor of its own shows that floor's colour; the plan shows no floor patterns.
 - The floor-plan image on the ground floor, at the opacity and fit you chose (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
 - Wi-Fi coverage circles and camera wedges while coverage is on (**W**). See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Dimension labels for the room and each item, which **M** turns on and off.
@@ -36,20 +36,22 @@ The plan is measured once when you press and stays still while you drag, so drag
 
 ## Walls on the plan
 
-Interior walls can be drawn, selected and demolished on the plan as well as in 3D, by mouse or by touch. The drawing is the same as in 3D, and the full steps are on [[Rooms and zones|Rooms-and-zones]].
+Interior walls can be drawn, stamped, selected, moved and demolished on the plan as well as in 3D, by mouse or by touch. The drawing is the same as in 3D, and the full steps are on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool on the 2D plan: a dashed wall in progress with its length, and the hint at the top](images/plan-wall-tool.png)
 
-- **Draw**: in DESIGN mode, press **Walls**, then click or tap to place points. While the tool is on, every click on the plan is a wall point, even on furniture. The wall in progress is dashed, with its length beside it; the dot at its tip fills in when it catches a wall, a corner or a right angle.
+- **Draw**: in DESIGN mode, press **Walls**, then click or tap to place points. While the tool is on, every click on the plan is a wall point, even on furniture. The wall in progress is dashed, with its length and angle beside it; the dot at its tip fills in when it catches a wall, a corner or a right angle. It turns in 15° steps at lengths on a 0.1 m grid (**Shift** draws free), and you can type an exact length: just type the digits, or press **Type length**.
+- **Stamp**: press **Stamp Room** in the Room Stamp panel, then click to drop the room or drag to size it. The room shows as dashed walls, red where it can't land.
 - **Stop**: **Esc** ends the chain, and **Esc** again or **Walls** again leaves the tool.
-- **Select**: click or tap an interior wall where no item is in the way. It turns green and the Paint panel opens for it. Outside walls are selected in 3D only.
+- **Select**: click or tap an interior wall where no item is in the way. It turns green with a round handle on each end, and the Paint panel opens for it, set to the side of the line you clicked. Outside walls are selected in 3D only.
+- **Move**: drag the wall to slide it, or a handle to move that end. In DESIGN mode with a mouse you can drag a wall straight away without selecting it first. Joined walls, doors, windows and hung decor come along, and it's one undo step. The plan stays still while you drag.
 - **Demolish**: press **Demolish wall** in the Paint panel, or **Delete**. **Esc** clears the selection.
 
 Controls that only make sense in 3D (the walls pill's **Up**, **Cut** and **Down**, the **All** floors toggles, the minimap, walkers, camera cones and the time of day) are disabled on the plan, with a "switch back to 3D view" tooltip.
 
 ## Room zones
 
-Zones are named, coloured rectangles you drag on the plan to say which part of the floor is the kitchen, the bedroom and so on. Start one with **Build → Zones → ✏️ Draw zone**; a chip at the top says you're drawing, with **Done** to finish, and **Esc** or leaving the plan also ends it. While the tool is on, click a zone to get its handles, then drag to move or resize it. Zones tint the plan, the minimap, the blueprint and the SVG, are outlined in the DXF, and the Statistics panel reports each one's items, cost and area. See [[Rooms and zones|Rooms-and-zones]] for the full steps.
+Zones are named, coloured areas that say which part of the floor is the kitchen, the bedroom and so on. Start with **Build → Zones → ✏️ Draw zone**; a chip at the top says you're drawing, with **Done** to finish, and **Esc** or leaving the plan also ends it. While the tool is on, rooms your walls close and nobody has named yet are outlined in dashes with "Name this room": click one to make it a zone that follows its walls. Elsewhere, drag to add a rectangle, then click it to get its handles and move or resize it. A zone that follows its walls has no handles. Zones tint the plan, the minimap, the blueprint and the SVG, are outlined in the DXF, and the Statistics panel reports each one's items, cost and area. See [[Rooms and zones|Rooms-and-zones]] for the full steps.
 
 ## Lining up an upper storey
 

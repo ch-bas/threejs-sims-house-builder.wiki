@@ -25,7 +25,7 @@ The glass panels are dark enough that their text stays readable over the grass, 
 
 - **The side-panel tabs** (Build, Buy, Style, Manage) are one Tab stop. Once a tab has focus, the **left** and **right arrow** keys move to the previous or next tab and open it, and **Home** and **End** go to the first and last. The next Tab moves on to the panel's controls.
 - **The Placed Items list** (Buy tab): every row can be reached with **Tab**; press **Enter** or **Space** to select its item, or **Delete** to remove that row, after which focus moves to the next row. The rotate and remove buttons beside it follow.
-- **Option groups**: the walls pill's **Up**, **Cut** and **Down**, Paint's tabs and **Apply To**, and the Weather buttons are one Tab stop each, and the arrow keys move between their options.
+- **Option groups**: the walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and the wall-side buttons, and the Weather buttons are one Tab stop each, and the arrow keys move between their options. Holding an arrow moves one step.
 - **With the panels open**, **Tab** reaches the item editor and notices with a button, and **Esc** closes the item editor before the panels.
 - **Focus** stays in a sensible place: it no longer drops to the top of the page after placing an item, Esc, Demolish, removing a row, closing the panels or pressing Undo on a notice. Closing a notice from the keyboard puts it back where it was.
 - The custom colour well and the set and zone name fields show a focus ring.

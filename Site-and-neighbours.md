@@ -67,6 +67,7 @@ The porch opens onto the storey that's at street level, which on flat ground is 
 
 - "The recess doesn't fit on this front wall — widen the house."
 - "The recess doesn't fit in this house — deepen the house."
+- "The recess runs into the corner cut out of the house — move it along the wall." (an [[L-shaped house|Building-the-house]])
 - "No storey at street level — lower the street or add a floor above it."
 - "The storey at street level is too low for a porch."
 

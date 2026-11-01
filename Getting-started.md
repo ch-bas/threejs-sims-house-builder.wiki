@@ -29,7 +29,7 @@ Switching mode picks the matching side-panel tab; a tab you choose yourself afte
 
 The panels button (or **P**) opens a drawer with four tabs:
 
-- **Build**: floors, Room Settings (name, width, depth, storey height, floor colour, floor-plan image), Walls & Floor patterns, Zones, Roof, Site.
+- **Build**: floors, Room Settings (name, width, depth, house shape, storey height, floor colour, floor-plan image), Walls & Floor patterns, Zones, Roof, Site.
 - **Buy**: the full catalogue with search and category filters, Furniture Sets, and the Placed Items list.
 - **Style**: Themes, Time of Day and weather, and the size panel for the selected item.
 - **Manage**: Camera presets and Screenshot PNG, Layout actions (arrange, Surprise me, lock all, clear, export and share), Templates, Saved Layouts, Storage & backup, Statistics, Achievements and the Shortcuts card.
