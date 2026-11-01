@@ -31,7 +31,7 @@ With the **hard budget** switched on, the mode panel shows **Funds Left** instea
 
 ## Achievements
 
-**Manage → 🏆 Achievements** shows how many you've unlocked out of 15, a progress bar and the full list. Unlocked ones show their icon; locked ones are greyed out with a 🔒. When you earn one, a toast pops up (with a chime if sounds are on). On a desktop it appears just above the mode panel, without covering the mode buttons. Several earned at once show one at a time, each for its own few seconds.
+**Manage → 🏆 Achievements** shows how many you've unlocked out of 15, a progress bar and the full list. Unlocked ones show their icon; locked ones stay readable, marked by a greyed 🔒 and a dashed border. When you earn one, a toast pops up (with a chime if sounds are on). On a desktop it appears just above the mode panel, without covering the mode buttons. Several earned at once show one at a time, each for its own few seconds.
 
 | Achievement | How to earn it |
 | --- | --- |

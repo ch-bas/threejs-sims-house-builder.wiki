@@ -4,9 +4,9 @@ Furniture, fittings, garden pieces and people are all **items**: they come from 
 
 ## The catalogue
 
-There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in Build Tools), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
+There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
 
-- **FURNISH** mode shows the furniture categories in Build Tools and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
+- **FURNISH** mode shows the furniture categories in the **Furniture** panel and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
 - **Buy → Catalogue** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
 
 ## Placing an item
@@ -62,14 +62,17 @@ Selecting an item opens a small editor beside it (a bottom sheet on a phone):
 
 ![The item editor beside a selected sofa](images/item-popover.png)
 
-**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m, or as far as the item's own size if that's larger, so a 4.5 m Pine Tree isn't cut down by the first nudge), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359, **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomise colour**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
+**Style → size panel** ("Edit: *item name*", shown while an item is selected) has the same controls and a few more: **Width**, **Depth** and **Height** sliders (0.1–5 m, height up to 3 m, or as far as the item's own size if that's larger, so a 4.5 m Pine Tree isn't cut down by the first nudge), precise **X (m)** / **Z (m)** position fields (the centre of the house is 0, 0), **Rotation (°)** from 0 to 359 (the field keeps what you type: −90 shows as 270 and 400 as 40 when you leave it or press Enter), **Mirror** / **Unmirror**, **Lock** / **Unlock**, **🎯 Centre in room**, the colour swatches, **🎲 Randomise colour**, **Sofa Shape** for sofas, **Sill height** for windows, the **Straight / Winder** switch and **Up-flight lead-in (steps)** for stairs, **Signal Range** for Wi-Fi access points and **Coverage Range** for the older CCTV camera. A red note says "Item overlaps or is out of bounds!" while it collides, and **📋 Duplicate Item** at the bottom copies it. Security cameras' model, field of view and range are in the item editor; see [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Locking
 
-Every item **locks itself** when you place it and again after every drag, so finished furniture can't be nudged by accident. A locked item can't be moved, turned, resized or mirrored, and a locked sofa can't change shape: the controls are greyed out with an "unlock to…" hint.
+Every item **locks itself** when you place it and again after every drag, so finished furniture can't be nudged by accident. A locked item can't be moved, turned, resized or mirrored, and a locked sofa can't change shape: the controls are greyed out with an "unlock to…" hint. The W, D and H values and the stairs shape stay at full strength; only the sliders dim.
 
-- To move something, select it, press **Unlock**, then drag it or use the arrow keys.
+A locked item says so, and says what to do. The item editor shows "Locked in place. Press U or Unlock to move or turn it." ("Tap Unlock" on a touch screen), so you can see why Rotate and Centre are off. An arrow key, **R** or a drag on the 2D plan that meets a locked item leaves it alone and shows a notice such as "Sofa is locked. Press U or Unlock to move or turn it." A selection gets one notice: "These 3 items are locked."
+
+- To move something, select it, press **U** or **Unlock**, then drag it or use the arrow keys.
 - **Manage → Layout actions → Lock all / Unlock all** works on the whole floor.
+- **U** locks or unlocks the selected item, or the whole selection.
 - A lock pins the position, not the item: **Delete**, **Demolish** and **Clear floor** still remove locked items.
 - Copies, duplicates and pastes start unlocked.
 
@@ -89,6 +92,8 @@ Every item **locks itself** when you place it and again after every drag, so fin
 ## Collisions
 
 Items that overlap each other, poke through a wall or interior wall, sit over a stairwell or stand in the porch turn red and see-through. The Placed Items list (Buy tab) marks them with a red row and ⚠, and the stats count them.
+
+The item editor and the Style tab say why: "It overlaps the Sofa.", "Part of it is outside the room.", "It stands in the porch, which is outside the house.", "It stands over the stairwell hole." or "It stands inside an interior wall." A garden item in the house gets "Outdoor items go outside the house."
 
 The check is sensible about what can share space: a rug goes under furniture, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. A chair, armchair or bench counts as colliding when it stands inside a dresser, nightstand, coffee table or counter; seats still tuck under desks and tables when the seat clears the tabletop. Garden items collide as soon as any part of them is inside the house.
 

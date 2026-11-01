@@ -72,10 +72,12 @@ The porch opens onto the storey that's at street level, which on flat ground is 
 
 While the entrance is on:
 
-- Its back wall and its door are part of the building. They can't be deleted or dragged off the porch; **Clear floor**, **Clear interior walls** and **Surprise me** leave them in place.
+- Its back wall and its door are part of the building. They can't be deleted or dragged off the porch (select the back wall and press **Delete**, and a notice says to remove the entrance instead); **Clear floor**, **Clear interior walls** and **Surprise me** leave them in place.
 - The porch door isn't counted as furniture in the item count, the cost or the achievements.
 - Furniture dragged into the porch is flagged like furniture through a wall. Garden items are allowed in it.
+- It isn't part of any room: zone areas leave it out, and a zone can't be drawn or dragged onto it. See [[Rooms and zones|Rooms-and-zones]].
 - Doors and windows settle on the wall either side of the porch opening.
+- It stops at the ceiling of its storey, even in an imported house whose porch is set taller, so the floor above never stands open to the street. On a storey too low for a porch, no door or wall is left behind.
 - The 2D plan, minimap, blueprint, SVG and DXF draw the opening in the front wall and the porch as outside space.
 
 ## Outdoor scenery

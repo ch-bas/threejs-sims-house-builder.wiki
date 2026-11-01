@@ -15,10 +15,11 @@ On a Mac, use **⌘** wherever this page says **Ctrl**. Letter keys work with Ca
 | Rotate 15° | Shift+R |
 | Nudge 0.1 m | Arrow keys |
 | Nudge 1 m | Shift+arrow keys |
-| Clear the selection | Esc |
+| Lock or unlock the selected item | U |
+| Clear the selection, an item or a wall | Esc |
 | Frame the selected item | F |
 
-Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked; see [[Furnishing|Furnishing]].
+Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. See [[Furnishing|Furnishing]].
 
 ## Selecting with the mouse
 
@@ -80,17 +81,24 @@ The 3D camera cones have no key: use the camera-cones button in the mode panel. 
 | Next / previous tab (Build, Buy, Style, Manage), with a tab focused | Right arrow / Left arrow |
 | First / last tab | Home / End |
 | Select a Placed Items row | Tab to it, then Enter or Space |
+| Remove the focused Placed Items row | Delete or Backspace |
+| Reach the item editor or a notice with a button while the panels are open | Tab |
+| Close the item editor, then the panels | Esc, then Esc again |
 
-The tabs are a single Tab stop: Tab lands on the open tab, the arrow keys move between tabs and open the one they reach, and they don't nudge the selection while a tab has focus. See [[Accessibility|Accessibility]].
+The tabs are a single Tab stop: Tab lands on the open tab, the arrow keys move between tabs and open the one they reach, and they don't nudge the selection while a tab has focus. Deleting a focused row removes that row, whatever is selected, and focus moves to the next row. See [[Accessibility|Accessibility]].
+
+## Moving between options
+
+The walls pill's **Up**, **Cut** and **Down**, Paint's tabs and **Apply To**, and the Weather buttons are each one Tab stop. Use the arrow keys to move between their options.
 
 ## Drawing tools
 
 | Action | Key |
 | --- | --- |
 | End the current wall chain | Esc |
-| Leave the wall tool | Esc again |
+| Leave the wall tool | Esc again, or Walls |
 | Stop the distance tool (View options) | Esc |
-| Stop drawing zones | Esc |
+| Stop drawing zones, which also takes the handles off a zone | Esc |
 
 ## Walkthrough
 

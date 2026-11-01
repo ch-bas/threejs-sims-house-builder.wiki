@@ -29,10 +29,22 @@ No. The catalogue's items are built by the app. You can export the whole buildin
 ## Editing
 
 **An item won't move, turn or resize.**
-It's locked. Items lock themselves when placed and after every drag. Select it and press **Unlock** in the item editor. See [[Furnishing|Furnishing]].
+It's locked. Items lock themselves when placed and after every drag. Select it and press **U** or **Unlock** in the item editor. See [[Furnishing|Furnishing]].
 
 **An item has turned red and see-through.**
-It overlaps another item, a wall, a stairwell opening, or the porch, or (for a garden item) part of it is inside the house. Move it until the tint goes. The Placed Items list marks every colliding item with ⚠.
+It overlaps another item, a wall, a stairwell opening, or the porch, or (for a garden item) part of it is inside the house. Move it until the tint goes. The item editor and the Style tab say which, and the Placed Items list marks every colliding item with ⚠.
+
+**Can I draw walls on the 2D plan?**
+Yes. Press **Walls** in DESIGN mode and click or tap on the plan. Click an interior wall to select it, then use **Demolish wall** in the Paint panel or **Delete**. See [[Rooms and zones|Rooms-and-zones]].
+
+**How do I change a zone without redrawing it?**
+Press **Draw zone**, click the zone, and drag its handles or its middle. See [[Rooms and zones|Rooms-and-zones]].
+
+**A zone's area is smaller than its width times its depth.**
+It crosses a recessed porch. The porch is outside the house, so its area is left out.
+
+**A stair says it's short of headroom.**
+The flight has less than 2 m of clear height, usually because the storey is low or the stairwell is short. It's a warning, not a refusal. See [[Floors and stairs|Floors-and-stairs]].
 
 **I can't place a tree (or a fence, or a pool) upstairs.**
 Garden items only go on the ground floor. Their tiles say so on upper floors.

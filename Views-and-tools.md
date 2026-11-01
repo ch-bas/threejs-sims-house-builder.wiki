@@ -10,7 +10,7 @@ The row of buttons under the three modes (bottom right) holds, from left to righ
 
 | Button (tooltip) | What it does |
 | --- | --- |
-| **Undo** / **Redo** | Undo or redo the last change. Same as Ctrl+Z and Ctrl+Shift+Z / Ctrl+Y. |
+| **Undo** / **Redo** | Undo or redo the last change. Same as Ctrl+Z and Ctrl+Shift+Z / Ctrl+Y. The tooltips name the step, such as "Undo: move Sofa on Ground" or "Undo: remove floor “Attic”". |
 | **Speed up time** | Runs the clock at an hour per second. See [[Lighting, weather and time of day|Lighting-weather-and-time]]. 3D only. |
 | **Surprise me** | Refurnishes the floor. See [[Templates, themes and sets|Templates-themes-and-sets]]. |
 | **Show minimap** / **Hide minimap** | The minimap, below. 3D only. |
@@ -31,6 +31,7 @@ Press the eye button to open it. It has two groups of switches; each shows wheth
 - **Distance tool** — "Click two floor points in 3D"
 - **Item labels** — "Names above items in 3D"
 - **Cost heatmap** — "Tints the 2D plan by price"
+- **Floor below** — "Faint guide upstairs in 2D": the storey underneath as faint lines. See [[The 2D plan|The-2D-plan]].
 - **Outdoor scenery** — "Garden, trees and street"
 
 **Snapping**
@@ -103,14 +104,14 @@ Rest the mouse on an item in 3D and a tooltip shows its icon, name, price and fo
 
 ### The camera pad
 
-The **Camera** card at the bottom left (under Build Tools):
+The **Camera** card at the bottom left (under the Build Tools or Furniture panel):
 
 - **Tilt up** / **Tilt down** (the N and S arrows) tilt the view.
 - **Orbit left** / **Orbit right** (W and E) turn around the house.
 - The centre button (**Fit room**) frames the whole house.
 - The slider zooms; it follows the wheel, and the **−** and **+** ends step it.
 
-The pad drives the 3D camera, so it's disabled on the 2D plan.
+The pad drives the 3D camera, so it's disabled on the 2D plan. On a touch tablet, pinch replaces the zoom row.
 
 The camera glides to a stop after you let go. With the system's "reduce motion" setting on, it stops at once; see [[Accessibility|Accessibility]].
 
@@ -135,7 +136,7 @@ On a touch screen, round **Orbit**, **Pan**, **In**, **Out** and **Fit** buttons
 
 ## Tidying the screen
 
-- The **Build Tools** header and the catalogue's header have a small arrow button ("Hide build tools", "Hide catalogue") that folds the panel down to its title. Press it again to unfold.
+- The **Build Tools** header (**Furniture** in FURNISH) and the catalogue's header have a small arrow button ("Hide build tools" or "Hide furniture", and "Hide catalogue") that folds the panel down to its title. Press it again to unfold.
 - **P** shows or hides the side panels.
 
 ## Sounds

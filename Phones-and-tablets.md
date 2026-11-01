@@ -5,7 +5,7 @@ The editor works on touch screens. Its layout changes with the window size:
 | Window | Layout |
 | --- | --- |
 | 1101 × 701 px and up | Desktop: floating panels in the four corners. |
-| 769–1100 px wide | Tablet: the same panels, sized to fit on one row along the bottom. |
+| 769–1100 px wide | Tablet: the same panels, sized to fit on one row along the bottom. A touch tablet also gets the larger controls below. |
 | Up to 768 px wide, or up to 1100 × 500 px (a phone on its side) | Phone: a slim **dock** along the bottom edge. |
 
 On load, and whenever you press **Fit**, the camera frames the whole house, roof included, in the space the controls leave free. Turning the phone re-frames it, unless you've moved the camera yourself.
@@ -41,24 +41,40 @@ A pinch that starts on a piece of furniture zooms the camera instead of dragging
 ## Adding and editing items
 
 - **Tap** a catalogue tile to pick the item up. A see-through copy appears in the middle of the view, cyan where it fits and red where it would collide; a hint at the top says "Tap to place the Sofa". **Tap** the lot (or drag your finger to aim and lift it) to place it there, or press **Cancel** on the hint to put it back. Doors and windows snap to the nearest wall. A second finger cancels the tap, so a pinch never places anything. See [[Furnishing|Furnishing]].
-- **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre), so the item stays in view. Tap or swipe up the handle for the size sliders, colours and **Demolish**.
+- **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre, Demolish), so the item stays in view. Tap or swipe up the handle for the size sliders and colours. The handle, **Close**, the colour controls and the sliders are finger-sized.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
-- New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. See [[Furnishing|Furnishing]].
+- New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. On a locked item, the sheet says so under the name, which is why Rotate and Centre are off. See [[Furnishing|Furnishing]].
 - A drag that ends over the controls is cancelled and the item goes back. So is a drag when you turn the phone.
 
 ## Walls on a phone
 
-Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and tap **Walls** again to stop. The Paint and Room Stamp panels fold to their headers so the house stays visible; unfold one at a time. In landscape, an unfolded panel becomes a narrow column on the left, beside the house.
+Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and tap **Walls** again to stop. This works in 3D and on the 2D plan. The Paint and Room Stamp panels fold to their headers so the house stays visible; tap anywhere on a folded bar to unfold it, one at a time. An unfolded panel folds the catalogue row away, and in landscape it becomes a narrow column on the left, beside the house. Their buttons, swatches and sliders are finger-sized.
+
+On the plan, tap an interior wall to select it; the target is wider than the wall. Unfold Paint and press **Demolish wall** to remove it. Zones have handles sized for fingers: see [[Rooms and zones|Rooms-and-zones]].
 
 ## Notices
 
-Status messages and achievement toasts show one at a time near the top and never cover the item sheet. "Save failed" and "Changed in another tab" are shown on every screen size; on a touch screen, tap the save notice to read its advice.
+Status messages and achievement toasts show one at a time near the top and never cover the item sheet. A new Undo notice replaces the earlier ones, so the Undo on screen is always the one that works, and it gets its full time. "Save failed" and "Changed in another tab" are shown on every screen size; on a touch screen, tap the save notice to read its advice.
 
 ## The 2D plan
 
 On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above the dock. There's no pinch zoom on the plan.
 
 On a tablet, as on a desktop, the **2D** switch sits at the head of the walls pill (top right): tap it to show the plan and again to go back to 3D. No keyboard needed. A phone on its side counts as a phone and keeps the switch in the tray.
+
+The plan's walls, zones and door symbols work here as on a computer. See [[The 2D plan|The-2D-plan]].
+
+## Touch tablets
+
+On a touch tablet the desktop-style panels have larger targets. A computer with a mouse, even one with a touch screen, looks the same as before.
+
+- The floor and wall tiles, the mode panel's buttons, the build tools, the catalogue arrows, the sidebar button and the **Hard budget** switch are easy to tap.
+- The build tools carry their names. The wall pill says **Walls**, with "3D only" or "Walking" when its buttons are off.
+- Pinch replaces the camera pad's zoom row.
+- A catalogue category that fits one page, such as Openings, shows no empty slots or Previous and Next buttons. The strip stays the same size, so the tools above it never move.
+- The walkthrough's thumb stick sits in the bottom-left corner, and the Sit and Stand button is on screen.
+
+On any touch screen, phones included, the buttons in the side panels are 44 px rows, and the floor list says to tap the pencil to rename a floor.
 
 ## Walking through the house
 

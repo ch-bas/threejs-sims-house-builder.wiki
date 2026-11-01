@@ -34,11 +34,11 @@ Removing items also shows a notice with its own **Undo** button; see [[Furnishin
 
 ## Share links
 
-**Manage → Export / share → Link** copies a link that contains the whole house. Anyone who opens it gets your house in their own browser; nothing is uploaded.
+**Manage → Export / share → Link** copies a link that contains the whole house. On a touch screen that has one, it opens the phone's share sheet instead. Anyone who opens it gets your house in their own browser; nothing is uploaded.
 
 - The floor-plan image is left out to keep the link short, and the message says so.
 - A very large house may not fit in a link. You'll be told, and can share a JSON file instead.
-- If the browser won't let the page write to the clipboard, the link is shown for you to copy.
+- If the browser won't let the page write to the clipboard or refuses the share sheet, the link is shown for you to copy, already selected, with a **Share** button where the sheet may still open. It stays until the link has gone; **Esc** puts it away.
 
 **Opening** a share link over a house you've worked on never replaces it without a word. Your house opens first and you're asked:
 
@@ -67,7 +67,7 @@ To keep a friend's house without replacing yours, paste their link into **Manage
 - one when you close the page;
 - one before anything replaces the whole house: opening a share link, loading a template, a saved layout or a received house, restoring another point, importing JSON, or loading another tab's version.
 
-Each row names the house it belongs to, says how long ago it was taken ("3 min ago", "2 h ago", "4 days ago") and what changed since the previous one (items and floors added or removed), with a thumbnail. **Restore** brings it back, and Undo reverses the restore.
+Each row names the house it belongs to, says how long ago it was taken ("3 min ago", "2 h ago", "4 days ago") and what changed since the previous one (items and floors added or removed), with a thumbnail. The question **Restore** asks names the house and the time. The list leaves out a restore point that is the house on screen. **Restore** brings it back, and Undo reverses the restore.
 
 Restore points are the first thing given up when storage runs short, so they never stop your house from saving. They don't include the floor-plan image; restoring puts the image back only if it's the same one that point was taken with. The history keeps the ten most recent points.
 

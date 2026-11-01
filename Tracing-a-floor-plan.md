@@ -33,7 +33,7 @@ Large images are scaled down on upload so their longest side is at most 1500 pix
 3. Press **Openings** and drag doors and windows onto the walls where the drawing has them.
 4. Lower the opacity once the shell is done, and furnish.
 
-On the 2D plan the drawing is shown at the same opacity and fit, which is often the easiest place to trace from.
+On the 2D plan the drawing is shown at the same opacity and fit, which is often the easiest place to trace from: the wall tool works there too, and shows each wall's length as you draw.
 
 ![The same drawing on the 2D plan](images/floor-plan-2d.png)
 

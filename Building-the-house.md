@@ -24,7 +24,7 @@ The walls pill (top right) only changes the view, never the house. Its first but
 
 ## Interior walls and rooms
 
-In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends and T-junctions, and the **Room Stamp** panel draws a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) in one go. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. All of this, and the named room zones, is on [[Rooms and zones|Rooms-and-zones]].
+In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends and T-junctions, and the **Room Stamp** panel draws a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) in one go. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Interior walls can also be drawn, selected and demolished on the [[2D plan|The-2D-plan]]. All of this, and the named room zones, is on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
 

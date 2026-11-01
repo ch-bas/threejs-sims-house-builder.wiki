@@ -13,7 +13,7 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 | Top left | The **lot badge**: the house name, how many floors it has and which one you're on. The button beside it opens the side panels (also **P**). |
 | Top centre | **Stats**: items, floors, room size, cost against the $25,000 budget, and the save status ("Saved just now", or a warning if saving fails). |
 | Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: the **2D** switch, then **Up**, **Cut** or **Down**. |
-| Bottom left | **Build Tools**: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
+| Bottom left | **Build Tools**, called **Furniture** in FURNISH: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
 | Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |
 | Bottom right | The **mode panel**: the cost with the **Hard budget** switch under it, the three modes, and a row of buttons (Undo, Redo, speed up time, Surprise me, minimap, snap to grid, sounds, camera cones, walkers, View options). |
 
@@ -48,9 +48,9 @@ The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides
 ## Your first room
 
 1. Open **Build → Room Settings** and give the house a name, a width and a depth (2–20 m each). Typed sizes apply when you press Enter or leave the field.
-2. Press **FURNISH**, pick a category in Build Tools, and drag a tile from the catalogue strip onto the lot. It lands where you let go. Or click a tile to pick the item up: a see-through copy follows the mouse, and a second click on the lot places it.
+2. Press **FURNISH**, pick a category in the Furniture panel, and drag a tile from the catalogue strip onto the lot. It lands where you let go. Or click a tile to pick the item up: a see-through copy follows the mouse, and a second click on the lot places it.
 3. Click the item to select it. A small editor opens beside it with Rotate, Mirror, Lock/Unlock, Copy and Centre, size sliders, a colour picker and **Demolish**.
-4. New items are **locked** so you can't knock them by accident. Press **Unlock** in the editor, then drag the item or nudge it with the arrow keys. It locks again when you let go.
+4. New items are **locked** so you can't knock them by accident. Press **U** or **Unlock** in the editor, then drag the item or nudge it with the arrow keys. It locks again when you let go.
 5. Made a mistake? **Ctrl+Z** undoes it (**Ctrl+Shift+Z** or **Ctrl+Y** redoes). Undo covers every change, including loading a template.
 
 Prefer to start from something? **Manage → Templates** has Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment and a furnished Two-Story Home. Loading one over a house with work in it asks first, and Undo brings your house back.

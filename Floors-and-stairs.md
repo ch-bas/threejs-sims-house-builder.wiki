@@ -10,7 +10,7 @@ You always edit one floor at a time, the **active floor**. Items you place, past
 - **PgUp / PgDn** move up and down a floor.
 - **Build → Floors** in the side panel lists the floors with their item counts and storey heights, and has more:
   - **+ Floor** adds a new empty floor; **Clone** duplicates the active floor with everything on it. Under the [[hard budget|Budget]], a clone you can't afford is refused with a message saying what it would buy and what's left.
-  - The pencil (or a double-click on the name) renames a floor.
+  - The pencil renames a floor, as does a double-click on the name with a mouse.
   - ✕ removes a floor and its items, after asking. Undoing it stays on the floor you were on; undoing a change made on another floor switches to that floor so you can see it.
   - The arrows move a floor up or down the stack.
   - The note under the list gives the building's height to the eaves.
@@ -23,7 +23,7 @@ Garden items stay on the ground floor: they can't be placed or pasted upstairs, 
 
 ![Every floor shown with the walls up](images/exterior-all-floors.png)
 
-Both **All** toggles work in 3D only. On the 2D plan you see the active floor.
+Both **All** toggles work in 3D only. On the 2D plan you see the active floor, and **Floor below** in the View options menu adds the walls and stairs of the storey underneath as a faint guide. See [[The 2D plan|The-2D-plan]].
 
 ## Storey heights
 
@@ -53,4 +53,12 @@ The floor above gets a hole only where a tread comes within 2.0 m of headroom un
 
 Mirroring a winder flips which way it turns, and moves its stairwell with it. Shortening a stair never makes the hole bigger.
 
-On the 2D plan, stairs are drawn as treads with an arrow showing the way up.
+### Headroom
+
+When a flight has less than 2 m of clear height, its controls say so, in the item editor and in the size panel (Style tab): for example "Only 1.9 m of headroom on this flight; 2 m is the minimum." It's a warning only: you can keep the stair as it is.
+
+![A selected stair on the 2D plan, with the headroom warning in the item editor and the hatch over its treads](images/stair-headroom.png)
+
+The clear height is the least on the flight, from the floor at its foot to its top tread, so a storey under 2 m high always warns. A stair on the top storey has no floor above and never warns. A flight up to the top storey only has that storey's ceiling to clear under a flat roof: a pitched roof rises from the top of the walls, and with no roof nothing is overhead.
+
+On the 2D plan, stairs are drawn as treads with an arrow showing the way up. The treads under the stairwell carry a hatch, on the plan and the blueprint, in the SVG, in the print-to-scale sheet and on the DXF's STAIR-CUT layer. The minimap leaves it off, because it's too small to show it.

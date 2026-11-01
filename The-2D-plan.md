@@ -6,14 +6,16 @@ The 2D plan is a top-down drawing of the active floor that you can edit, just li
 
 ## What it shows
 
-- The outside walls with their doors and windows, interior walls, and the recessed entrance if there is one.
-- Every item on the floor, layered so nothing small hides: rugs at the bottom, then furniture, then tabletop pieces, then hung decor and wall items. Doors and windows are easy to pick even when furniture is close.
-- Stairs as treads with an arrow showing the way up, and on the floor above, the stairwell as a dashed "open below" void.
+- The outside and interior walls, and the recessed entrance if there is one.
+- Doors and windows as proper plan symbols: a gap in the wall, then a door's leaf and swing arc or a window's double line. A mirrored door swings from the other jamb. The minimap and the printed blueprint draw the same symbols, and the ink turns light on a dark floor so they stay readable.
+- Every item on the floor, layered so nothing small hides: rugs at the bottom, then furniture, then tabletop pieces, then hung decor and wall items. Doors and windows are easy to pick even when furniture is close, and a door's open leaf can be clicked as well as its gap.
+- Stairs as treads with an arrow showing the way up, with a hatch over the treads that sit under the stairwell, and on the floor above, the stairwell as a dashed "open below" void. See [[Floors and stairs|Floors-and-stairs]].
 - Room zones, tinted and labelled with their area.
 - The floor-plan image on the ground floor, at the opacity and fit you chose (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
 - Wi-Fi coverage circles and camera wedges while coverage is on (**W**). See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Dimension labels for the room and each item, which **M** turns on and off.
 - A cost heatmap, if you switch on **Cost heatmap** in the View options menu (the eye button). It tints the plan by how much money sits where, with a legend. See [[Views and tools|Views-and-tools]].
+- The floor below as a faint guide, if you switch on **Floor below** in the same menu; see [Lining up an upper storey](#lining-up-an-upper-storey).
 
 ## Fitting the plan
 
@@ -26,16 +28,32 @@ The plan is measured once when you press and stays still while you drag, so drag
 ## Editing on the plan
 
 - **Click** to select, **Ctrl/⌘+click** to add to the selection, **Alt+click** for one member of a group.
-- **Drag** to move, with the same snapping, wall settling, locking and single undo step as in 3D. Locked items need unlocking first (see [[Furnishing|Furnishing]]).
+- **Drag** to move, with the same snapping, wall settling, locking and single undo step as in 3D. A door or window dragged to another wall turns to that wall before you let go.
+- A drag that meets a locked item leaves it where it is and a notice says how to unlock it (see [[Furnishing|Furnishing]]).
 - **Drop** a catalogue tile straight onto the plan.
 - A drag released over a panel or off the plan is cancelled and the item goes back.
 - There's no pinch zoom on the plan; a second finger cancels a drag in progress.
+
+## Walls on the plan
+
+Interior walls can be drawn, selected and demolished on the plan as well as in 3D, by mouse or by touch. The drawing is the same as in 3D, and the full steps are on [[Rooms and zones|Rooms-and-zones]].
+
+![The wall tool on the 2D plan: a dashed wall in progress with its length, and the hint at the top](images/plan-wall-tool.png)
+
+- **Draw**: in DESIGN mode, press **Walls**, then click or tap to place points. While the tool is on, every click on the plan is a wall point, even on furniture. The wall in progress is dashed, with its length beside it; the dot at its tip fills in when it catches a wall, a corner or a right angle.
+- **Stop**: **Esc** ends the chain, and **Esc** again or **Walls** again leaves the tool.
+- **Select**: click or tap an interior wall where no item is in the way. It turns green and the Paint panel opens for it. Outside walls are selected in 3D only.
+- **Demolish**: press **Demolish wall** in the Paint panel, or **Delete**. **Esc** clears the selection.
 
 Controls that only make sense in 3D (the walls pill's **Up**, **Cut** and **Down**, the **All** floors toggles, the minimap, walkers, camera cones and the time of day) are disabled on the plan, with a "switch back to 3D view" tooltip.
 
 ## Room zones
 
-Zones are named, coloured rectangles you drag on the plan to say which part of the floor is the kitchen, the bedroom and so on. Start one with **Build → Zones → ✏️ Draw zone**; a chip at the top says you're drawing, with **Done** to finish, and **Esc** or leaving the plan also ends it. Zones tint the plan, the minimap, the blueprint and the SVG, and the Statistics panel reports each one's items, cost and area. See [[Rooms and zones|Rooms-and-zones]] for the full steps.
+Zones are named, coloured rectangles you drag on the plan to say which part of the floor is the kitchen, the bedroom and so on. Start one with **Build → Zones → ✏️ Draw zone**; a chip at the top says you're drawing, with **Done** to finish, and **Esc** or leaving the plan also ends it. While the tool is on, click a zone to get its handles, then drag to move or resize it. Zones tint the plan, the minimap, the blueprint and the SVG, are outlined in the DXF, and the Statistics panel reports each one's items, cost and area. See [[Rooms and zones|Rooms-and-zones]] for the full steps.
+
+## Lining up an upper storey
+
+**Floor below** in the View options menu (the eye button) draws the interior walls and stair treads of the storey underneath as faint lines, so you can line up an upper floor with it. Switching it on opens the plan if it wasn't showing. It's off by default, shows nothing on the ground floor, and only appears on the plan on screen: it isn't in the prints or exports.
 
 ## The minimap
 

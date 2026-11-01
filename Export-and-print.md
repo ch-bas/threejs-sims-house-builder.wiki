@@ -14,8 +14,8 @@ Every export is in **Manage → Export / share**, except the screenshot, which i
 | **Schedule** | A schedule CSV: items grouped per floor with quantities and totals. | Every floor |
 | **GLB** | A 3D model (glTF binary) of the whole building: every storey, the roof and dormers, every wall and item, with parts named after the house, floor and item. Opens in any glTF viewer or Blender. | The whole building, whatever the view shows |
 | **Print** | The raster blueprint, in a new window, ready to print or save as PDF. | The active floor |
-| **SVG** | A scalable vector plan with dimensions, a north arrow, a scale bar, zones, Wi-Fi and camera coverage, and an item schedule under the plan. | The active floor |
-| **DXF** | A CAD drawing in metres (AutoCAD 2000 format). | The active floor |
+| **SVG** | A scalable vector plan with dimensions, a chain of dimensions for the openings along each outside wall, a north arrow, a scale bar, zones, Wi-Fi and camera coverage, and an item schedule under the plan. | The active floor |
+| **DXF** | A CAD drawing in metres (AutoCAD 2000 format), with the same opening dimensions and the room zones. | The active floor |
 | **SVG · all floors** | Every floor stacked on one sheet, each with its schedule. Only for houses with more than one floor. | Every floor |
 | **DXF · all floors** | Every floor side by side, on the same layers. Only for houses with more than one floor. | Every floor |
 | **Print / PDF (to scale)** | A print-to-scale sheet with a title block; see below. | The active floor, or every floor |
@@ -27,7 +27,18 @@ Both CSV files start with a byte-order mark, so Excel opens them with the right 
 
 ## The DXF
 
-The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD and other CAD software. Its layers are WALLS, INTERIOR, OPENINGS, FURNITURE, LABELS, STAIRWELL, COVERAGE and DIMENSIONS, so you can switch parts off. Units are metres.
+The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD and other CAD software. Its layers are WALLS, INTERIOR, OPENINGS, FURNITURE, LABELS, STAIRWELL, COVERAGE, DIMENSIONS, ZONES and STAIR-CUT, so you can switch parts off. Units are metres.
+
+- **ZONES** has each room zone as a closed outline, with its name and area.
+- **STAIR-CUT** has the hatch over the treads under a stairwell.
+
+## Opening dimensions
+
+The **SVG**, **DXF**, **SVG · all floors** and **DXF · all floors** downloads show where each door and window sits along the outside walls. Each wall with an opening gets one chain of dimensions, corner to corner: from the corner to the first opening, the opening's width, the gap to the next one, and so on, so the runs add up to the wall. A recessed porch counts as a break in the front wall. Where labels would touch, the next one moves out a row.
+
+Interior walls carry no chain, and a door in the back wall of a porch isn't on the chain. The blueprint and **Print / PDF (to scale)** leave the chains out, because their sheets have a fixed margin.
+
+Interior wall lengths on the SVG and DXF keep clear of door swings: a label moves to the other side of its wall, or along it, to the nearest clear spot.
 
 ## Print to scale
 
@@ -37,7 +48,7 @@ The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD an
 - **Orientation**: Auto, Portrait or Landscape.
 - **Scale**: Auto (the largest standard scale that fits) or a fixed 1:20, 1:25, 1:50, 1:75, 1:100, 1:125, 1:200, 1:250, 1:500 or 1:1000.
 - **Include items outside the walls** (on by default). Turning it off leaves out the garden, so one far-off tree can't force a tiny scale. Doors, windows and wall cameras always stay.
-- **Item schedule under each plan**: a table of the items, which may run onto the next page without changing the plan's scale.
+- **Item schedule under each plan**: a table of the items, with sizes to the centimetre, which may run onto the next page without changing the plan's scale.
 - **Every floor, one per page** (houses with more than one floor): each storey on its own page, all at one shared scale so they line up page to page.
 
 Under the options, a line shows the result, for example "1:100 (A4 portrait)". If a fixed scale can't fit the paper, it says "Not to scale" and the sheet is shrunk to fit.
@@ -48,8 +59,12 @@ For the best results, print at 100% (no "fit to page") so the declared scale is 
 
 ## The blueprint
 
-The plain **Print** button is quicker: a raster drawing of the active floor, sized to its content, with zones and coverage. Garden items are on it too; if some are so far out that the house would shrink below half its size, they're listed under "Off the plan" with their distance instead. It also prints an empty floor.
+The plain **Print** button is quicker: a raster drawing of the active floor, sized to its content, with zones and coverage. Garden items are on it too; if some are so far out that the house would shrink below half its size, they're listed under "Off the plan" with their distance instead. It also prints an empty floor. The cost is shown with its currency.
+
+The drawing is much sharper than it used to be: about 480 dpi on a computer, and about 320 dpi on a touch screen or a device with 4 GB of memory or less, to save memory. If the browser can't manage a drawing that large, it falls back to a lower resolution. If even that fails, the print window closes rather than staying blank, and a notice says "The blueprint couldn't be drawn. Close some tabs and try again."
 
 ## What the plans include
 
-All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: outside and interior walls, doors (swinging the right way when mirrored) and windows, items, stairs with their treads and the stairwell void on the floor above, the recessed entrance, zones, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.
+All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: outside and interior walls, doors (swinging the right way when mirrored) and windows as the same plan symbols, items, stairs with their treads and the stairwell void on the floor above, the recessed entrance, zones, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Zone areas leave out the porch. Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.
+
+Names with stray control characters no longer stop an SVG from opening: the characters are left out.
