@@ -1,6 +1,6 @@
 # Lighting, weather and time of day
 
-The 3D view has a sun that moves through the day, a sky that follows it, lamps that come on at night, and rain or snow if you want them. All of it is in **Style → Time of Day** in the side panel, with two shortcuts on the keyboard.
+The 3D view has a sun that moves through the day, a sky that follows it, lamps and windows that light up at night, and rain or snow if you want them. All of it is in **Style → Time of Day** in the side panel, with two shortcuts on the keyboard.
 
 These are view settings, like the camera: they aren't saved with the house or put in share links, and the editor opens at noon in clear weather every time. They exist in the 3D view only. On the 2D plan the Time of Day controls and the speed-up button are disabled.
 
@@ -15,8 +15,9 @@ These are view settings, like the camera: they aren't saved with the house or pu
 
 ## What changes through the day
 
-- **The sun** rises in the east at 06:00, is highest at noon and sets in the west at 18:00. It's white at noon and warm at dawn and dusk, and paints match their swatches in daylight. Walls, the roof, the trees and the furniture cast shadows that move with it, and the house shadows its lawn. Outside walls that face the sun take it directly, so trees and eaves cast shadows on them.
-- **The sky** is a gradient from the horizon up: blue at noon, warm orange and lavender at dawn and dusk, near-black over navy at night. Dusk fades gradually rather than switching off at 18:00.
+- **The sun** rises in the east at 06:00, is highest at noon and sets in the west at 18:00. It's white at noon and warm at dawn and dusk, and paints match their swatches in daylight. Walls, the roof, the trees and the furniture cast shadows that move with it, and the house shadows its lawn. Window and shower glass let the light through rather than casting a solid shadow. Outside walls that face the sun take it directly, so trees and eaves cast shadows on them.
+- **The sky** is a dome all round the lot, pale at the horizon and deeper overhead: blue at noon, warm orange and lavender at dawn and dusk, near-black over navy at night. Soft clouds sit low in it, and the sun is a disc with a glow round it that sinks to the horizon at dusk. Dusk fades gradually rather than switching off at 18:00.
+- **The horizon**: past the lot the grass, the pavement and the road thin out into a haze, so the lot has no hard edge. The lawn, the paths, the pavement and the road have a texture of their own, with a kerb between the pavement and the road. On **Low** [[render quality|Views-and-tools]] the clouds, the kerb and the ground past the lot are left out.
 - **At night** stars come out as it gets darker (they twinkle gently while time is sped up) and a moon rises after dusk, is highest at midnight and sets before dawn. Once the twilight is over the moon takes over from the sun, with a cool light that casts shadows of its own. Stars and moon stay in the sky however large the house is.
 
 ## Lamps at night
@@ -34,10 +35,18 @@ They start at 17:00 and go out at 07:00, an hour after sunrise, casting a warm l
 
 ![Night, with a floor lamp, a table lamp and the pendant lit inside and the lamppost lit outside](images/night-lamps.png)
 
+At night the house looks lived in, without any extra lights:
+
+- **Lit windows**: a window with a lamp on in its room glows warm from outside, brighter towards the ceiling, with curtains drawn at the sides. A partition between the lamp and the window keeps it dark. Dormers glow when the top storey has a lamp on. Every storey counts, even one that isn't being shown.
+- **Glowing lamps**: lamp shades and bulbs glow brighter as it gets dark, and each lamp that casts light has a soft halo round its bulb.
+- **The street**: the neighbours' houses have some windows lit and some dark.
+- **Walking at night**: in the [[Walkthrough|Walkthrough]], a room with a lamp on fills with a soft warm light while you're in it. From inside, the windows show the dark outside rather than glowing.
+
 Limits:
 
 - At most **eight** lamps cast light at a time: the ones nearest the point the camera is looking at (or nearest you in the walkthrough). Turn the camera towards another room and its lamps take over. This keeps the editor fast however many lamps you place.
 - Lamps don't cast shadows.
+- Light stays on its side of the outside walls: a lamp indoors doesn't light the garden, the neighbours, the outside of the walls, the eaves or the dormers.
 - A lamp on a floor that isn't being shown lights nothing; with **All** floors on, every floor's lamps can light.
 
 ## Weather
@@ -48,7 +57,7 @@ The three buttons under the time controls choose the weather:
 - **Rain**: thousands of streaks fall over the lot, the sun and the sky dim, and the grass looks wet and darker.
 - **Snow**: flakes drift down, the sun softens and the ground turns white.
 
-Nothing falls indoors: the rain and snow stop at your walls and roof. Weather also darkens the night. It keeps falling outside the windows during the [[Walkthrough|Walkthrough]].
+Nothing falls indoors: the rain and snow stop at your walls and roof, and stay off the ground under the eaves. Outside, they fall all the way to the ground, on a sloping lot or one set lower than the house too. Weather also darkens the night. It keeps falling outside the windows during the [[Walkthrough|Walkthrough]].
 
 | Snow | Rain |
 | --- | --- |
@@ -58,4 +67,4 @@ Like the time of day, the weather is a view setting: it isn't saved and it isn't
 
 ## Performance
 
-The sun's shadows are only recalculated when something that casts them changes, so a still scene costs almost nothing to draw. Speeding up time, rain and snow keep the view redrawing; if the editor feels slow, stop time and set the weather back to **Clear**. See also [[FAQ and troubleshooting|FAQ-and-troubleshooting]].
+The sun's shadows are only recalculated when something that casts them changes, so a still scene costs almost nothing to draw, and the night glow costs no extra lights. Speeding up time keeps the view redrawing. Rain and snow, like the walkers and the camera cones, move at a steady 30 frames a second and pause while the tab is hidden. If the editor feels slow, stop time, set the weather back to **Clear**, or choose a lower [[render quality|Views-and-tools]]. See also [[FAQ and troubleshooting|FAQ-and-troubleshooting]].

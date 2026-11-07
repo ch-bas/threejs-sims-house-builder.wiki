@@ -1,8 +1,8 @@
 # Views and tools
 
-This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (distance tool, item labels, cost heatmap, outdoor scenery, snapping), the minimap, hover tooltips, sounds and the debug overlay.
+This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
 
-None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step.
+None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The one exception is **Quality**, which this device remembers.
 
 ## The mode panel buttons
 
@@ -24,7 +24,7 @@ A lit button means the feature is on. Buttons marked 3D only are disabled on the
 
 ## The View options menu
 
-Press the eye button to open it. It has two groups of switches; each shows whether it's on. Press **Esc** or click anywhere else to close the menu.
+Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. Press **Esc** or click anywhere else to close the menu.
 
 **View**
 
@@ -38,6 +38,10 @@ Press the eye button to open it. It has two groups of switches; each shows wheth
 
 - **Snap to walls** — "Pull dragged items flush"
 - **Snap to items** — "Line up with neighbours"
+
+**Quality**
+
+- **Auto**, **Low**, **Medium** or **High**: see [Render quality](#render-quality) below.
 
 ### Distance tool
 
@@ -54,7 +58,7 @@ Clicks go to the floor, even over furniture, so you can measure across a room. A
 
 ### Item labels
 
-Shows each item's name on a small tag above it, for every item on the active floor, in 3D. Handy to tell similar pieces apart from a distance. Labels move with their items.
+Shows each item's name on a small tag above it, for every item on the active floor, in 3D. Handy to tell similar pieces apart from a distance. Labels move with their items. A tag floats just above its item, so a window's label isn't drawn across the glass and a pendant's isn't hidden under its shade.
 
 ### Cost heatmap
 
@@ -76,6 +80,21 @@ Both act while you drag an item:
 - **Snap to items** lines its edges up with nearby items.
 
 They work together with **Snap to grid** and take the item's rotation into account. Garden items are never pulled into the house. Doors, windows and cameras always snap to walls, with or without these switches.
+
+### Render quality
+
+The **Quality** row at the bottom of the menu trades looks for speed. Pick one of four; the arrow keys move along the row.
+
+| Choice | What you get |
+| --- | --- |
+| **Auto** | The default. Each device keeps the picture it had before the choice existed: phones draw as on **Low**, other touch screens as on **Medium**, computers with a mouse as on **High**, all with the usual sun shadow. |
+| **Low** | Fewer pixels (at most 1.5 per screen pixel), a coarser sun shadow and ground, a simpler sky without clouds, no kerb, and no ground or road fading out past the lot. The fastest. |
+| **Medium** | Full sharpness on high-density screens, the usual sun shadow, and all the scenery. |
+| **High** | As Medium, with a sharper sun shadow and textures that stay crisp at a low angle. It uses more graphics memory, and the sharper shadow is only redrawn when something that casts it, or the sun, moves. |
+
+The choice takes effect at once. It's remembered on this device, in this browser, and isn't saved with the house or put in share links.
+
+On a phone some detail is left out whatever the choice: wall and floor patterns are drawn at a smaller size without their relief, and doors and windows sit flush in the outer walls instead of in reveals. See [[Phones and tablets|Phones-and-tablets]].
 
 ## Minimap
 
@@ -149,4 +168,4 @@ Every action plays its sound once, however many items it touches: rotating, dupl
 
 ## The `?debug` overlay
 
-Add `?debug` to the address (`https://ch-bas.github.io/threejs-sims-house-builder/?debug`) to show the renderer's live counters in a corner: draw calls and triangles in the last frame, geometries, textures and shader programs in memory, and frames drawn. The frame count stands still while nothing moves, because the editor only redraws when something changes. It's meant for performance bug reports.
+Add `?debug` to the address (`https://ch-bas.github.io/threejs-sims-house-builder/?debug`) to show the renderer's live counters in a corner: draw calls and triangles in the last frame, geometries, textures and shader programs in memory, and frames drawn. The frame count stands still while nothing moves, because the editor only redraws when something changes. It also stands still on the 2D plan, which doesn't draw the hidden 3D scene. It's meant for performance bug reports.

@@ -37,7 +37,7 @@ Removing items also shows a notice with its own **Undo** button; see [[Furnishin
 **Manage → Export / share → Link** copies a link that contains the whole house. On a touch screen that has one, it opens the phone's share sheet instead. Anyone who opens it gets your house in their own browser; nothing is uploaded.
 
 - The floor-plan image is left out to keep the link short, and the message says so.
-- A very large house may not fit in a link. You'll be told, and can share a JSON file instead.
+- A very large house may not fit in a link. The editor says so at once, without a pause: "This layout is too large to fit in a share link. Try exporting it as JSON and sharing the file instead."
 - If the browser won't let the page write to the clipboard or refuses the share sheet, the link is shown for you to copy, already selected, with a **Share** button where the sheet may still open. It stays until the link has gone; **Esc** puts it away.
 
 **Opening** a share link over a house you've worked on never replaces it without a word. Your house opens first and you're asked:

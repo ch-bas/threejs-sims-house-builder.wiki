@@ -18,10 +18,16 @@ Every export is in **Manage → Export / share**, except the screenshot, which i
 | **DXF** | A CAD drawing in metres (AutoCAD 2000 format), with the same opening dimensions and the room zones. | The active floor |
 | **SVG · all floors** | Every floor stacked on one sheet, each with its schedule. Only for houses with more than one floor. | Every floor |
 | **DXF · all floors** | Every floor side by side, on the same layers. Only for houses with more than one floor. | Every floor |
-| **Print / PDF (to scale)** | A print-to-scale sheet with a title block; see below. | The active floor, or every floor |
+| **Print / PDF (to scale)** | A print-to-scale sheet with a title block signed "Drawn by: House Builder"; see below. | The active floor, or every floor |
 | **Link** | A share link; see [[Saving, sharing and history|Saving-sharing-and-history]]. | The whole house, without the floor-plan image |
 
 Both CSV files start with a byte-order mark, so Excel opens them with the right characters.
+
+The **Print**, **SVG**, **DXF** and **Print / PDF (to scale)** code isn't part of the editor's first load: it downloads the first time you press one of those buttons, so the first export can take a moment longer. If it can't be downloaded, the print window closes and a notice says "Check your connection and try again." In a tab left open while a new version of the app was published, the first such click reloads the editor once to fetch the new version; your house is saved, so press the button again.
+
+### What the GLB holds
+
+The GLB has the building as the editor draws it on a computer: the storeys with their floor slabs, the walls with doors and windows set back in their reveals, the roof with its gable ends, verges and soffits, the dormers, and every item, with garden items at the height of a sloped site's ground. It leaves out the view's finer detail: the relief of the floor and wall patterns, the grain and weave of the furniture, the contact shadows and the night glow. The site, the sky and the scenery aren't in it.
 
 **Screenshot PNG** (Manage → Camera) saves what's on screen, 3D or the 2D plan, at the canvas's resolution. It's disabled during the walkthrough.
 
@@ -65,6 +71,6 @@ The drawing is much sharper than it used to be: about 480 dpi on a computer, and
 
 ## What the plans include
 
-All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: the real outline, L-shaped or not, outside and interior walls, doors (swinging the right way when mirrored) and windows as the same plan symbols, items, stairs with their treads and the stairwell void on the floor above, the recessed entrance, zones, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Zones keep their true shape, so a room that follows its walls prints as that room, and zone areas leave out the porch. Rooms with a floor of their own show its colour on the plan, the minimap, the blueprint and the SVG, without a pattern. The DXF has no floor finishes. Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.
+All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: the real outline, L-shaped or not, outside and interior walls, doors (swinging the right way when mirrored) and windows as the same plan symbols, items, stairs with their treads and the stairwell void on the floor above (drawn exactly as the floor is cut: stopped at the outside walls, and one opening where two stairwells overlap), the recessed entrance, zones, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Zones keep their true shape, so a room that follows its walls prints as that room, and zone areas leave out the porch. Rooms with a floor of their own show its colour on the plan, the minimap, the blueprint and the SVG, without a pattern. The DXF has no floor finishes. Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.
 
 Names with stray control characters no longer stop an SVG from opening: the characters are left out.

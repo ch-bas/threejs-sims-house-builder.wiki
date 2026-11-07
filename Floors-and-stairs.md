@@ -29,15 +29,17 @@ Both **All** toggles work in 3D only. On the 2D plan you see the active floor, a
 
 Each floor has its own floor-to-floor height, from 1 m to 6 m (3 m unless you change it), set in **Build → Room Settings → Storey height** for the active floor. **Reset** beside the field goes back to 3 m. Walls, furniture, lamps, the roof, dragging, the walkthrough eye height and the camera all follow it, and the floor list shows each storey's height. A low top storey (say 1.1 m) makes a loft knee wall under the roof, and hung decor on a low storey comes down to fit under its ceiling.
 
+Every storey above the ground floor stands on a thin floor slab with a plaster underside. Seen from below, an upper storey is closed rather than open to the sky, and in the sun it shades the storey below instead of letting the light through.
+
 ## Stairs
 
 Stairs are items in the **Structure** category (DESIGN mode → **Openings**). They can't stand in the cut corner of an L-shaped house, and a cut through them is refused, on any floor: moving a flight would drag its stairwell under what stands upstairs.
 
 
-- **Stairs**: a straight flight of 14 steps with stringers and handrails.
+- **Stairs**: a straight flight of 14 steps with handrails and a closed string along each side that follows the steps.
 - **Winder Stairs**: a half-turn dog-leg: an up flight, a fan of winder treads, and a return flight.
 
-Place stairs on the **lower** of the two floors they connect. They climb exactly to the storey above, whatever its height.
+Place stairs on the **lower** of the two floors they connect. They climb exactly to the storey above, whatever its height. A flight on the top storey has nowhere to go: it stops just under the roof, and its controls say "This flight leads nowhere: there is no floor above it."
 
 Every [[template|Templates-themes-and-sets]] has a front door and windows, and the Two-Story Home's floors are joined by stairs, so you can walk from the lot to the upper floor in EXPLORE.
 
@@ -53,7 +55,7 @@ The floor above gets a hole only where a tread comes within 2.0 m of headroom un
 - counts as a collision for furniture placed over it on the floor above, and Arrange keeps furniture out of it;
 - stops you in the walkthrough, so you can't step into the hole.
 
-Mirroring a winder flips which way it turns, and moves its stairwell with it. Shortening a stair never makes the hole bigger.
+Mirroring a winder flips which way it turns, and moves its stairwell with it. Shortening a stair never makes the hole bigger. A hole never runs past the outside walls, and two stairs whose holes overlap make one opening. The plans draw it exactly as the floor is cut.
 
 ### Headroom
 
@@ -61,6 +63,6 @@ When a flight has less than 2 m of clear height, its controls say so, in the ite
 
 ![A selected stair on the 2D plan, with the headroom warning in the item editor and the hatch over its treads](images/stair-headroom.png)
 
-The clear height is the least on the flight, from the floor at its foot to its top tread, so a storey under 2 m high always warns. A stair on the top storey has no floor above and never warns. A flight up to the top storey only has that storey's ceiling to clear under a flat roof: a pitched roof rises from the top of the walls, and with no roof nothing is overhead.
+The clear height is the least on the flight, from the floor at its foot to its top tread, so a storey under 2 m high always warns. A stair on the top storey has no floor above, so it gets the "leads nowhere" note instead. A flight up to the top storey only has that storey's ceiling to clear under a flat roof: a pitched roof rises from the top of the walls, and with no roof nothing is overhead.
 
 On the 2D plan, stairs are drawn as treads with an arrow showing the way up. The treads under the stairwell carry a hatch, on the plan and the blueprint, in the SVG, in the print-to-scale sheet and on the DXF's STAIR-CUT layer. The minimap leaves it off, because it's too small to show it.

@@ -23,9 +23,9 @@ There is no account and no server: your house is saved in your browser, and you 
 7. [[Furnishing|Furnishing]] — placing, moving, locking, grouping and copying items. The [[Catalogue|Catalogue]] lists every item, and [[Budget|Budget]] covers the budget and the optional hard budget.
 8. [[Templates, themes and sets|Templates-themes-and-sets]] — ready-made houses, colour themes, furniture sets, Surprise me.
 9. [[Floors and stairs|Floors-and-stairs]] — more storeys and the stairs between them.
-10. [[Lighting, weather and time of day|Lighting-weather-and-time]] — the sun, night lamps, rain and snow.
+10. [[Lighting, weather and time of day|Lighting-weather-and-time]] — the sun and sky, lit windows and lamps at night, rain and snow.
 11. [[Wi-Fi and security planning|Wi-Fi-and-security-planning]] — access point coverage and CCTV vision cones.
-12. [[Views and tools|Views-and-tools]] — the camera, the distance tool, labels, the heatmap, the minimap.
+12. [[Views and tools|Views-and-tools]] — the camera, the distance tool, labels, the heatmap, the minimap, render quality.
 13. [[The 2D plan|The-2D-plan]] — a top-down plan where you can edit items, walls and zones.
 14. [[Walkthrough|Walkthrough]] — walk the house, climb the stairs, sit down and step outside, with the keyboard and mouse or by touch.
 15. [[Phones and tablets|Phones-and-tablets]] — the touch layout.
@@ -44,9 +44,9 @@ There is no account and no server: your house is saved in your browser, and you 
 The app is a Next.js 15 static export with React 18 and raw Three.js (no react-three-fiber), written in strict TypeScript.
 
 - [[Architecture|Architecture]] — the layers, how state flows, the stores.
-- [[Rendering|Rendering]] — render-on-demand, disposal, shadows, the lamp pool.
+- [[Rendering|Rendering]] — render-on-demand, quality tiers, the frame budget, disposal, shadows, the lamp pool.
 - [[Data safety|Data-safety]] — schema migration, storage, restore points, backups, house ids.
 - [[Development and testing|Development-and-testing]] — commands, CI, checking changes in a browser.
 - [[Releasing|Releasing]] — version bump, changelog, GitHub release, Pages deploy.
 
-The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.28.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.
+The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.30.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.

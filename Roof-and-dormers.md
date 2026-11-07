@@ -9,7 +9,7 @@ The roof sits on top of the highest floor and covers the whole footprint, L-shap
 - **Style**: **No roof**, **Flat**, **Gable** or **Hipped**. A new house starts with a gable roof.
 - **Colour**: a colour picker for the roof covering. It only appears when there is a roof. Gable and hipped roofs are shingled; the shingles take the colour.
 
-A gable roof has two slopes and "sheds along the longer side", as the panel puts it: its slopes face the two longer walls and the triangular gable ends sit on the short walls. A hipped roof slopes on all four sides. A flat roof has no slopes, so it takes no dormers.
+A gable roof has two slopes and "sheds along the longer side", as the panel puts it: its slopes face the two longer walls and the triangular gable ends sit on the short walls. Each gable end is the wall carried up to the roof, in the pattern and colour of the top storey's wall below it, and the slopes run on past it as a thin verge with a painted soffit underneath. A hipped roof slopes on all four sides, with soffits and fascias along its eaves. A flat roof has no slopes, so it takes no dormers.
 
 An L-shaped house takes **Flat** or **No roof** for now. **Gable** and **Hipped** are greyed out, and the panel says "A gable or hipped roof can't cover an L-shaped house yet. Remove the corner cut-out first." To cut a corner out of a house with a pitched roof, change the roof first. See [[Building the house|Building-the-house]].
 
@@ -38,7 +38,7 @@ If a dormer no longer fits (for example after you shrink the house or make the t
 
 ## Where the roof shows
 
-- The roof and dormers are drawn in 3D only. On the 2D plan the Roof panel says "Shown in the 3D view only." and stays usable.
+- The roof and dormers are drawn in 3D only. A party-wall neighbour's roof no longer pokes into your top storey, and a dormer that faces the sun no longer shadows itself. On the 2D plan the Roof panel says "Shown in the 3D view only." and stays usable.
 - With the walls pill on **Up** you see the roof on the top floor. With **All** floors on as well, you see the whole building roofed. On **Cut** or **Down**, or while you're working on a lower floor, the roof is out of the way.
 - In the [[Walkthrough|Walkthrough]] the roof is always on. From the top storey you see a plain ceiling under it, opening into each dormer so its window shows from inside; the house from outside and the GLB export are unchanged.
 - The **GLB** export includes the roof and the dormers. The plan exports (SVG, DXF, print) don't, as they're floor plans.

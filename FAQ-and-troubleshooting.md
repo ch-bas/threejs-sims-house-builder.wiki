@@ -73,6 +73,12 @@ It crosses a recessed porch. The porch is outside the house, so its area is left
 **A stair says it's short of headroom.**
 The flight has less than 2 m of clear height, usually because the storey is low or the stairwell is short. It's a warning, not a refusal. See [[Floors and stairs|Floors-and-stairs]].
 
+**A stair says "This flight leads nowhere".**
+It stands on the top storey, so there's no floor for it to reach. Add a floor above, or move the stair down a floor. Until then it stops just under the roof.
+
+**A garden item floats above my sloped lot, or sinks into it.**
+Garden items (FURNISH → Outdoor) on the ground floor stand on the slope. Other furniture placed outside the house stands at the ground floor's level, so put garden furniture from the Outdoor category out there. See [[Site and neighbours|Site-and-neighbours]].
+
 **I can't place a tree (or a fence, or a pool) upstairs.**
 Garden items only go on the ground floor. Their tiles say so on upper floors.
 
@@ -112,6 +118,9 @@ You have a house of your own, so the app asks before replacing it. **Keep mine**
 **A share link won't open.**
 A notice says why: it was cut off when it was copied (ask for it again, or copy all of it), it's far too large, or it came from a newer version of the app (reload the page). Your own house stays as it was.
 
+**Sharing says "This layout is too large to fit in a share link".**
+The house has too much in it for a link. Export it as JSON and send the file; see [[Export and print|Export-and-print]].
+
 **How do I get to the 2D plan on a tablet?**
 Tap the **2D** switch at the head of the walls pill (top right); tap it again to go back to 3D. On a phone the switch is in the ⋯ tray.
 
@@ -145,7 +154,7 @@ The address doesn't exist on the site, often a typo or an old bookmark. Press **
 Part of the app couldn't be downloaded, usually because a new version was being published as you loaded. The page reloads itself once automatically; if that doesn't help, it stops on this screen. Press **Reload**. Your saved house isn't touched.
 
 **The page says "Something went sideways".**
-The editor hit an error. Press **Reload**; that usually fixes it. If it fails again straight after reloading, the saved house itself may be what fails to open, and the screen offers **Start fresh, keep a copy**: your house is moved aside as a recovered copy (restore or download it from History) and you get an empty lot.
+The editor hit an error. Press **Reload**; that usually fixes it. If it fails again straight after reloading, the saved house itself may be what fails to open, and the screen offers **Start fresh, keep a copy**: your house is moved aside as a recovered copy (restore or download it from History) and you get an empty lot. Starting fresh downloads a little code first; if that fails, nothing is changed: press **Download my house** to keep it safe, then reload or try again.
 
 **Printing gives the wrong scale.**
 Print at 100% with "fit to page" or "shrink to fit" turned off. If the sheet says "Not to scale", the chosen scale doesn't fit the paper; pick Auto, a smaller scale, or larger paper.
@@ -153,8 +162,20 @@ Print at 100% with "fit to page" or "shrink to fit" turned off. If the sheet say
 **Print does nothing.**
 Printing opens a new window. Allow pop-ups for the site.
 
+**The page reloaded when I clicked Print (or SVG, or DXF).**
+A new version of the app was published while your tab was open, and the export's code had changed with it. The editor reloads once to fetch the new version. Your house was saved first: press the button again.
+
+**"Loading the lot…" stays up for a moment.**
+The browser is preparing the 3D scene's shaders. The message stays until the first picture is drawn, at most a few seconds, instead of showing a scene that freezes.
+
 **The editor feels slow.**
-Turn off **Outdoor scenery** (View options), the walkers and the weather, stop **Speed up time**, and keep to the walls pill's Cut or Down. On a phone the app already renders at a lower resolution. See [[Views and tools|Views-and-tools]] and [[Lighting, weather and time of day|Lighting-weather-and-time]].
+Choose **Low** under **Quality** in View options. Turn off **Outdoor scenery** (View options), the walkers and the weather, stop **Speed up time**, and keep to the walls pill's Cut or Down. On a phone, **Auto** already draws as **Low**. See [[Views and tools|Views-and-tools]] and [[Lighting, weather and time of day|Lighting-weather-and-time]].
+
+**How do I make it faster, or prettier?**
+**View options → Quality**: **Low** is the fastest, **High** has the sharpest shadows and textures. **Auto** keeps the picture each device had before. The choice is remembered on that device. See [[Views and tools|Views-and-tools]].
+
+**My phone looks simpler than my desktop.**
+On a phone, **Auto** quality draws as **Low**: fewer pixels, coarser ground and no clouds, with the usual sun shadow. You can pick **Medium** or **High** in View options (in the **⋯** tray). Some detail stays off on a phone whatever you pick: the relief in wall and floor patterns, and the reveals that doors and windows sit in. See [[Phones and tablets|Phones-and-tablets]].
 
 ### The `?debug` overlay
 
@@ -167,6 +188,8 @@ Add `?debug` to the address, for example `https://ch-bas.github.io/threejs-sims-
 - Rooms aren't worked out on a floor with over 120 interior walls.
 - On a desktop, the walkthrough needs a click on the view to start looking around (pointer lock). Neighbours' houses are scenery you walk round, not into.
 - A large floor-plan image can fill the browser's storage on its own.
+- On a sloped site only garden items from the Outdoor category stand on the slope; other furniture outside the house stays at the ground floor's level.
+- Phones leave out the reveals round doors and windows and the relief in wall and floor patterns.
 - The 2D plan and the exports show floors only: the roof, dormers, the slope of the site and the neighbours are 3D only.
 - Undo history doesn't survive a page reload; restore points do.
 

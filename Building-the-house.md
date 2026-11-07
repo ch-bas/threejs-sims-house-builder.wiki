@@ -61,6 +61,8 @@ The walls pill (top right) only changes the view, never the house. Its first but
 - **Cut**: the walls between you and the room are hidden as you orbit. This is the usual working view.
 - **Down**: all walls lowered, for a clear look at the floor.
 
+Doors and windows hide with their wall, on an L-shaped house too, so none is left standing in mid-air.
+
 ![The house with every floor shown and all walls up](images/exterior-all-floors.png)
 
 ## Interior walls and rooms
@@ -77,6 +79,8 @@ In DESIGN mode, press **Openings** and drag a **Door** or **Window** onto the lo
 - A window's **Sill height** is in the size panel (Style tab, with the window selected). The hole in the wall always matches the window.
 - **Mirror** swings a door from the other jamb, in 3D and on the exported plans.
 
+In an outside wall, a door or window sits back in a lined reveal (head, jambs and, under a window, a sill board), so the sun shades a real recess and the window sill still sticks out. Curtains hung in front of one stand clear of it. Only the look changes: the item's position, the plan and collisions are as before. Phones leave the reveals out, and the doors and windows sit flush in the wall.
+
 ## Paint and patterns
 
 The **Paint** panel opens with the wall tool, or whenever you click a wall:
@@ -86,6 +90,8 @@ The **Paint** panel opens with the wall tool, or whenever you click a wall:
 - **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the colour itself, on one face or both: see [Painting each side of a wall](#painting-each-side-of-a-wall).
 - **Wall colour**: palettes (Pastels, Warm, Cool, Neutral for walls; Wood, Stone, Bold for floors) plus a custom colour.
 - **Wall visibility**: N, E, S, W buttons. An outside wall you've hidden (select it and press Delete) is shown crossed out; click it to bring the wall back.
+
+Patterns are drawn at true scale: wood floors have 14 cm boards with staggered joints, and brick and siding have real proportions, running on from one floor to the next without a seam. Floors and walls catch the light, and on a computer or tablet the joints, grout and mortar are in relief. Phones draw the patterns at a smaller size, without the relief.
 
 **Build → 🎨 Walls & Floor** in the side panel has the same **Floor Pattern** and **Wall Pattern** lists for the active floor, plus a colour picker for each outside wall (**North wall**, **South wall**, **East wall**, **West wall**). **Style → Themes** (Modern, Rustic, Minimalist, Cozy, Tropical) recolours walls, floors and furniture across every floor in one step; Undo reverts it. See [[Templates, themes and sets|Templates-themes-and-sets]].
 

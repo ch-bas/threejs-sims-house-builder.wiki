@@ -18,7 +18,9 @@ What you'll see: the ground slopes evenly from the street to the bottom of the g
 
 ![A sloped site: the garden falls away behind the house and the plinth reaches down to it](images/sloped-site.png)
 
-Limits: the slope runs front to back only, in a straight line. Furniture and garden items still stand at their floor's level, not on the sloped ground.
+Garden items (FURNISH → Outdoor) placed on the ground floor outside the house stand on the sloped ground under them, as you drag them too. A lamppost's light, item labels and the [[walkthrough|Walkthrough]]'s collisions follow them, and the GLB export places them the same way. Rain and snow fall all the way to the sloped ground.
+
+Limits: the slope runs front to back only, in a straight line. Other furniture placed outside the house still stands at the ground floor's level, not on the slope.
 
 ## Neighbours
 
@@ -83,4 +85,4 @@ While the entrance is on:
 
 ## Outdoor scenery
 
-The lawn, the paths, the bushes, the trees around the lot and the road are scenery that comes with every house. **View options → Outdoor scenery** (the eye button in the mode panel) hides them, which also makes the editor lighter on slow machines. Garden items you place yourself (trees, fences, the pool and so on) are items, not scenery, and stay. See [[Views and tools|Views-and-tools]].
+The lawn, the paths, the bushes, the trees around the lot, the pavement and the road with its kerb are scenery that comes with every house. Past the lot the ground and the road fade into the haze of the horizon; see [[Lighting, weather and time of day|Lighting-weather-and-time]]. **View options → Outdoor scenery** (the eye button in the mode panel) hides them, which also makes the editor lighter on slow machines. Garden items you place yourself (trees, fences, the pool and so on) are items, not scenery, and stay. See [[Views and tools|Views-and-tools]].

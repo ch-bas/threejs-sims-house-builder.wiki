@@ -7,7 +7,7 @@
 ## Starting and stopping
 
 1. Press **EXPLORE** in the mode panel (bottom right). The build tools disappear, the selection is cleared and editing is locked, so walking can't change the house (see EXPLORE doesn't edit the house below).
-2. You arrive just inside the entrance, looking into the house: the porch's door if the house has a recessed entrance, otherwise a door on the street side, otherwise any outside door. A house without an outside door starts you at the top of the stairs, or in the roomiest spot on the floor. You never start inside a piece of furniture.
+2. You arrive just inside the entrance, looking into the house: the porch's door if the house has a recessed entrance, otherwise a door on the street side, otherwise any outside door. A house without an outside door starts you at the top of the stairs, or in the roomiest spot on the floor, without a pause even in a very large house. You never start inside a piece of furniture.
 3. **Click the view** to start looking around. The browser locks the mouse pointer to the page, and moving the mouse turns your head. If the browser refuses the first click, the hint at the bottom says "Click again to look around".
 4. Walk with **W A S D** or the **arrow keys**. Hold **Shift** to go twice as fast.
 5. **Esc** gives the pointer back to you (browsers reserve this first press). Press **Esc** again to leave the walkthrough, or press **DESIGN** or **FURNISH**.
@@ -29,7 +29,7 @@ While you walk, a few hints sit over the view:
 - Walk onto a flight and you climb it step by step; the floor you're on becomes the active floor as you reach the landing. Walking down works the same way. You can't step onto a flight from the side half way up, or walk off a landing into the stairwell.
 - **PgUp** and **PgDn** change floor without walking. Going up you land at the top of the stairs; going down, at the foot of the flight, facing away from it. Picking a floor in the floor pill does the same.
 - Indoors you see your own storey. Near the stairs the storeys above and below are drawn too, so you can look up and down the flight. Stairwells are lined, so you look up a shaft rather than at the sky.
-- Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over.
+- Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over. At night a room with a lamp on fills with a soft warm light while you stand in it.
 
 ## Outside
 
@@ -61,14 +61,14 @@ See [[Phones and tablets|Phones-and-tablets]].
 ## What you'll notice
 
 - Your eye height follows the storey height of the floor you're on.
-- You can't walk through furniture, interior walls or outside walls: you slide along sofas and partitions, and pass through doorways. Rugs are walked over.
+- You can't walk through furniture, interior walls or outside walls: you slide along sofas and partitions, and pass through doorways. Rugs are walked over. Partitions reach the ceiling.
 - Every wall and the roof stand up while you walk, whatever the walls pill says; your Up, Cut or Down choice comes back when you leave.
 - Lower storeys have a ceiling. Under a roof, the attic ceiling on the top storey is plain plaster just under the roof, not the underside of the shingles, and each dormer opens into the room, so you can see its window from inside.
 - Every template has a front door and windows, so you can walk out of any of them onto the lot.
 - On a low attic or loft, pictures and curtains hang below the ceiling instead of poking through it. See [[Furnishing|Furnishing]].
 - Camera cones hide with their storey while you walk, and no longer show through floors and ceilings.
 - If the walkers are on, they keep wandering, sitting down and giving way to each other on the floor you're on. They don't block you or step aside for you: you walk through them. See [[Furnishing|Furnishing]].
-- Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
+- Standing still costs nothing: the view only redraws when you move or something in it does. Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
 - Keys typed into a search field stay in that field: on a touch walk, Esc doesn't leave EXPLORE and E doesn't sit you down.
 
 ## EXPLORE doesn't edit the house

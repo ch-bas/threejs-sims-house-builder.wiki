@@ -98,4 +98,11 @@ Walk onto the stairs to climb them, or tap a floor button at the top to land at 
 - Multi-select uses Ctrl/⌘+click, and copy/paste and most shortcuts need a keyboard.
 - In the walkthrough, changing the time with [ and ] needs a keyboard; on a touch screen, set the time before you start.
 
-On phones the scene renders at a slightly lower resolution so orbiting stays smooth; a PNG screenshot taken on a phone comes out at that resolution.
+## How a phone draws the house
+
+A phone keeps its speed by drawing a little less:
+
+- On **Auto** [[render quality|Views-and-tools]], a phone draws as on **Low**: at a slightly lower resolution, with coarser ground and a sky without clouds, but the usual sun shadow. A PNG screenshot taken on a phone comes out at that resolution. A tablet draws as on **Medium**.
+- Whatever the quality, a phone draws wall and floor patterns and the grain of furniture at a smaller size, without the relief in the joints, and its doors and windows sit flush in the outer walls instead of in reveals.
+
+**View options → Quality** in the **⋯** tray picks another level if your phone can take it. The choice is remembered on the phone.

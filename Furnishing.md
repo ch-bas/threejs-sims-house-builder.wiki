@@ -9,6 +9,12 @@ There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen,
 - **FURNISH** mode shows the furniture categories in the **Furniture** panel and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
 - **Buy → Catalogue** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
 
+### How items look
+
+- Furniture is made of real materials: oiled and lacquered wood with a fine grain, fabric with a weave, leather, brushed metal, ceramic and glass.
+- Edges are softly rounded, so they catch a thin highlight, and kitchen units show their doors and handles.
+- Every item, the stairs and the walls leave a soft contact shadow on the floor, so furniture rests on it instead of floating. While you drag an item its contact shadow lifts away, and it comes back when you drop it.
+
 ## Placing an item
 
 There are three ways to put an item down, in 3D or on the [[2D plan|The-2D-plan]].

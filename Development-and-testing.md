@@ -16,7 +16,7 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Dev server at <http://localhost:3000> (Next moves to 3001 if 3000 is taken). |
-| `npm run build` | Production build. The app is a static export, so the output is plain files in `out/`. A `postbuild` step then adds the Content-Security-Policy to every page (see below). |
+| `npm run build` | Production build. The app is a static export, so the output is plain files in `out/`. A `postbuild` step then preloads the editor and engine chunks from `out/index.html` and adds the Content-Security-Policy to every page (see below). |
 | `npm start` | Serves the built `out/` folder locally (`serve`, fetched by `npx`). `next start` doesn't work on a static export. |
 | `npm run typecheck` | `next typegen && tsc --noEmit`: Next writes its route types first, then TypeScript checks the whole project. |
 | `npm run lint` | ESLint 10 over `app/`, `components/` and `lib/`, configured in the flat `eslint.config.mjs`. |
@@ -24,6 +24,10 @@ npm run dev
 | `npm run test:watch` | Vitest in watch mode. |
 
 Setting `GITHUB_PAGES=true` during the build adds the `/threejs-sims-house-builder` base path used on GitHub Pages.
+
+### Chunk preloads
+
+`app/page.tsx` starts the editor and the 3D engine with `import()`, so without help the browser only learns their file names once React has hydrated. `scripts/add-preloads.mjs` reads Next's loadable manifest and writes one low-priority `<link rel="preload" as="script">` per chunk into `out/index.html`, so the downloads start with the page. It runs before the CSP step, reads the base path from the HTML Next wrote, and is safe to run twice.
 
 ### The Content-Security-Policy
 
@@ -77,6 +81,7 @@ For any UI or scene change:
 
 - Try it in **3D and on the 2D plan**, and check **undo and redo**.
 - Check a **phone-sized** window (the browser's device toolbar is fine) if the HUD is involved.
+- For a scene change, try each **Quality** choice (View options), and a phone with touch emulation on: phones skip reveals and relief maps and use smaller textures, decided once when the page loads, so reload after switching the emulation.
 - Watch the **`?debug`** counters (add `?debug` to the URL) before and after: geometries and textures should come back to the same numbers after a rebuild, and the frame count should stand still when nothing moves. See [[Rendering|Rendering]].
 
 ### Scripted checks with Playwright
