@@ -12,6 +12,10 @@ On load, and whenever you press **Fit**, the camera frames the whole house, roof
 
 ![On a phone: the dock, the ⋯ tray open, and the item sheet expanded](images/phone-dock-tray-sheet.png)
 
+## Installing it on the home screen
+
+Add the builder to your home screen (Android: the browser menu, then **Install app** or **Add to Home screen**; iPhone and iPad: Safari's **Share**, then **Add to Home Screen**) and it opens full-window with its own icon, without the browser's address bar, which leaves more of the screen for the house. It's the same site, with the same saved houses, and it still needs a connection to open. See [[Getting started|Getting-started]].
+
 ## The dock
 
 From top to bottom:

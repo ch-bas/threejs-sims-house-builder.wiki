@@ -8,6 +8,9 @@ No. The app is a static web page. Your house is stored in your browser's local s
 **Which browsers work?**
 Current desktop versions of Chrome, Edge, Firefox and Safari, and their mobile versions, with WebGL and hardware acceleration enabled. If the 3D view can't start, you'll see "WebGL Not Available" with suggestions: enable hardware acceleration, update your graphics drivers, or try another browser.
 
+**Can I install it as an app?**
+Yes. In Chrome or Edge on a computer, use the install button in the address bar; on Android, the browser menu's **Install app** or **Add to Home screen**; on an iPhone or iPad, Safari's **Share → Add to Home Screen**. It then opens in its own window with its own icon. It's the same site underneath: it keeps its houses in the browser you installed it from, and it still needs an internet connection to open. See [[Getting started|Getting-started]].
+
 **Where's my house if I switch computer or browser?**
 Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there. To move everything at once, use **Manage → Storage & backup → Back up all** and **Restore…**. See [[Saving, sharing and history|Saving-sharing-and-history]].
 
@@ -25,6 +28,9 @@ Achievements are kept in the browser, not in the house, so a different browser o
 
 **Can I import my own 3D models?**
 No. The catalogue's items are built by the app. You can export the whole building as a GLB to use elsewhere.
+
+**What third-party code and assets does the app use, and under which licences?**
+The app is MIT-licensed. The site publishes [third-party-licenses.txt](https://ch-bas.github.io/threejs-sims-house-builder/third-party-licenses.txt), written with every build: the licence of each package that reaches your browser, of the fonts (Sora and Nunito) and of the people model.
 
 ## Editing
 
@@ -164,6 +170,11 @@ The browser refuses to let the site store anything: usually a private window, bl
 The same house is open in another tab, and that tab saved last. **Load** takes its version (Undo reverses this); **✕** keeps yours, which will be saved over it.
 
 ## When things go wrong
+
+**The page says "JavaScript is off".**
+The builder runs entirely in your browser, so it needs JavaScript. Your browser, an extension or a privacy setting is blocking scripts for the site: allow them for this page and reload. **About the project** opens the project's page on GitHub.
+
+![The JavaScript-off notice: "This house builder runs in your browser and needs JavaScript"](images/noscript.png)
 
 **A link opened a page saying "Nothing built here".**
 The address doesn't exist on the site, often a typo or an old bookmark. Press **Back to the builder**; your saved house is still there.

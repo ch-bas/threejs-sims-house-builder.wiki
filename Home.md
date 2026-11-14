@@ -2,7 +2,7 @@
 
 A house builder that runs entirely in your browser. Lay out a lot, raise walls, make the house a rectangle or an L, add floors and a roof, furnish every room from a catalogue of 69 items, then walk through it in first person, upstairs and out into the street, or export the plan for print and CAD.
 
-There is no account and no server: your house is saved in your browser, and you share it by sending a link.
+There is no account and no server: your house is saved in your browser, and you share it by sending a link. You can also install it, so it opens in its own window like an app (see [[Getting started|Getting-started]]).
 
 **Open the app: <https://ch-bas.github.io/threejs-sims-house-builder/>**
 
@@ -47,6 +47,6 @@ The app is a Next.js 15 static export with React 18 and raw Three.js (no react-t
 - [[Rendering|Rendering]] — render-on-demand, quality tiers, the frame budget, disposal, shadows, the lamp pool.
 - [[Data safety|Data-safety]] — schema migration, storage, restore points, backups, house ids.
 - [[Development and testing|Development-and-testing]] — commands, CI, checking changes in a browser.
-- [[Releasing|Releasing]] — version bump, changelog, GitHub release, Pages deploy.
+- [[Releasing|Releasing]] — milestone branches, the release pull request, the GitHub release and the Pages deploy.
 
-The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.31.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.
+The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.32.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added. The site's [third-party-licenses.txt](https://ch-bas.github.io/threejs-sims-house-builder/third-party-licenses.txt) lists the licences of every package, font and model it ships.

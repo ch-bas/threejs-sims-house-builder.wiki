@@ -4,14 +4,14 @@ The app is a Next.js 15 static export (`output: 'export'`) with React 18, raw Th
 
 This page is the map. For a file-by-file list see [docs/architecture.md](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/docs/architecture.md) in the repository, and for the reasoning behind individual decisions [docs/design-notes.md](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/docs/design-notes.md).
 
-`docs/architecture.md` is kept honest by a unit test, `lib/docs-drift.test.ts`: it fails when a source file under `components/room-organizer/` has no line there, or when the furniture count it states (or the README's) differs from the catalogue. A new module gets its line in the same pull request.
+`docs/architecture.md` is kept honest by a unit test, `lib/docs-drift.test.ts`: it fails when a source file under `components/room-organizer/`, `app/` or `scripts/`, or a root `*.config.*` file, has no line there, or when the furniture count it states (or the README's) differs from the catalogue. A new module gets its line in the same pull request.
 
 ## Where the code lives
 
 ```
-app/                      Next.js shell: layout (with the head script), page, error boundaries, the 404 page, icons and manifest
+app/                      Next.js shell: layout (with the head script and the JavaScript-off notice), page, error boundaries, the 404 page, icons, the install manifest and the committed fonts
 docs/                     architecture.md (the module layout, file by file) and design-notes.md
-scripts/                  the post-build steps (CSP, chunk preloads), and the icon and people.glb generators
+scripts/                  the post-build steps (chunk preloads, CSP, licence notices), the bundle budget and smoke test, and the icon and people.glb generators
 components/ui/            shadcn-style primitives (button, card, native select, …)
 components/room-organizer/
   room-organizer.tsx      the orchestrator: wires hooks into contexts and composes the panels
@@ -23,6 +23,19 @@ components/room-organizer/
   canvas-2d/              the 2D renderer
   plotcraft/              the SVG icon set
 ```
+
+## The orchestrator
+
+`room-organizer.tsx` wires the hooks into the contexts and composes the panels. It used to hold much of the editor's behaviour itself; since 1.32.0 that is split by seam into hooks, each with its own tests where it has logic of its own:
+
+- `use-selection-actions.ts`: the selection (primary, extras, the selected wall), group expansion and custom sets.
+- `use-wall-draft.ts`: the wall tool's draft: the anchor and snapped tip, a typed length, the room stamp in hand, reset on a tool or floor change.
+- `use-item-commands.ts`: rotate, twist, remove, duplicate, copy and paste, nudge and lock on the selection, with their refusals and cues.
+- `use-scene-life.ts`: what moves on its own: the walk and its exit, the walkers and the people model, the weather, the camera cones.
+- `use-house-loading.ts`: the loads the editor makes on its own: the opening house, a share link over it, another tab's save, each by the load rules.
+- `useCameraPad` (in `use-camera-presets.ts`): the camera pad's orbit and zoom.
+
+New behaviour belongs in one of these, or a new hook, rather than back in the orchestrator.
 
 ## The layers
 

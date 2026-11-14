@@ -55,6 +55,16 @@ The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides
 
 Prefer to start from something? **Manage → Templates** has Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment and a furnished Two-Story Home. Loading one over a house with work in it asks first, and Undo brings your house back.
 
+## Install it as an app
+
+The builder can be installed, so it opens in its own window without the browser's address bar and gets an icon of its own:
+
+- **Chrome or Edge on a computer**: the install button at the right of the address bar, or the browser menu's install entry for this page.
+- **Android**: the browser menu, then **Install app** or **Add to Home screen**.
+- **iPhone and iPad**: Safari's **Share** button, then **Add to Home Screen**.
+
+The installed app is the same site: it shares its saved houses with the browser you installed it from, and it still needs an internet connection to open. Share links work as before: **Share** copies the link, so you don't need the address bar.
+
 ## Where to go next
 
 - [[Building the house|Building-the-house]] for walls, doors, windows and paint, then [[Roof and dormers|Roof-and-dormers]] and [[Site and neighbours|Site-and-neighbours]] for the roof, the street and the neighbours.
