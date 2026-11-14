@@ -16,6 +16,10 @@ On load, and whenever you press **Fit**, the camera frames the whole house, roof
 
 Add the builder to your home screen (Android: the browser menu, then **Install app** or **Add to Home screen**; iPhone and iPad: Safari's **Share**, then **Add to Home Screen**) and it opens full-window with its own icon, without the browser's address bar, which leaves more of the screen for the house. It's the same site, with the same saved houses, and it still needs a connection to open. See [[Getting started|Getting-started]].
 
+## The first visit and the Getting started line
+
+The start chooser fits a phone: the two buttons stack, and the templates scroll inside the box while the buttons stay in view. Once you've chosen, the Getting started card becomes a single line just above the dock, with the count ("0/5"), the next step and its button (**Walls**, **Door**, **Furnish**, **Explore** or **Share**), and **✕** to put it away. It steps aside while the item sheet or the **⋯** tray is open. See [[Getting started|Getting-started]].
+
 ## The dock
 
 From top to bottom:
@@ -103,6 +107,12 @@ On a touch tablet the desktop-style panels have larger targets. A computer with 
 
 On any touch screen, phones included, the buttons in the side panels are 44 px rows, and the floor list says to tap the pencil to rename a floor.
 
+## Sharing, and opening a shared house
+
+Phones and tablets narrower than 1101 px hide the header stats, and the header's **Share** button with them. Share from **Manage → Export / share → Link** in the side panels, or the **Share** step of the Getting started line; on a phone either opens the share sheet.
+
+A shared link opens as a read-only tour (see [[Saving, sharing and history|Saving-sharing-and-history]]). On a phone the house's name moves into the bar at the bottom, in thumb reach, with **2D** (the walls pill drops its own 2D switch there), **Walk through**, **Keep a copy** and **Build your own**. On a phone on its side, the name shares the bar's row so the bar stays one tap high. The camera pad is hidden as usual; drag, pinch and the touch buttons move the camera. On a touch screen the bar's buttons are finger-sized.
+
 ## Walking through the house
 
 Press **EXPLORE** in the mode bar to walk through the house by touch:
@@ -117,7 +127,7 @@ Walk onto the stairs to climb them, or use the floor buttons. Doors swing open a
 
 ## Photo mode and calibration by touch
 
-**Photo mode** is in **View options**, in the **⋯** tray. With the HUD hidden, one finger orbits and a pinch zooms; tap **Take photo** to save the picture, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
+**Photo mode** is in **View options**, in the **⋯** tray, beside the **m | ft** switch for metres or feet and inches. In feet, length fields switch to a text keyboard, since a number pad has no ' or " key. With the HUD hidden, one finger orbits and a pinch zooms; tap **Take photo** to save the picture, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
 
 To **calibrate a traced plan**, open the side panels, press **Calibrate scale** in Room Settings and tap the two points on the plan; a drag between taps pans, as usual. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 

@@ -4,6 +4,10 @@ The 2D plan is a top-down drawing of the active floor that you can edit, just li
 
 ![The 2D plan of the ground floor, with zones, stairs and the garden](images/plan-2d.png)
 
+With **ft** chosen in View options, the plan and the header measure in feet and inches:
+
+![The header and the 2D plan in feet and inches: the room is 19' 8" × 16' 5", and each item has its size in feet and inches](images/units-imperial.png)
+
 ## What it shows
 
 - The outside and interior walls, the recessed entrance if there is one, and the cut corner of an L-shaped house, which shows as open ground.
@@ -13,7 +17,7 @@ The 2D plan is a top-down drawing of the active floor that you can edit, just li
 - Room zones, tinted and labelled with their area, in the room's true shape. A room with a floor of its own shows that floor's colour; the plan shows no floor patterns.
 - The floor-plan image on the ground floor, at the opacity and fit you chose (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
 - Wi-Fi coverage circles and camera wedges while coverage is on (**W**). See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
-- Dimension labels for the room and each item, which **M** turns on and off.
+- Dimension labels for the room and each item, which **M** turns on and off. Lengths and areas are in metres, or in feet and inches with **ft** chosen in View options (see [[Views and tools|Views-and-tools]]); a zone too small for its area in square feet leaves the label off.
 - A cost heatmap, if you switch on **Cost heatmap** in the View options menu (the eye button). It tints the plan by how much money sits where, with a legend. See [[Views and tools|Views-and-tools]].
 - The floor below as a faint guide, if you switch on **Floor below** in the same menu; see [Lining up an upper storey](#lining-up-an-upper-storey).
 
@@ -21,7 +25,7 @@ The 2D plan is a top-down drawing of the active floor that you can edit, just li
 
 The plan fits the whole lot you've furnished, not just the house: a tree a few metres out in the garden is on the plan and can be clicked. It sits in the space the panels leave free, so nothing is hidden under them.
 
-The house never shrinks below half the size it would have on its own. If garden items are so far out that they would shrink it further, the furthest ones are left off the plan and drawn as **markers** on its edge instead: an icon, the distance and an arrow pointing to the item. Click a marker to select the item; **Centre** in its editor brings it back into the room, and the Placed Items list (Buy tab) lists it as usual.
+The house never shrinks below half the size it would have on its own. If garden items are so far out that they would shrink it further, the furthest ones are left off the plan and drawn as **markers** on its edge instead: an icon, the distance (to the metre, or to the foot) and an arrow pointing to the item. Click a marker to select the item; **Centre** in its editor brings it back into the room, and the Placed Items list (Buy tab) lists it as usual.
 
 The plan is measured once when you press and stays still while you drag, so dragging an item past the walls never rescales the plan under the pointer; it refits when you let go.
 
@@ -54,7 +58,7 @@ Interior walls can be drawn, stamped, selected, moved and demolished on the plan
 
 ![The wall tool on the 2D plan: a dashed wall in progress with its length, and the hint at the top](images/plan-wall-tool.png)
 
-- **Draw**: in DESIGN mode, press **Walls**, then click or tap to place points. While the tool is on, every click on the plan is a wall point, even on furniture. The wall in progress is dashed, with its length and angle beside it; the dot at its tip fills in when it catches a wall, a corner or a right angle. It turns in 15° steps at lengths on a 0.1 m grid (**Shift** draws free), and you can type an exact length: just type the digits, or press **Type length**.
+- **Draw**: in DESIGN mode, press **Walls**, then click or tap to place points. While the tool is on, every click on the plan is a wall point, even on furniture. The wall in progress is dashed, with its length and angle beside it; the dot at its tip fills in when it catches a wall, a corner or a right angle. It turns in 15° steps at lengths on a 0.1 m grid (**Shift** draws free), and you can type an exact length: just type the digits, or press **Type length**. The length is in the unit you've chosen: `3.2` or `3.2 m` in metres, `12'6"` or `12.5 ft` in feet and inches.
 - **Stamp**: press **Stamp Room** in the Room Stamp panel, then click to drop the room or drag to size it. The room shows as dashed walls, red where it can't land.
 - **Stop**: **Esc** ends the chain, and **Esc** again or **Walls** again leaves the tool.
 - **Select**: click or tap an interior wall where no item is in the way. It turns green with a round handle on each end, and the Paint panel opens for it, set to the side of the line you clicked. Outside walls are selected in 3D only.
@@ -77,4 +81,4 @@ The minimap is a small copy of this plan in the corner of the 3D view, switched 
 
 ## Printing and exporting the plan
 
-The plan is also what the blueprint, SVG, DXF and print-to-scale exports draw. See [[Export and print|Export-and-print]].
+The plan is also what the blueprint, SVG, DXF and print-to-scale exports draw. The blueprint, SVG and print use the unit you've chosen; the DXF is always in metres. See [[Export and print|Export-and-print]].

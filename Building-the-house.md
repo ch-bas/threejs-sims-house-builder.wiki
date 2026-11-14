@@ -7,10 +7,12 @@ The house is a rectangle of outside walls, or an L if you cut a corner out, spli
 **Build → Room Settings**:
 
 - **Layout Name**: the house name, shown in the lot badge and used for file names when you export.
-- **Width** and **Depth**: 2–20 m each. The value applies when you press Enter or leave the field. Doors, windows and wall cameras move with their walls, and zones are kept inside the house.
+- **Width** and **Depth**: 2–20 m (6' 7" to 65' 7") each. The value applies when you press Enter or leave the field. Doors, windows and wall cameras move with their walls, and zones are kept inside the house.
 - **House shape**: Rectangle, or an L with one corner cut out. See [L-shaped house](#l-shaped-house).
 - **Storey height**: the active floor's floor-to-floor height, 1–6 m (3 m by default). Try 2.5 m for a basement or 1.1 m for a loft knee wall; everything above stacks on it. Once you've changed it, a **Reset** button beside the field puts it back to the standard 3 m.
 - **Floor colour** for the active floor.
+
+The labels say which unit the fields take: "Width (metres)", or "Width (feet)" when **View options → m | ft** is set to **ft**. In feet, a field shows its value as `19' 8"` and reads `12'6"`, `12'-6"`, `6 1/2"`, `12.5 ft` or `3.5 m`; the up and down arrow keys step the width and depth by 6 inches. See [[Views and tools|Views-and-tools]] for every form it takes. The house is stored in metres either way, so a value you don't touch never moves by the rounding to the inch.
 - **Floor Plan Image**: upload a drawing of the house to trace over, with opacity, fit and a 3D relief effect. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 
 ## L-shaped house
@@ -69,7 +71,7 @@ Doors and windows hide with their wall, on an L-shaped house too, so none is lef
 
 ## Interior walls and rooms
 
-In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. A move that would leave a picture, mirror, shelf or clock over a door or window is refused. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
+In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length, in metres or in feet and inches. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. A move that would leave a picture, mirror, shelf or clock over a door or window is refused. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
 

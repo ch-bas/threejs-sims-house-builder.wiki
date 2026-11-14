@@ -23,6 +23,12 @@ They're 3D only. The 2D plan and the plan exports draw floors: walls, openings, 
 **How do I walk upstairs or out into the garden?**
 In EXPLORE, walk onto the stairs to climb them, or press PgUp and PgDn (on a touch screen, the floor buttons beside the thumb stick). Walk through any outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
 
+**Can I work in feet and inches?**
+Yes. Open **View options** (the eye) and switch **m | ft** to **ft**. Every length and area on screen, and the SVG, print and blueprint, then use feet and inches, and length fields take `12'6"`, `12'-6"`, `6 1/2"` or `12.5 ft`. The choice is remembered in this browser, not in the house. The DXF stays in metres. See [[Views and tools|Views-and-tools]].
+
+**The start chooser or the Getting started card is gone. How do I get it back?**
+Both appear once, on a first visit. The chooser's templates are also in **Manage → Templates**. The card is gone for good once you press **✕** or finish all five steps. Clearing the site data brings both back, along with deleting your houses, so back up first. See [[Getting started|Getting-started]].
+
 **My achievements are gone.**
 Achievements are kept in the browser, not in the house, so a different browser or cleared site data starts them again. See [[Achievements and statistics|Achievements-and-statistics]].
 
@@ -65,7 +71,7 @@ On an Android phone or tablet, the vibration switch is beside the sound switch (
 The drag is cancelled and the item goes back to where it was, so it's never left stuck to the pointer.
 
 **How do I make a wall an exact length?**
-With the wall started, type the length and press Enter, or press **Type length** on the chip. See [[Rooms and zones|Rooms-and-zones]].
+With the wall started, type the length and press Enter, or press **Type length** on the chip. With feet and inches chosen, type it as `12'6"` or `12.5 ft`. See [[Rooms and zones|Rooms-and-zones]].
 
 **My wall won't go where I point it.**
 It turns in 15° steps and lands on a 0.1 m grid. Hold **Shift** to draw it free.
@@ -112,6 +118,9 @@ Press **Undo** on the "Removed…" notice, or Ctrl+Z. See [[Furnishing|Furnishin
 **I can't change anything: controls say "Not while exploring".**
 EXPLORE never edits the house. Press **DESIGN** or **FURNISH** to go back to editing. See [[Walkthrough|Walkthrough]].
 
+**Dragging an item in EXPLORE doesn't move it.**
+That's on purpose: in EXPLORE, in 3D as on the plan, a click or a drag on an item only selects it. Switch to DESIGN or FURNISH to move it.
+
 **I can't sit on a seat I can see.**
 It's behind a wall or a partition, or you're outside looking in through a window. Walk round to its side of the wall. See [[Walkthrough|Walkthrough]].
 
@@ -157,11 +166,17 @@ Anything that replaces the whole house asks first when the house on screen has w
 **A template was refused as over budget.**
 With the hard budget on, a template is a purchase. Your house sells back at 80 % first, and the message says what the template costs and what would then be left. See [[Budget|Budget]].
 
-**Opening a friend's link asked me "Open the shared house?"**
-You have a house of your own, so the app asks before replacing it. **Keep mine** changes nothing. **Open it** opens theirs; the notice's **Undo** brings yours back, and it's kept in **Manage → Saved Layouts → History**. To keep their house alongside yours, paste the link into the **Paste-board** instead.
+**A friend's link opened their house, but I can't change anything.**
+A shared link opens as a read-only tour, so you can look around without touching your own house. Press **Keep a copy** to make it yours and edit it; your own house is kept first as a recovered copy in **Manage → Saved Layouts → History**. **Build your own** goes back to your house. To keep their house beside yours instead, paste the link into the **Paste-board**. See [[Saving, sharing and history|Saving-sharing-and-history]].
+
+**Keep a copy says "No room to keep a copy of your own house first".**
+The browser's storage is too full to set your house aside, so nothing was changed: your house is safe and the tour stays open. Press **Build your own**, free some space in **Manage → Storage & backup**, then open the link again.
+
+**Where's the Share button?**
+At the right end of the header stats, beside the save status: the link icon. On phones and tablets narrower than 1101 px the header stats are hidden, so use **Manage → Export / share → Link**.
 
 **A share link won't open.**
-A notice says why: it was cut off when it was copied (ask for it again, or copy all of it), it's far too large, or it came from a newer version of the app (reload the page). Your own house stays as it was.
+A notice says why: it was cut off when it was copied (ask for it again, or copy all of it), it's far too large, or it came from a newer version of the app (reload the page). Your own house opens instead, as it was.
 
 **Sharing says "This layout is too large to fit in a share link".**
 The house has too much in it for a link. Export it as JSON and send the file; see [[Export and print|Export-and-print]].

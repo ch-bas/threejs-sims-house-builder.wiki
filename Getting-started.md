@@ -1,8 +1,34 @@
 # Getting started
 
-Open <https://ch-bas.github.io/threejs-sims-house-builder/> in a desktop browser (phones and tablets work too, see [[Phones and tablets|Phones-and-tablets]]). The first time, a welcome dialog lists a few tips; press **Let's build** to close it. It won't come back.
+Open <https://ch-bas.github.io/threejs-sims-house-builder/> in a desktop browser (phones and tablets work too, see [[Phones and tablets|Phones-and-tablets]]). Everything you do is saved in your browser as you go.
 
-You start on an empty 8 m × 8 m lot with one storey, a road along the front and a garden behind. Everything you do is saved in your browser as you go.
+## Your first visit
+
+The first time, the editor asks how you'd like to start:
+
+![The start chooser: Start empty, Surprise me with a template, and the seven templates with a small plan of each](images/start-chooser.png)
+
+- **Start empty**: an empty 8 m × 8 m lot with one storey, a road along the front and a garden behind.
+- **Surprise me with a template**: one of the seven templates, picked at random.
+- **Or pick a template**: Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment or Two-Story Home, each with a small plan so you can see what you're choosing.
+
+A template loads like any other: **Ctrl+Z** takes you back to the empty lot, and loading it earns no achievements. **Esc** or a click outside the box starts empty. Whatever you choose, the chooser doesn't come back. It doesn't appear when you open a shared link (that opens as a tour, see [[Saving, sharing and history|Saving-sharing-and-history]]), and it doesn't appear over a house you've already built.
+
+### The Getting started card
+
+Once you've chosen, a **Getting started** card appears under the pills at the top right with five steps:
+
+1. **Draw a room**: **Walls** switches to DESIGN and picks up the wall tool.
+2. **Add a door**: **Door** picks up a door to put on a wall. From the keyboard it's placed in the room straight away, ready to move with the arrow keys.
+3. **Furnish it**: **Furnish** switches to FURNISH.
+4. **Walk through it**: **Explore** starts the walkthrough.
+5. **Share it**: **Share** makes a share link.
+
+![The Getting started card at the top right, with one of its five steps done](images/getting-started.png)
+
+The next step shows a few tips that help with it. A step is ticked when you do it, however you do it: drawing walls or a zone, placing a door or a piece of furniture, walking through, sharing. Loading a template or a saved house doesn't tick anything, because those rooms aren't yours yet. The card remembers which steps are done, so a reload keeps the ticks. When all five are done it says "All done. Enjoy the house!" and doesn't appear again. Press **✕** to put it away for good at any time.
+
+The card hides while you walk through the house and in photo mode. On a phone it's a single line above the dock with the next step and its button (see [[Phones and tablets|Phones-and-tablets]]).
 
 ![The editor on a desktop screen](images/editor-3d.png)
 
@@ -11,7 +37,7 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 | Where | What it is |
 | --- | --- |
 | Top left | The **lot badge**: the house name, how many floors it has and which one you're on. The button beside it opens the side panels (also **P**). |
-| Top centre | **Stats**: items, floors, room size, cost against the house's funds ($25,000 to start), and the save status ("Saved just now", or a warning if saving fails). |
+| Top centre | **Stats**: items, floors, room size, cost against the house's funds ($25,000 to start), the save status ("Saved just now", or a warning if saving fails) and the **Share** button (the link icon), which copies a link to the house. |
 | Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: the **2D** switch, then **Up**, **Cut** or **Down**. |
 | Bottom left | **Build Tools**, called **Furniture** in FURNISH: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
 | Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |
@@ -21,7 +47,7 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 
 - **DESIGN** shows the structure tools: **Openings** (doors, windows, stairs) and **Walls** (draw interior walls, paint, stamp room shapes). It opens the side panel's Build tab.
 - **FURNISH** shows the furniture categories (Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Decor, Tech, Security, Outdoor, People). It opens the Buy tab.
-- **EXPLORE** hides the build tools and walks you through the house in first person. See [[Walkthrough|Walkthrough]].
+- **EXPLORE** hides the build tools and walks you through the house in first person. Nothing in the house can be changed in EXPLORE: clicking or dragging an item only selects it. See [[Walkthrough|Walkthrough]].
 
 Switching mode picks the matching side-panel tab; a tab you choose yourself afterwards stays until the next mode change.
 
@@ -47,13 +73,13 @@ The walls pill decides what's in the way: **Up** shows every wall, **Cut** hides
 
 ## Your first room
 
-1. Open **Build → Room Settings** and give the house a name, a width and a depth (2–20 m each). Typed sizes apply when you press Enter or leave the field.
+1. Open **Build → Room Settings** and give the house a name, a width and a depth (2–20 m each). Typed sizes apply when you press Enter or leave the field. Prefer feet? Switch **View options → m | ft** to **ft** and every length shows, and can be typed, in feet and inches (see [[Views and tools|Views-and-tools]]).
 2. Press **FURNISH**, pick a category in the Furniture panel, and drag a tile from the catalogue strip onto the lot. It lands where you let go. Or click a tile to pick the item up: a see-through copy follows the mouse, and a second click on the lot places it.
 3. Click the item to select it. A small editor opens beside it with Rotate, Mirror, Lock/Unlock, Copy and Centre, size sliders, a colour picker and **Demolish**.
 4. New items are **locked** so you can't knock them by accident. Press **U** or **Unlock** in the editor, then drag the item or nudge it with the arrow keys. It locks again when you let go.
 5. Made a mistake? **Ctrl+Z** undoes it (**Ctrl+Shift+Z** or **Ctrl+Y** redoes). Undo covers every change, including loading a template.
 
-Prefer to start from something? **Manage → Templates** has Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment and a furnished Two-Story Home. Loading one over a house with work in it asks first, and Undo brings your house back.
+Prefer to start from something else later? **Manage → Templates** has Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment and a furnished Two-Story Home. Loading one over a house with work in it asks first, and Undo brings your house back.
 
 ## Install it as an app
 

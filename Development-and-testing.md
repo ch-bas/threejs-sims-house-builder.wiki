@@ -133,10 +133,10 @@ await page.addInitScript((json) => {
   if (sessionStorage.getItem('seeded')) return;
   sessionStorage.setItem('seeded', '1');
   localStorage.setItem('standalone-room-organizer-layout', json);
+  localStorage.setItem('standalone-room-organizer-welcome-dismissed', '1'); // no start chooser
 }, JSON.stringify(layout));
 
 await page.goto('http://localhost:3000/');
-await page.getByRole('button', { name: /let's build/i }).click(); // first-run welcome
 await page.waitForSelector('canvas:not(.hidden)');                // engine ready
 await page.keyboard.press('2');                                   // 2D plan
 await page.screenshot({ path: 'plan.png' });

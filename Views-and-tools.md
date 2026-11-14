@@ -1,8 +1,8 @@
 # Views and tools
 
-This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (photo mode, distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
+This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (metres or feet and inches, photo mode, distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
 
-None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The one exception is **Quality**, which this device remembers.
+None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The exceptions are **Quality** and the length unit (**m | ft**), which this browser remembers.
 
 ## The mode panel buttons
 
@@ -14,7 +14,7 @@ The row of buttons under the three modes (bottom right) holds, from left to righ
 | **Speed up time** | Runs the clock at an hour per second. See [[Lighting, weather and time of day|Lighting-weather-and-time]]. 3D only. |
 | **Surprise me** | Refurnishes the floor. See [[Templates, themes and sets|Templates-themes-and-sets]]. |
 | **Show minimap** / **Hide minimap** | The minimap, below. 3D only. |
-| **Snap to grid** / **Snap off** | Dragged items land on a 0.5 m grid. Also **G**. |
+| **Snap to grid** / **Snap off** | Dragged items land on a 0.5 m (1' 8") grid. Also **G**. |
 | **Enable sounds** / **Mute sounds** | Sound effects, below. |
 | **Show camera cones** / **Hide camera cones** | Security cameras' 3D vision cones. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]]. 3D only. |
 | **Show walkers** / **Hide walkers** | People who go about their day on each storey you can see. See [[Furnishing|Furnishing]]. 3D only. |
@@ -24,7 +24,7 @@ A lit button means the feature is on. Buttons marked 3D only are disabled on the
 
 ## The View options menu
 
-Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **Photo mode** button sits at the right of the View heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
+Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
 
 **View**
 
@@ -42,6 +42,33 @@ Press the eye button to open it. It has two groups of switches, each showing whe
 **Quality**
 
 - **Auto**, **Low**, **Medium** or **High**: see [Render quality](#render-quality) below.
+
+### Metres or feet and inches
+
+The **m | ft** switch at the top of the menu picks how lengths are shown: **m** for metres ("2.5 m", "12.5 m²") or **ft** for feet and inches (`8' 2"`, "135 sq ft").
+
+![The View options menu with ft chosen in the m | ft switch beside Photo mode](images/units-switch.png)
+
+With **ft** on, everything that shows a length or an area follows it: the room size in the header, the dimension labels, item sizes and zone areas on the [[2D plan|The-2D-plan]], the wall tool's length, the size panel, the hover tooltips, the distance tool, Room Settings, the storey heights, the roof, site and zone panels, Statistics, the tips, and the hints such as `Arrows (⇧ = 3' 3")` in the Shortcuts card.
+
+![The header and the 2D plan in feet and inches](images/units-imperial.png)
+
+Length fields then take feet and inches. Any of these work:
+
+| You type | It means |
+| --- | --- |
+| `12'6"`, `12' 6"` or `12'-6"` | 12 feet 6 inches |
+| `12' 6 1/2"` | 12 feet 6½ inches |
+| `6 1/2"` or `150"` | inches only |
+| `12.5 ft` or `12 ft 6 in` | feet, as a decimal or with inches |
+| `12.5` | a bare number is in feet |
+| `3.5 m` or `350 cm` | metric still works |
+
+Typed values apply when you press Enter or leave the field. In Room Settings and the size panel, something the field can't read is refused with a notice that gives examples, rather than snapping back without a word; twelve inches or more after the feet (`12'13"`) is refused rather than carried over. In a room size field, the up and down arrow keys step by 6 inches.
+
+The house itself is always measured in metres, so switching back and forth changes nothing in it, and the grids and steps stay metric: walls snap to a 0.1 m grid (about 4"), Snap to grid uses 0.5 m (1' 8"), and **Shift** with the arrow keys nudges by 1 m (3' 3"). The choice belongs to this browser, not to the house: it isn't saved with the house, put in share links or undone.
+
+The SVG, the print to scale and the blueprint follow the unit, with sizes, areas, the title, the scale bar and the schedule in feet and inches. The DXF always stays in metres, because CAD files are drawn in real units; its tooltip says so. See [[Export and print|Export-and-print]].
 
 ### Photo mode
 
@@ -62,7 +89,7 @@ Measures the straight-line distance between two points on the floor.
 
 1. Open **View options** and switch on **Distance tool**. If the 2D plan was showing, the editor switches to 3D, and wall or zone drawing stops, since the tool needs the 3D floor. A chip at the top says "Click a floor point to measure from · Esc to stop".
 2. Click a point on the floor. A green marker appears and the chip says "Click a second point…".
-3. Click a second point. A line joins the two and the chip shows the distance, for example "Distance: 3.42 m".
+3. Click a second point. A line joins the two and the chip shows the distance, for example "Distance: 3.42 m", or in feet and inches with **ft** chosen.
 4. Click again to start a new measurement from that point.
 
 Clicks go to the floor, even over furniture, so you can measure across a room. A right-click places no point: it pans the camera. **Esc** (or the switch) turns the tool off and clears the markers; changing floor clears them too. Top-down (Manage → Camera) makes it easy to measure precisely.
@@ -75,7 +102,7 @@ Shows each item's name on a small tag above it, for every item on the active flo
 
 ### Cost heatmap
 
-Tints the 2D plan by where the money is. Switching it on also switches to the 2D plan. The floor of the house is divided into a 20 × 20 grid and each cell is coloured by the value of the furniture over it, counting only the part of each item that covers the cell. A small legend in the plan's bottom-right corner shows the range; on smaller windows the mode panel can cover part of it.
+Tints the 2D plan by where the money is. Switching it on also switches to the 2D plan. The floor of the house is divided into a 20 × 20 grid and each cell is coloured by the value of the furniture over it, counting only the part of each item that covers the cell. A small legend in the plan's bottom-right corner shows the range, in dollars per m² or per sq ft; on smaller windows the mode panel can cover part of it.
 
 The heatmap covers the inside of the house; garden items outside the walls aren't counted. Press **M** to hide the dimension labels if the plan gets busy.
 

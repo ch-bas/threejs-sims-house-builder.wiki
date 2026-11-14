@@ -13,13 +13,13 @@ On a Mac, use **⌘** wherever this page says **Ctrl**. Letter keys work with Ca
 | Copy / paste the selection | Ctrl+C / Ctrl+V |
 | Rotate 90° | R |
 | Rotate 15° | Shift+R |
-| Nudge 0.1 m | Arrow keys |
-| Nudge 1 m | Shift+arrow keys |
+| Nudge 0.1 m (about 4") | Arrow keys |
+| Nudge 1 m (3' 3") | Shift+arrow keys |
 | Lock or unlock the selected item | U |
 | Clear the selection, an item or a wall | Esc |
 | Frame the selected item | F |
 
-Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. See [[Furnishing|Furnishing]].
+Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. The steps are metric whichever unit you've chosen; with feet and inches on, the Shortcuts card writes the Shift step as 3' 3". See [[Furnishing|Furnishing]].
 
 ## Selecting from the keyboard
 
@@ -104,7 +104,21 @@ The tabs are a single Tab stop: Tab lands on the open tab, the arrow keys move b
 
 ## Moving between options
 
-The walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and **Side A / Side B / Both**, and the Weather buttons are each one Tab stop. Use the arrow keys to move between their options. Holding an arrow key moves one step, not several.
+The walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and **Side A / Side B / Both**, the Weather buttons, and in View options the **m | ft** switch and **Quality**, are each one Tab stop. Use the arrow keys to move between their options. Holding an arrow key moves one step, not several.
+
+## Getting started and the start chooser
+
+| Action | Key |
+| --- | --- |
+| Start empty from the start chooser | Enter (it starts focused), or Esc |
+| Move through the chooser's buttons and templates | Tab / Shift+Tab |
+| Press a Getting started step (Walls, Door, Furnish, Explore, Share) | Tab to it, then Enter or Space |
+
+**Door** pressed from the keyboard places a door in the room, selected, so the arrow keys move it; Enter confirms and Esc cancels, as under Placing from the keyboard, and focus then comes back to the card. Holding Enter on a step presses it once. See [[Getting started|Getting-started]].
+
+## In a length field
+
+With **ft** chosen in View options, length fields take `12'6"`, `12'-6"`, `6 1/2"`, `12.5 ft` or `3.5 m`, and a bare number is in feet. Enter or leaving the field applies the value. In Room Settings, **Up** and **Down** step the width and depth by 6 inches, one step per press. See [[Views and tools|Views-and-tools]].
 
 ## Drawing tools
 

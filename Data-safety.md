@@ -16,7 +16,7 @@ Saved sets get the same treatment: `parseCustomSet` repairs a set with a negativ
 
 Size is checked before parsing: a share hash longer than 64 KB is refused before a byte is inflated (`MAX_SHARE_HASH_LENGTH` in `lib/share.ts`; links the app makes stay under 12,000 characters), and a JSON file over 8 MB is refused before it's read (`MAX_LAYOUT_JSON_BYTES`). A link that won't open says why: `readShareHash` returns `too-large`, `newer-version` or `unreadable`, and `shareFailureMessage` words it.
 
-A share link no longer overwrites a house with work in it without asking. `use-layout-persistence.ts` opens the local save, asks through `askConfirm` with **Keep mine** focused and the backdrop inert, and clears the hash only once answered, so a reload asks again.
+A share link never touches the visitor's house. Since 1.34.0 it opens as a read-only tour (`lib/tour-session.ts`): `use-layout-persistence.ts` doesn't read the local save, autosave and the pagehide flush are off, and no restore point is taken. The hash stays, so a reload tours again. **Keep a copy** (`saveOverStoredHouse` in `lib/persistence.ts`) first copies a stored house with work in it, or one that can't be read, aside as a recovered copy, which no save evicts, then saves the toured house over it; if either write fails, every entry of the saved house is put back and the action is refused, leaving the tour and the hash as they were. A crash during a tour drops the link (`leaveCrashedTour` in `lib/saved-house.ts`), so the reload opens the visitor's own house, and the error screens never offer Start fresh then.
 
 ## Storage
 
@@ -33,6 +33,9 @@ The keys, all prefixed `standalone-room-organizer-`:
 | `library:_index`, `library:<slug>`, `library:u_<name>` | Saved layouts. A name that doesn't reduce to its own ASCII slug gets a Unicode slot under `u_`; older slots still load |
 | `custom-sets` | User furniture sets |
 | `achievements`, `recent-colors`, `sidebar-tab`, `welcome-dismissed` | Small preferences |
+| `first-steps` | The Getting started card: offered or dismissed, and a boolean per step |
+
+The length unit (`length-unit`, `metric` or `imperial`) is a per-browser preference stored without the prefix; it's never part of the house.
 
 `lib/storage-meter.ts` sorts every key into a tenant for **Manage → Storage & backup**. `other` is whatever another project wrote: GitHub Pages serves many projects from one origin, and they share the quota.
 

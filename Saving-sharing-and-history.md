@@ -34,30 +34,44 @@ Removing items also shows a notice with its own **Undo** button; see [[Furnishin
 
 ## Share links
 
-**Manage → Export / share → Link** copies a link that contains the whole house. On a touch screen that has one, it opens the phone's share sheet instead. Anyone who opens it gets your house in their own browser; nothing is uploaded.
+There are two ways to make one:
+
+- the **Share** button (the link icon) at the right end of the header stats, beside the save status;
+- **Manage → Export / share → Link**.
+
+Either copies a link that contains the whole house. On a touch screen that has one, it opens the phone's share sheet instead. Anyone who opens it gets your house in their own browser; nothing is uploaded. On a phone or a tablet narrower than 1101 px the header stats are hidden, so use **Manage → Export / share → Link**, or the **Share** step of the Getting started card.
 
 - The floor-plan image is left out to keep the link short, and the message says so.
 - A very large house may not fit in a link. The editor says so at once, without a pause: "This layout is too large to fit in a share link. Try exporting it as JSON and sharing the file instead."
 - If the browser won't let the page write to the clipboard or refuses the share sheet, the link is shown for you to copy, already selected, with a **Share** button where the sheet may still open. It stays until the link has gone; **Esc** puts it away.
 
-**Opening** a share link over a house you've worked on never replaces it without a word. Your house opens first and you're asked:
+### Opening a shared link: the tour
 
-![The question a share link asks: Open the shared house, with Keep mine and Open it](images/share-link-question.png)
+A share link opens as a read-only **tour** of the shared house. Your own house isn't opened, changed or saved over while you look around.
 
-- **Keep mine** is the default. Nothing changes, and the link is forgotten.
-- **Open it** opens the shared house. Yours is kept as a restore point (see History below), and the notice's **Undo** button, or Ctrl+Z, brings it back.
+![A shared house open as a tour: its name at the top left, the floors and walls pills, the camera pad, and Walk through, Keep a copy and Build your own at the bottom](images/shared-tour.png)
 
-If you reload before answering, the question comes back. An empty, untouched lot isn't worth asking about, so the shared house simply opens.
+- The house's name sits at the top left, marked "Shared house · look around". The floor and walls pills, the **2D** switch and the camera pad work as usual, so you can look at every floor and the plan.
+- **Walk through** walks you through it in first person (see [[Walkthrough|Walkthrough]]).
+- Nothing can be changed: the build tools, the catalogue and the side panels are hidden, and clicking an item only selects it. Nothing is saved, no restore point is taken, and the start chooser and Getting started card stay away.
+- The link stays in the address bar, so reloading the page tours the house again.
 
-A link that won't open leaves your own house on screen and says why in a notice:
+At the bottom of the screen:
+
+- **Keep a copy** makes the shared house yours: it's saved in this browser and you can edit it. If you already had a house with work in it, that house is kept first as a **recovered copy** in **Manage → Saved Layouts → History** (see below), and the notice says so. If the browser hasn't room to keep your house and save the copy, nothing changes: you stay on the tour, your house is untouched, and a notice says why ("No room to keep a copy of your own house first, so nothing was changed…"). Free some space in **Manage → Storage & backup** (**Build your own** takes you there) and open the link again. Undo starts fresh from the kept copy.
+- **Build your own** leaves the tour and opens your own house, or an empty lot if you haven't got one.
+
+A link that won't open leaves the tour and opens your own house, with a notice saying why:
 
 - it's far larger than any house;
 - it's broken or incomplete, usually because it was cut off when it was copied;
 - it was made by a newer version of the app, in which case reload the page to get the latest version.
 
+If the shared house crashes the editor, the error screen offers a plain reload, and the reload opens your own house with a notice. It never offers to set your own save aside.
+
 ### The Paste-board
 
-To keep a friend's house without replacing yours, paste their link into **Manage → Saved Layouts → Paste-board** and press **Add**. It's kept with its name, floors, cost and a thumbnail; load it later (undoable) or remove it. The board keeps 30 houses and tells you which one it dropped to make room. A link that can't be read says why here too.
+To keep a friend's house beside yours rather than in its place, paste their link into **Manage → Saved Layouts → Paste-board** and press **Add**. It's kept with its name, floors, cost and a thumbnail; load it later (undoable) or remove it. The board keeps 30 houses and tells you which one it dropped to make room. A link that can't be read says why here too.
 
 ## History: restore points
 
@@ -65,7 +79,7 @@ To keep a friend's house without replacing yours, paste their link into **Manage
 
 - at most one every five minutes while you edit;
 - one when you close the page;
-- one before anything replaces the whole house: opening a share link, loading a template, a saved layout or a received house, restoring another point, importing JSON, or loading another tab's version.
+- one before anything replaces the whole house: keeping a copy of a shared house, loading a template, a saved layout or a received house, restoring another point, importing JSON, or loading another tab's version.
 
 Each row names the house it belongs to, says how long ago it was taken ("3 min ago", "2 h ago", "4 days ago") and what changed since the previous one (items and floors added or removed), with a thumbnail. The question **Restore** asks names the house and the time. The list leaves out a restore point that is the house on screen. **Restore** brings it back, and Undo reverses the restore.
 
@@ -74,6 +88,8 @@ Restore points are the first thing given up when storage runs short, so they nev
 ### Recovered copies
 
 If a saved house can't be opened (say the save was damaged), the editor keeps a dated copy of it before carrying on, and lists it in History as a **Recovered copy** with **Restore**, **Download** and **Delete**. The same happens when you choose "Start fresh, keep a copy" on the error screen. Two copies are kept, and a blank lot is never kept.
+
+When you keep a copy of a shared house, your previous house is kept the same way, as a recovered copy.
 
 Older saves, or saves with values out of range, are repaired on load rather than rejected: names and colours are trimmed, far-away items pulled in, over-full floors cut down. The original is kept aside. A house that loads with something left out says what was dropped and why.
 
