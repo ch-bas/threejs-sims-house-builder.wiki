@@ -119,10 +119,31 @@ It's behind a wall or a partition, or you're outside looking in through a window
 On a floor with zones, Arrange keeps each room's furniture in its zone and packs the rest into the space left over. Lock anything you want left alone. See [[Furnishing|Furnishing]].
 
 **A purchase asks whether to go over budget.**
-The house has a $25,000 budget. You can go over it; the app just checks first.
+The house has its own funds, $25,000 unless you've set them (see [[Budget|Budget]]). You can go over them; the app just checks first.
 
 **Some catalogue tiles are greyed out and say "Over budget".**
 The [[hard budget|Budget]] is on for this house, and those items cost more than you have left. Clicking one shows the reason. Demolish something to get 80 % of its price back, or switch the hard budget off under the money readout in the mode panel.
+
+**How do I give a house more (or less) money?**
+Switch on the **Hard budget** in the mode panel; a **Funds** field appears beside it. Type the amount, from $100 to $100,000,000, and press Enter. The funds belong to the house and stay set when you switch the hard budget off again. See [[Budget|Budget]].
+
+**How do I choose a colour before placing a sofa?**
+Click one of the small dots in the corner of its catalogue tile (on a touch screen, tap the round colour button until it shows the colour you want), then place it as usual. Only some items have colours; you can still recolour any item after placing it. See [[Furnishing|Furnishing]].
+
+**Why does Statistics give my kitchen only three stars?**
+Room scores check five things: enough decor for the room's size, a window on its walls, a lamp, no collisions, and furniture covering under 70 % of the floor. The line under the room says which it's missing. A zone gets scored only once its furniture makes a room, such as a fridge, a stove and a counter for a kitchen. See [[Achievements and statistics|Achievements-and-statistics]].
+
+**My traced plan is the wrong size.**
+In **Build → Room Settings**, press **Calibrate scale**, click the two ends of a length you know on the drawing, type that length, then drag the drawing into place. See [[Tracing a floor plan|Tracing-a-floor-plan]].
+
+**How do I take a picture without the panels?**
+Open **View options** (the eye) and press **Photo mode**, frame the shot, then press **Take photo**. It saves a PNG at twice the screen's resolution. See [[Views and tools|Views-and-tools]].
+
+**The walkers keep going to the fridge.**
+They're hungry. Walkers get hungry, tired and bored over time and go to the fridge or stove, the sofa or bed, or the TV or bookshelf to put it right, then wander again. See [[Furnishing|Furnishing]].
+
+**A walker is in my way in EXPLORE.**
+Walkers are solid, so you can't walk through them, but they don't walk into you either: they stop and then go round you. Step aside, or wait a moment. See [[Walkthrough|Walkthrough]].
 
 **I loaded a template but got no achievements.**
 That's on purpose: loading a house, whether a template, a saved or shared house, a restore point or an import, unlocks nothing. Achievements come from what you build. See [[Achievements and statistics|Achievements-and-statistics]].

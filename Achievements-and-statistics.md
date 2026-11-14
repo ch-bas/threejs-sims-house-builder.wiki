@@ -1,12 +1,12 @@
 # Achievements and statistics
 
-The editor keeps score in three places: the header (items, floors, size, cost against the budget), the **Statistics** panel (areas, coverage, cost by category, zone and floor) and the **Achievements** gallery.
+The editor keeps score in three places: the header (items, floors, size, cost against the budget), the **Statistics** panel (areas, coverage, cost by category, zone and floor, and a score for each room) and the **Achievements** gallery.
 
 ## The header and the budget
 
 The chips at the top centre show **Items**, **Floors**, **Room** (width × depth, for example "10 m × 8 m") and **Cost**, which reads as the total against the budget, for example "$20,240 / $25,000". The mode panel (bottom right) shows the same total, labelled **Cost**.
 
-Every house has a **$25,000** budget, shared by all its floors. It's a sandbox, so you can go over it, but a purchase that would take you over asks first. **Surprise me** only spends what's left. People and pets are free. The door of a recessed entrance isn't counted.
+Every house has its own funds, **$25,000** unless you change them (see [[Budget|Budget]]), shared by all its floors. It's a sandbox, so you can go over it, but a purchase that would take you over asks first. **Surprise me** only spends what's left. People and pets are free. The door of a recessed entrance isn't counted.
 
 With the **hard budget** switched on, the mode panel shows **Funds Left** instead, you can't buy past the budget, and selling back loses 20 % of the price. See [[Budget|Budget]].
 
@@ -22,11 +22,41 @@ With the **hard budget** switched on, the mode panel shows **Funds Left** instea
 | **Total floor area** | Area per floor × number of floors. |
 | **Furniture footprint** | The floor space the indoor items cover, in m² and as a share of the total area, with a **Coverage** bar that turns amber over 70 %. Only what stands on the floor counts: garden items, doors, windows, cameras, hung decor (pictures, mirrors, wall shelves, clocks, curtains and pendant lights) and items standing on a table or another surface are left out. A plant or a lamp on the bare floor still counts. |
 | **Collisions on** *floor* | Shown only when items on the active floor overlap something, with the count and the floor's name. |
-| **Cost** / **Budget** | The cost of everything against the $25,000 budget, with a bar that turns red when you're over. Under the hard budget it includes what selling back has lost. |
+| **Cost** / **Budget** | The cost of everything against the house's funds, with a bar that turns red when you're over. Under the hard budget it includes what selling back has lost. |
 | **By category** | How many items of each category (Seating, Tables and so on). |
 | **Rooms** | The rooms your interior walls close on each floor, with their areas, named after the zone over them or "Room 1", "Room 2" and so on. Only when a floor has interior walls, and not on a floor with over 120 of them; see [[Rooms and zones|Rooms-and-zones]]. |
 | **By zone** | For each zone on each floor: item count, cost and area. Only when you've made zones; see [[Rooms and zones|Rooms-and-zones]]. |
 | **By floor** | Each floor's item count and cost. Only for houses with more than one floor. |
+| **Room scores** | For each zone, the kind of room its furniture makes and a score out of five stars; see below. Only when you've made zones. |
+
+### Room scores
+
+Each [[zone|Rooms-and-zones]] becomes a room from the furniture standing in it (an item belongs to a zone when its centre is inside). The first rule that fits names it:
+
+| Room | Needs |
+| --- | --- |
+| **Bathroom** | a toilet and a bathroom sink |
+| **Kitchen** | a refrigerator, a stove, and a counter or a kitchen sink |
+| **Bedroom** | a double bed |
+| **Living room** | a sofa |
+| **Dining room** | a dining table |
+| **Study** | a desk |
+
+So a bedroom with a desk in it is a bedroom, and a kitchen with a dining table is a kitchen. The row reads "zone name · room", for example "Master · Bedroom", with the floor's name too in a house with more than one floor.
+
+A room then earns one star for each of five checks:
+
+| Star | The room has |
+| --- | --- |
+| Decor | at least one piece of decor for every 10 m² of floor (a 12 m² room needs two): plants, pictures, rugs, vases and the rest of the Decor category |
+| Window | a window on one of its own edges |
+| Lamp | a lamp, floor lamp or pendant light for the night |
+| No collisions | nothing in it that shows red |
+| Room to move | furniture covering under 70 % of its floor (rugs don't count) |
+
+Under a room that misses a star, "For more stars:" lists what it lacks, such as "more decor (a piece per 10 m²), a window on its walls". A zone whose furniture doesn't make a room yet gets no stars, and a line underneath says what makes one. The scores are worked out as you edit; nothing is saved, and they earn no achievements.
+
+![Room scores in the Statistics panel: four rooms named from their furniture, three with five stars and a study with three, and a hall that isn't a room yet](images/room-scores.png)
 
 ![The Statistics panel in the Manage tab](images/statistics.png)
 

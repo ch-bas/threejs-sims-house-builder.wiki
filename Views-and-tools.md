@@ -1,6 +1,6 @@
 # Views and tools
 
-This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
+This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (photo mode, distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
 
 None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The one exception is **Quality**, which this device remembers.
 
@@ -17,14 +17,14 @@ The row of buttons under the three modes (bottom right) holds, from left to righ
 | **Snap to grid** / **Snap off** | Dragged items land on a 0.5 m grid. Also **G**. |
 | **Enable sounds** / **Mute sounds** | Sound effects, below. |
 | **Show camera cones** / **Hide camera cones** | Security cameras' 3D vision cones. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]]. 3D only. |
-| **Show walkers** / **Hide walkers** | People who wander around the active floor. See [[Furnishing|Furnishing]]. 3D only. |
+| **Show walkers** / **Hide walkers** | People who go about their day on each storey you can see. See [[Furnishing|Furnishing]]. 3D only. |
 | **View options** (the eye) | Opens the View options menu, below. |
 
 A lit button means the feature is on. Buttons marked 3D only are disabled on the 2D plan, and their tooltip ends with "switch back to 3D view". On a phone, everything except Undo and Redo is in the **⋯** tray, together with a 2D / 3D switch (see [[Phones and tablets|Phones-and-tablets]]).
 
 ## The View options menu
 
-Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. Press **Esc** or click anywhere else to close the menu.
+Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **Photo mode** button sits at the right of the View heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
 
 **View**
 
@@ -42,6 +42,19 @@ Press the eye button to open it. It has two groups of switches, each showing whe
 **Quality**
 
 - **Auto**, **Low**, **Medium** or **High**: see [Render quality](#render-quality) below.
+
+### Photo mode
+
+Photo mode saves a clean picture of the 3D view, without any of the editor's panels.
+
+1. Open **View options** and press **Photo mode** (beside the View heading). The menu closes and every panel, pill and chip disappears, leaving the house and a small shutter bar at the bottom: "Frame the shot", **Take photo** and **Done**.
+2. Frame the shot with the mouse or your fingers: drag to orbit, right-drag or two fingers to pan, the wheel or a pinch to zoom. The view is centred on the whole window while the panels are hidden, and dragging only moves the camera: nothing in the house can be picked or moved.
+3. Press **Take photo**. The browser downloads a PNG named after the house, such as `garden-cottage-photo.png`, at twice the screen's resolution (a 1440 × 900 window gives a 2880 × 1800 picture; the longer side is capped at 4096 pixels, 3072 on a phone). Take as many as you like.
+4. Press **Done** or **Esc** to bring the editor back, with the keyboard focus on View options.
+
+![Photo mode: the HUD hidden, the house framed, and the shutter bar at the bottom](images/photo-mode.png)
+
+While photo mode is on, the editor's keyboard shortcuts are switched off, so a stray key can't change the house; only **Tab**, **Enter** and **Space** on the shutter bar's buttons and **Esc** work. During a walkthrough the walking keys still work too, so you can take a photo from inside the house. Photo mode is 3D only: on the 2D plan its button is disabled ("Photo mode — switch back to 3D view"). For a picture with the panels in it, use **Manage → Camera → Screenshot PNG**; see [[Export and print|Export-and-print]].
 
 ### Distance tool
 

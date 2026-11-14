@@ -11,7 +11,7 @@ You start on an empty 8 m × 8 m lot with one storey, a road along the front and
 | Where | What it is |
 | --- | --- |
 | Top left | The **lot badge**: the house name, how many floors it has and which one you're on. The button beside it opens the side panels (also **P**). |
-| Top centre | **Stats**: items, floors, room size, cost against the $25,000 budget, and the save status ("Saved just now", or a warning if saving fails). |
+| Top centre | **Stats**: items, floors, room size, cost against the house's funds ($25,000 to start), and the save status ("Saved just now", or a warning if saving fails). |
 | Top right | The **floor pill** (one button per floor, **+** to add one, **All** to show every floor) and the **walls pill**: the **2D** switch, then **Up**, **Cut** or **Down**. |
 | Bottom left | **Build Tools**, called **Furniture** in FURNISH: the categories for the current mode (its header arrow folds it away), and the **Camera** pad. |
 | Bottom centre | The **catalogue strip** for the chosen category, a page at a time. |

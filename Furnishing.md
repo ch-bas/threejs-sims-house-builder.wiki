@@ -4,10 +4,24 @@ Furniture, fittings, garden pieces and people are all **items**: they come from 
 
 ## The catalogue
 
-There are 69 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
+There are 73 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
 
 - **FURNISH** mode shows the furniture categories in the **Furniture** panel and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
 - **Buy → Catalogue** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
+
+### Colours before you place
+
+Some items come in a few colours, and you choose before you place: the sofa, armchair, double bed, refrigerator, bar stool, microwave, washing machine and ceiling fan. Their tiles carry a row of small colour dots in the top-right corner, in the catalogue strip and in **Buy → Catalogue**. Click a dot to pick that colour; the ringed dot is the one the tile will place, whichever way you place it (a click, a drag or the keyboard). The pick stays on the tile until you change it, and a tile you haven't touched places its first colour. On a touch screen the dots would be too small for a finger, so the corner holds one round colour button instead: it shows the picked colour with the next one peeking out behind it, and each tap moves on to the next colour.
+
+![The seating tiles in the catalogue strip, with colour dots on the armchair, sofa and bar stool](images/catalogue-colours.png)
+
+After placing, the item editor offers the same colours again among its swatches, and any other colour still works. The dots stay out of the Tab order: from the keyboard, place the item, then pick its colour in the item editor.
+
+### New in the catalogue
+
+Four everyday pieces joined the catalogue in 1.33.0: a **Microwave** (it comes on its own base cupboard, because items stand on the floor), a **Washing Machine** (under Bathroom), a **Bar Stool** to set along a counter or an island, and a **Ceiling Fan**, which hangs from the ceiling like the pendant light. See the [[Catalogue|Catalogue]] for their sizes and prices.
+
+![A kitchen with the four new pieces: a microwave in the run, a washing machine at its end, bar stools at the island and a ceiling fan overhead](images/new-staples.png)
 
 ### How items look
 
@@ -48,7 +62,7 @@ Doors, windows and wall cameras snap to the nearest wall whichever way you place
 
 ### The budget
 
-The house has a $25,000 budget. The header shows the running cost. Normally the budget only advises: a purchase that would take you over it asks before going ahead, and you can say yes. Switch on the **hard budget** to play it as a game instead: you can't buy what you can't afford, and Demolish sells things back at 80 %. See [[Budget|Budget]].
+Each house has its own funds, $25,000 unless you set them yourself. The header shows the running cost against them. Normally the budget only advises: a purchase that would take you over it asks before going ahead, and you can say yes. Switch on the **hard budget** to play it as a game instead: you can't buy what you can't afford, and Demolish sells things back at 80 %. See [[Budget|Budget]].
 
 ## Selecting
 
@@ -161,9 +175,14 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 
 ![Five placed people, each dressed differently, in a furnished living room](images/people-dressed.png)
 
-- **Show walkers** (the person button in the mode panel) adds three people, each dressed differently, who wander around the active floor. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, and idle or chat for a moment; now and then they dance, reach for something or pick something up instead. They walk on afterwards.
-- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. They sit at the same height as you do in the walkthrough, and a resized seat raises you both. Each place takes one walker; a sofa or bench has places for more than one, side by side. Corner sofas aren't used. Moving or removing the seat stands the sitter up.
-- **Walkers give way to each other.** A walker with someone just ahead stops, waits a moment, then carries on or heads somewhere else.
+- **Show walkers** (the person button in the mode panel) adds three people to each storey you can see, each dressed differently, who wander around it. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, and idle or chat for a moment; now and then they dance, reach for something or pick something up instead. They walk on afterwards.
+- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, or the end of a bed, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. They sit at the same height as you do in the walkthrough, and a resized seat raises you both. Each place takes one walker; a sofa or bench has places for more than one, side by side. Corner sofas aren't used. Moving or removing the seat stands the sitter up.
+- **Walkers give way to each other.** A walker with someone just ahead stops, waits a moment, then carries on or heads somewhere else. In EXPLORE they treat you the same way; see [[Walkthrough|Walkthrough]].
+- **Walkers have needs.** Each walker gets hungry, tired and bored as time passes. Once a need runs below half, the walker goes to something that meets it: hungry, to the **refrigerator** or the **stove**, where it reaches in; tired, to the **sofa** or the end of a **bed**, where it sits a while longer; bored, to the **TV** (it sits in a seat facing the TV, or stands in front of it if no seat faces it) or the **bookshelf**, where it takes a book. The more pressing the need and the nearer the thing, the likelier the walker picks it, and it won't head for a spot another walker, or you, already holds. A use that runs its course meets the need, and a walker whose needs are all met just wanders as before. Needs aren't shown anywhere and aren't saved: they're there to make the house look lived in, and a floor without a fridge, sofa or TV simply sees more wandering.
+
+![A walker at the refrigerator in the kitchen](images/walkers-needs.png)
+
+- **Walkers belong to their storey.** In a house with more than one floor, each storey keeps its own walkers. Switching floors, climbing the stairs in EXPLORE or changing a storey's height doesn't make them vanish and reappear: a storey that isn't shown keeps its walkers where they were, hidden, and they carry on when it shows again. Only deleting the storey, filling it so there's no free floor, or turning the walkers off removes them.
 - Walkers aren't items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
 
 ![Three walkers finding their way round a furnished ground floor](images/walkers.png)
@@ -173,8 +192,8 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 ### Lamps, Wi-Fi and cameras
 
 - **Lamps** (Lamp, Floor Lamp, Pendant Light, Lamppost) light up at night. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
-- **Wi-Fi access points** show their signal range as rings, and **security cameras** (FURNISH → Security) show a vision cone that turns red when furniture or a person is inside it. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
+- **Wi-Fi access points** show their signal range as rings, and **security cameras** (FURNISH → Security) show a vision cone that turns red when furniture or a person is inside it, a walker or you in EXPLORE. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Statistics and achievements
 
-**Manage → Statistics** sums up items, areas, coverage, cost against the budget, and cost by category, zone and floor. **Manage → Achievements** has 15 to unlock. Both are described on [[Achievements and statistics|Achievements-and-statistics]].
+**Manage → Statistics** sums up items, areas, coverage, cost against the budget, and cost by category, zone and floor. It also names the room each zone makes and gives it up to five stars. **Manage → Achievements** has 15 to unlock. Both are described on [[Achievements and statistics|Achievements-and-statistics]].

@@ -67,7 +67,7 @@ A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and wi
 - It keeps the structure and the garden: **doors, windows, cameras, stairs and outdoor items** stay where they are, including the door of a recessed entrance. Only the furniture and decor are replaced.
 - The new furniture is fitted around what stays, clear of the stairwells, the porch and the interior walls, and no picture is hung across the porch opening.
 - If the floor has furniture to replace, it asks "Replace the furniture on this floor with a surprise layout?" first.
-- It stays within what's left of the $25,000 budget after the other floors and what it keeps (and, under the [[hard budget|Budget]], after what selling back has lost): it picks a set you can afford, or decor only. If that would still go over, it asks "Place it anyway?" as a catalogue buy does; under the hard budget it says "Over budget" and plays the refused sound.
+- It stays within what's left of the house's funds ($25,000 unless you've set them) after the other floors and what it keeps (and, under the [[hard budget|Budget]], after what selling back has lost): it picks a set you can afford, or decor only. If that would still go over, it asks "Place it anyway?" as a catalogue buy does; under the hard budget it says "Over budget" and plays the refused sound.
 - Under the hard budget, the furniture it replaces is sold back at 80 %, as if you had demolished it.
 - Press it again for a different result; Undo brings back what was there.
 

@@ -119,8 +119,20 @@ The walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and **
 | Put a room stamp back | Esc |
 | Stop the distance tool (View options) | Esc |
 | Stop drawing zones, which also takes the handles off a zone | Esc |
+| Apply the length typed while calibrating a traced plan | Enter |
+| Close the calibration's length field and pick the points again | Esc |
 
 With a wall started, digits go to the length field, so **2** types a 2 instead of switching to the plan. See [[Rooms and zones|Rooms-and-zones]].
+
+## Photo mode
+
+| Action | Keys |
+| --- | --- |
+| Move between Take photo and Done | Tab / Shift+Tab |
+| Press the focused button | Enter or Space |
+| Leave photo mode | Esc |
+
+Every other shortcut is off while photo mode is on, except the walking keys during a walkthrough. See [[Views and tools|Views-and-tools]].
 
 ## Walkthrough
 

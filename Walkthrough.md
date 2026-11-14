@@ -1,6 +1,6 @@
 # Walkthrough
 
-**EXPLORE** mode puts you inside the house at eye height. You can walk from room to room, climb the stairs, go out of the front door and look round the street. It works with a keyboard and mouse, and on phones and tablets with touch controls.
+**EXPLORE** mode puts you inside the house at eye height. You can walk from room to room, with the doors opening as you come, climb the stairs, go out of the front door and look round the street. It works with a keyboard and mouse, and on phones and tablets with touch controls.
 
 ![Walking through the living room in EXPLORE mode](images/walkthrough.png)
 
@@ -30,6 +30,14 @@ While you walk, a few hints sit over the view:
 - **PgUp** and **PgDn** change floor without walking. Going up you land at the top of the stairs; going down, at the foot of the flight, facing away from it. Picking a floor in the floor pill, or the floor buttons beside the thumb stick on a touch screen, does the same.
 - Indoors you see your own storey. Near the stairs the storeys above and below are drawn too, so you can look up and down the flight. Stairwells are lined, so you look up a shaft rather than at the sky.
 - Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over. At night a room with a lamp on fills with a soft warm light while you stand in it.
+
+## Doors
+
+Doors open for you. Walk up to one and, once you're within about 1.8 m, it swings open away from you, so it never swings into your face; by the time you reach the doorway it stands fully open. Walk on and it shuts again behind you. That works for interior doors and outside doors alike, and from either side: a door swings the way you're going.
+
+![Walking up to an interior door in EXPLORE: it has swung open away from the walker, into the room beyond](images/door-open.png)
+
+Doors only move while you walk. In DESIGN and FURNISH, on the 2D plan, in the exports and in the GLB they are always shut, and leaving EXPLORE shuts any door that was open. With the system's "reduce motion" setting on, a door opens and shuts in one step instead of swinging.
 
 ## Outside
 
@@ -67,8 +75,10 @@ See [[Phones and tablets|Phones-and-tablets]].
 - Lower storeys have a ceiling. Under a roof, the attic ceiling on the top storey is plain plaster just under the roof, not the underside of the shingles, and each dormer opens into the room, so you can see its window from inside.
 - Every template has a front door and windows, so you can walk out of any of them onto the lot.
 - On a low attic or loft, pictures and curtains hang below the ceiling instead of poking through it. See [[Furnishing|Furnishing]].
-- Camera cones hide with their storey while you walk, and no longer show through floors and ceilings.
-- If the walkers are on, they keep wandering, sitting down and giving way to each other on the floor you're on. They don't block you or step aside for you: you walk through them. See [[Furnishing|Furnishing]].
+- Camera cones hide with their storey while you walk, and don't show through floors and ceilings.
+- If the walkers are on, they keep going about their day while you walk: wandering, sitting down, giving way, and going to the fridge, the sofa or the TV when they need to (see [[Furnishing|Furnishing]]). You and they are solid to each other: you can't walk through a walker, and a walker never walks into you, but waits a moment and then goes round you. Nobody takes a seat someone else is sitting in, so a walker won't sit on top of you, and you can't sit where a walker sits. A walker who is in your way on the way to or from a seat steps aside after a couple of seconds.
+- Walkers belong to their storey. Climbing the stairs, pressing PgUp or PgDn or switching floors doesn't make them vanish and reappear somewhere else: the walkers on the floor you left carry on where they were when you come back.
+- Security cameras spot you, as they spot the walkers: a camera's cone turns red when you walk into it. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Standing still costs nothing: the view only redraws when you move or something in it does. Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
 - Keys typed into a search field stay in that field: on a touch walk, Esc doesn't leave EXPLORE and E doesn't sit you down.
 
@@ -89,5 +99,5 @@ EXPLORE is for looking around, whichever view you're in. Controls that would cha
 
 ## Limitations
 
-- The Screenshot PNG button is disabled while you walk.
+- The Screenshot PNG button is disabled while you walk. For a picture without the HUD, use photo mode from the View options menu before you start; see [[Views and tools|Views-and-tools]].
 - Neighbours are scenery: you walk round them, not into them.

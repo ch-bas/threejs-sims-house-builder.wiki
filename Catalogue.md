@@ -1,18 +1,19 @@
 # Catalogue
 
-Every item in the editor, by category, with its starting size (width × depth × height, in metres) and price. You can resize and recolour any of them after placing it. For how to place, move and edit items, see [[Furnishing|Furnishing]].
+Every item in the editor, by category, with its starting size (width × depth × height, in metres) and price. You can resize and recolour any of them after placing it. Items marked "Colours" offer a choice of colour on their tile before you place them (see [[Furnishing|Furnishing]]). For how to place, move and edit items, see [[Furnishing|Furnishing]].
 
 **Where to find them**: in **FURNISH** mode the Furniture panel lists the furniture categories and the catalogue strip shows the chosen category's items. **DESIGN → Openings** has the Structure items. **Buy → Catalogue** in the side panel lists everything with a search box and category chips. The Build Tools label for Electronics is **Tech**.
 
 ## Seating
 
-| Item | Size | Price |
-| --- | --- | --- |
-| Chair | 0.5 × 0.5 × 0.8 | $75 |
-| Dining Chair | 0.45 × 0.45 × 0.9 | $95 |
-| Armchair | 0.9 × 0.9 × 0.85 | $280 |
-| Sofa | 2.0 × 0.9 × 0.8 | $650 |
-| Bench | 1.4 × 0.4 × 0.45 | $150 |
+| Item | Size | Price | Notes |
+| --- | --- | --- | --- |
+| Chair | 0.5 × 0.5 × 0.8 | $75 | |
+| Dining Chair | 0.45 × 0.45 × 0.9 | $95 | |
+| Armchair | 0.9 × 0.9 × 0.85 | $280 | Colours: tan, dove grey, mustard. |
+| Sofa | 2.0 × 0.9 × 0.8 | $650 | Colours: slate, sand, forest, rust. |
+| Bench | 1.4 × 0.4 × 0.45 | $150 | |
+| Bar Stool | 0.4 × 0.4 × 0.75 | $85 | New in 1.33.0. Colours: charcoal, oak, red. |
 
 The sofa can be a standard, **L** or **U** shape (item editor: **Std**, **L**, **U**). Chairs tuck under tables without counting as a collision.
 
@@ -28,12 +29,12 @@ The sofa can be a standard, **L** or **U** shape (item editor: **Std**, **L**, *
 
 ## Bedroom
 
-| Item | Size | Price |
-| --- | --- | --- |
-| Double Bed | 2.0 × 1.6 × 0.6 | $800 |
-| Nightstand | 0.5 × 0.4 × 0.6 | $120 |
-| Wardrobe | 1.4 × 0.6 × 2.1 | $540 |
-| Dresser | 1.2 × 0.5 × 0.9 | $380 |
+| Item | Size | Price | Notes |
+| --- | --- | --- | --- |
+| Double Bed | 2.0 × 1.6 × 0.6 | $800 | Colours: linen, sage, navy. |
+| Nightstand | 0.5 × 0.4 × 0.6 | $120 | |
+| Wardrobe | 1.4 × 0.6 × 2.1 | $540 | |
+| Dresser | 1.2 × 0.5 × 0.9 | $380 | |
 
 ## Storage
 
@@ -44,22 +45,24 @@ The sofa can be a standard, **L** or **U** shape (item editor: **Std**, **L**, *
 
 ## Kitchen
 
-| Item | Size | Price |
-| --- | --- | --- |
-| Refrigerator | 0.7 × 0.7 × 1.8 | $1,200 |
-| Stove | 0.7 × 0.65 × 0.9 | $850 |
-| Dishwasher | 0.6 × 0.6 × 0.85 | $700 |
-| Kitchen Sink | 0.9 × 0.6 × 0.9 | $450 |
-| Counter | 1.2 × 0.6 × 0.9 | $280 |
+| Item | Size | Price | Notes |
+| --- | --- | --- | --- |
+| Refrigerator | 0.7 × 0.7 × 1.8 | $1,200 | Colours: white, steel, black. |
+| Stove | 0.7 × 0.65 × 0.9 | $850 | |
+| Dishwasher | 0.6 × 0.6 × 0.85 | $700 | |
+| Kitchen Sink | 0.9 × 0.6 × 0.9 | $450 | |
+| Counter | 1.2 × 0.6 × 0.9 | $280 | |
+| Microwave | 0.6 × 0.5 × 1.25 | $260 | New in 1.33.0. On its own base cupboard. Colours: silver, black, white. |
 
 ## Bathroom
 
-| Item | Size | Price |
-| --- | --- | --- |
-| Toilet | 0.4 × 0.7 × 0.8 | $220 |
-| Bathtub | 1.7 × 0.8 × 0.55 | $950 |
-| Shower | 0.9 × 0.9 × 2.1 | $680 |
-| Bathroom Sink | 0.6 × 0.45 × 0.85 | $280 |
+| Item | Size | Price | Notes |
+| --- | --- | --- | --- |
+| Toilet | 0.4 × 0.7 × 0.8 | $220 | |
+| Bathtub | 1.7 × 0.8 × 0.55 | $950 | |
+| Shower | 0.9 × 0.9 × 2.1 | $680 | |
+| Bathroom Sink | 0.6 × 0.45 × 0.85 | $280 | |
+| Washing Machine | 0.6 × 0.6 × 0.85 | $550 | New in 1.33.0. Colours: white, graphite. |
 
 ## Electronics (Tech)
 
@@ -69,6 +72,7 @@ The sofa can be a standard, **L** or **U** shape (item editor: **Std**, **L**, *
 | Computer | 0.5 × 0.5 × 0.5 | $950 | Can sit on a desk. |
 | Lamp | 0.3 × 0.3 × 1.5 | $110 | Lights up at night; can stand on a table. |
 | Floor Lamp | 0.35 × 0.35 × 1.7 | $180 | Lights up at night. |
+| Ceiling Fan | 1.2 × 1.2 × 0.45 | $160 | New in 1.33.0. Hangs from the ceiling like the pendant light. Colours (the blades): walnut, white, black. |
 | Wi-Fi AP | 0.2 × 0.2 × 0.1 | $140 | Coverage rings, 10 m range to start; can sit on a table. |
 | Router | 0.3 × 0.2 × 0.1 | $160 | No coverage. |
 | CCTV Camera | 0.15 × 0.15 × 0.2 | $230 | The older camera: round coverage rings, no cone. |
@@ -147,4 +151,4 @@ In **DESIGN → Openings**.
 
 See [[Floors and stairs|Floors-and-stairs]] and [[Building the house|Building-the-house]].
 
-That's 69 catalogue entries in 12 categories (Security counts its one camera entry; the type menu and model list sit on top of it).
+That's 73 catalogue entries in 12 categories (Security counts its one camera entry; the type menu and model list sit on top of it).

@@ -21,7 +21,7 @@ Add the builder to your home screen (Android: the browser menu, then **Install a
 From top to bottom:
 
 1. **Tool chips**: the Build Tools categories for the current mode (Openings and Walls in DESIGN, furniture categories in FURNISH).
-2. **Catalogue row**: tiles with each item's name and price, scrolling sideways.
+2. **Catalogue row**: tiles with each item's name and price, scrolling sideways. A tile that comes in several colours has a round **colour button** in its top-right corner (see below).
 3. **Mode bar**: **Undo**, **Redo**, **EXPLORE / DESIGN / FURNISH**, and **⋯**.
 
 At the top of the screen are the panels button (which opens the side panels full-screen), the floor buttons with **+** and **All**, and the walls pill (**Up**, **Cut**, **Down**). On a phone the pill has no 2D switch; that one is in the tray.
@@ -30,7 +30,7 @@ At the top of the screen are the panels button (which opens the side panels full
 
 **⋯** folds out the rest of the controls above the mode bar: the cost with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, vibration (on phones that can vibrate), camera cones, walkers and View options.
 
-While the [[hard budget|Budget]] is on, the funds left stay on the dock as a row of their own above the mode bar, with the switch beside them, so you can see why a tile is greyed out without opening the tray.
+While the [[hard budget|Budget]] is on, the funds left stay on the dock as a row of their own above the mode bar, with the switch beside them, so you can see why a tile is greyed out without opening the tray. The **Funds** field joins that line when you open **⋯**, reading for example "$4,005 LEFT · Hard budget · $8,000" (on a narrow phone the field wraps to a line of its own). Tap it to type new funds; the number pad opens. See [[Budget|Budget]].
 
 ## Camera buttons and gestures
 
@@ -46,6 +46,7 @@ Two fingers on an item wait a moment to see what you mean: a clear twist turns t
 ## Adding and editing items
 
 - **Tap** a catalogue tile to pick the item up. A see-through copy appears in the middle of the view, cyan where it fits and red where it would collide; a hint at the top says "Tap to place the Sofa". **Tap** the lot (or drag your finger to aim and lift it) to place it there, or press **Cancel** on the hint to put it back. Doors and windows snap to the nearest wall. A second finger cancels the tap, so a pinch never places anything. See [[Furnishing|Furnishing]].
+- **Colours**: on a touch screen, a tile with colours shows one round button in its corner instead of the small dots a mouse gets. It shows the colour the tile will place, with the next colour peeking out behind; each tap moves on to the next one. Then tap the tile itself to pick the item up in that colour. This works on phones and touch tablets alike. See [[Furnishing|Furnishing]].
 - **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre, Demolish), so the item stays in view. Tap or swipe up the handle for the size sliders and colours. The handle, **Close**, the colour controls and the sliders are finger-sized.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
 - New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. On a locked item, the sheet says so under the name, which is why Rotate and Centre are off. See [[Furnishing|Furnishing]].
@@ -112,7 +113,13 @@ Press **EXPLORE** in the mode bar to walk through the house by touch:
 - When a chair, sofa or bed is in reach, a **Sit** button appears at the bottom right; it becomes **Stand** while you sit. Sitting turns you to face the TV.
 - The bar at the top shows the floor and the time, with **✕** to leave. **Tap the clock** to move the time on an hour. Leaving takes you back to the mode you came from.
 
-Walk onto the stairs to climb them, or use the floor buttons. Walk through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+Walk onto the stairs to climb them, or use the floor buttons. Doors swing open as you come up to them. Walk through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+
+## Photo mode and calibration by touch
+
+**Photo mode** is in **View options**, in the **⋯** tray. With the HUD hidden, one finger orbits and a pinch zooms; tap **Take photo** to save the picture, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
+
+To **calibrate a traced plan**, open the side panels, press **Calibrate scale** in Room Settings and tap the two points on the plan; a drag between taps pans, as usual. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 
 ![Walking on a phone: the floor, clock and leave button at the top, the thumb stick and the floor buttons at the bottom left](images/walk-touch.png)
 

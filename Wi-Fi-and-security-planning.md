@@ -53,7 +53,7 @@ Like every item, a new camera is locked: press **Unlock** before moving, turning
 
 Each camera projects a cone: a wedge on the floor, a faint light volume from the lens, and a scan line that sweeps from side to side across the field of view.
 
-- The cone is **cyan** while nothing is in view. When furniture or a walker comes inside it, it turns **red**, the wedge pulses faster and the scan line flares as it passes over the target.
+- The cone is **cyan** while nothing is in view. When furniture, a walker or you (walking in EXPLORE) come inside it, it turns **red**, the wedge pulses faster and the scan line flares as it passes over the target.
 - Rugs, doors, windows and other cameras don't trigger it, and a camera only sees items on its own floor.
 - The cone isn't blocked by walls or furniture, so it shows what the camera could cover, not exactly what it would see.
 - The light volume is faint enough not to wash a wall white where it meets one. The sweep runs at a steady 30 frames a second and pauses while the tab is hidden.

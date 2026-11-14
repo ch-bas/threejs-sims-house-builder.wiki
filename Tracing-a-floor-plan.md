@@ -7,7 +7,7 @@ If you have a drawing of the house (a plan from a property listing, a scan, a ph
 ## Adding the image
 
 1. Open the side panels (**P**) and go to **Build → Room Settings**.
-2. First set **Width** and **Depth** to the house's real size, so the drawing is stretched over the right area.
+2. Set **Width** and **Depth** to the house's real size. The drawing is then fitted over that area; if you know one real length on the drawing, you can scale it exactly instead (see [Scaling the plan from a known length](#scaling-the-plan-from-a-known-length)).
 3. Under **Floor Plan Image**, press **📤 Upload Floor Plan** and pick an image file (PNG, JPG and so on).
 
 The panel then says "✓ Floor plan uploaded" and shows the controls below. The image lies on the **ground floor** only, under everything you place.
@@ -19,12 +19,30 @@ Large images are scaled down on upload so their longest side is at most 1500 pix
 ![The Floor Plan Image controls in Room Settings, with the 3D displacement effect on](images/floor-plan-panel.png)
 
 - **Opacity**: 0–100 % in 5 % steps, 50 % to start. Lower values let the floor colour show through, which helps when you're placing furniture; higher values make the drawing easier to trace.
-- **Fit Mode** decides how the image fills the floor, with a hint under the list:
+- **Calibrate scale**: scales the drawing from a length you know. See the next section. Once the drawing is scaled, the line above the button says how many image pixels make a metre, and the button reads **Measure again**.
+- **Fit Mode** decides how the image fills the floor, with a hint under the list. It's hidden while the drawing is scaled by calibration:
   - **Stretch (Fill Room)**: stretches the image to the whole floor, ignoring its proportions. Best when the drawing is cropped exactly to the outside walls.
   - **Cover (No Gaps)**: keeps the proportions and fills the floor, cropping whatever sticks out.
   - **Contain (Show All)**: keeps the proportions and shows the whole image, leaving gaps at the sides.
 - **Enable 3D Displacement Effect**: raises the floor in 3D according to the image's brightness, so the dark lines of a plan stand out in relief. This is a view setting: it's not saved, and it's off each time you open the editor.
 - **Remove Floor Plan**: takes the image off. Undo puts it back.
+
+## Scaling the plan from a known length
+
+A fit mode only stretches the drawing over the house. When the drawing has a dimension on it, or a wall whose length you know, you can scale it to the real size instead, and then slide it into place:
+
+1. In **Build → Room Settings**, under the floor plan's controls, press **📏 Calibrate scale**. The editor switches to the 2D plan of the ground floor, and a chip at the top says "Click two points a known distance apart (1 of 2)" ("Tap" on a touch screen).
+2. Click the two ends of the known length on the drawing, for example the ends of a dimension line or the two corners of a wall. Each point gets a ringed marker, and a dashed line joins them. You can still pan and zoom the plan between clicks.
+3. The chip asks for "Length between them, in metres". Type the real length (for example `6`) and press **Apply** or **Enter**.
+4. The drawing is scaled so that those two points are that far apart, keeping its proportions. The chip says "Drag the plan into place": drag the drawing until its walls sit on the house's walls, then press **Done**. **Measure again** on the chip goes back to step 2.
+
+While you calibrate, the drawing shows past the walls too, dimmed, so you can measure a dimension line printed in its margin and line up walls that fall outside the house. Once you press Done, it's clipped to the house again, as the floor is.
+
+![Calibrating on the 2D plan: two points picked on the drawing's 6.00 m dimension line, the length typed into the chip, and the part of the drawing outside the house shown dimmed](images/plan-calibration.png)
+
+Afterwards, Room Settings offers **Measure again**, **✋ Move** (back to dragging the plan into place) and **Fit to the house instead**, which drops the calibration and goes back to the fit mode. Each change is one undo step. The calibration is saved with the house, like the image, and the 3D floor, the 2D plan, the minimap and the printed blueprint all place the drawing the same way.
+
+Two points on the same spot, an empty length or one that isn't a number, or a length that would make the scale absurd (less than 0.1 mm or more than 1 m per image pixel) is refused with a notice saying why, and nothing changes.
 
 ## Tracing
 
