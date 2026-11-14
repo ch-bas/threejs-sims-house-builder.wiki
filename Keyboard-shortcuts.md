@@ -21,6 +21,21 @@ On a Mac, use **⌘** wherever this page says **Ctrl**. Letter keys work with Ca
 
 Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. See [[Furnishing|Furnishing]].
 
+## Selecting from the keyboard
+
+The 3D view and the 2D plan each take keyboard focus: Tab to them, or click them and press Tab. A cyan ring inside the edge shows that the scene has focus (a click alone never shows it).
+
+| Action | Keys |
+| --- | --- |
+| Select the next item on the floor | Tab |
+| Select the previous item | Shift+Tab |
+| Move into the selected item's editor | Enter |
+| Close the editor and go back to the scene (this clears the selection) | Esc |
+
+Tab walks the floor's items the way the plan reads: rows from the top (the street side) down, each from left to right. A screen reader hears the item's name and its place in the order, for example "Sofa selected, 4 of 12.", and whether it's locked. While you step, focus stays on the scene, so the arrow keys, **R**, **U** and **Delete** act on the item you've reached. Past the last item (or before the first) Tab leaves the scene as usual, so the keyboard is never trapped in it. While you're placing an item, Tab and Enter belong to the placement.
+
+![Keyboard selection: the 3D view with its focus ring and a selected sofa](images/keyboard-select.png)
+
 ## Selecting with the mouse
 
 | Action | Mouse |

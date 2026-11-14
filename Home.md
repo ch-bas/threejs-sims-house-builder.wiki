@@ -37,7 +37,7 @@ There is no account and no server: your house is saved in your browser, and you 
 
 | A street of neighbours | Night, with the lamps on |
 | --- | --- |
-| ![Party-wall neighbours and the street along the road](images/neighbours-street.png) | ![The house at night with lamps lit inside and out](images/night-lamps.png) |
+| ![Party-wall neighbours and the street along the road](images/neighbours-street.png) | ![The house at night with its lamps lit](images/night-lamps.png) |
 
 ## For contributors
 
@@ -49,4 +49,4 @@ The app is a Next.js 15 static export with React 18 and raw Three.js (no react-t
 - [[Development and testing|Development-and-testing]] — commands, CI, checking changes in a browser.
 - [[Releasing|Releasing]] — version bump, changelog, GitHub release, Pages deploy.
 
-The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.30.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.
+The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.31.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added.

@@ -27,7 +27,7 @@ While you walk, a few hints sit over the view:
 ## Stairs and floors
 
 - Walk onto a flight and you climb it step by step; the floor you're on becomes the active floor as you reach the landing. Walking down works the same way. You can't step onto a flight from the side half way up, or walk off a landing into the stairwell.
-- **PgUp** and **PgDn** change floor without walking. Going up you land at the top of the stairs; going down, at the foot of the flight, facing away from it. Picking a floor in the floor pill does the same.
+- **PgUp** and **PgDn** change floor without walking. Going up you land at the top of the stairs; going down, at the foot of the flight, facing away from it. Picking a floor in the floor pill, or the floor buttons beside the thumb stick on a touch screen, does the same.
 - Indoors you see your own storey. Near the stairs the storeys above and below are drawn too, so you can look up and down the flight. Stairwells are lined, so you look up a shaft rather than at the sky.
 - Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over. At night a room with a lamp on fills with a soft warm light while you stand in it.
 
@@ -43,18 +43,19 @@ Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and pr
 
 ## Time of day
 
-**[** and **]** move the clock back or forward an hour while you walk, so you can watch a room go from day to night. The clock at the top shows the time. Lamps light the rooms at night, and the weather keeps going outside the windows. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
+**[** and **]** move the clock back or forward an hour while you walk (on a touch screen, tap the clock to go forward an hour), so you can watch a room go from day to night. The clock at the top shows the time. Lamps light the rooms at night, and the weather keeps going outside the windows. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
 
 ## On a phone or tablet
 
 On a touch screen there's no pointer to lock:
 
 - **Drag** on the view with one finger to look around.
-- The **thumb stick** at the bottom left walks: push it the way you want to go. A light push walks slowly, a full push at walking speed.
+- The **thumb stick** at the bottom left walks: push it the way you want to go. A light push walks slowly, most of the way at walking speed, and right to the rim to **sprint**, as Shift does on a keyboard. The knob fills while you sprint, and you slow down again as soon as you ease off the rim.
+- In a house with more than one floor, **floor up** and **floor down** buttons sit beside the stick, doing what PgUp and PgDn do: you land at the stairs on the next floor. The button with no floor beyond it is greyed out.
 - A **Sit** button appears at the bottom right when a seat is in reach, and becomes **Stand** while you're sitting.
-- The bar at the top shows the floor, the time and "Drag to look", with an **✕** button that leaves the walkthrough.
+- The bar at the top shows the floor, the time and "Drag to look", with an **✕** button that leaves the walkthrough. **Tap the clock** to move the time on an hour, as **]** does.
 
-![Walking on a phone: the floor, clock and leave button at the top, the thumb stick at the bottom left](images/walk-touch.png)
+![Walking on a phone: the floor, clock and leave button at the top, the thumb stick with the floor buttons beside it at the bottom left](images/walk-touch.png)
 
 See [[Phones and tablets|Phones-and-tablets]].
 

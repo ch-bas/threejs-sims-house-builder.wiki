@@ -14,6 +14,7 @@ Turn on your system's "reduce motion" setting (on a Mac: System Settings → Acc
 - **The camera** stops as soon as you let go instead of gliding to a stop.
 - In the [[Walkthrough|Walkthrough]], sitting down and standing up happen in one step, without the ease.
 - The achievement notice and the saving icon don't pulse.
+- On an Android touch screen, nothing vibrates (see [[Phones and tablets|Phones-and-tablets]]).
 
 The editor follows the setting live: you don't need to reload. Everything else, including the weather, walkers and cones themselves, stays as you set it; see [[Lighting, weather and time of day|Lighting-weather-and-time]] and [[Views and tools|Views-and-tools]].
 
@@ -29,6 +30,7 @@ The glass panels are dark enough that their text stays readable over the grass, 
 - **With the panels open**, **Tab** reaches the item editor and notices with a button, and **Esc** closes the item editor before the panels.
 - **Focus** stays in a sensible place: it no longer drops to the top of the page after placing an item, Esc, Demolish, removing a row, closing the panels or pressing Undo on a notice. Closing a notice from the keyboard puts it back where it was.
 - The custom colour well and the set and zone name fields show a focus ring.
+- **Items in the scene** can be selected from the keyboard. Tab to the 3D view or the 2D plan (or click it and press Tab), and a cyan ring shows it has focus. **Tab** and **Shift+Tab** then step through the floor's items, row by row as the plan reads, and the arrow keys, **R**, **U** and **Delete** act on the one you reach. **Enter** moves into its editor. Past either end, Tab moves on out of the scene, so the keyboard is never trapped.
 - **Catalogue tiles** can be placed from the keyboard: Tab to a tile, Enter to place the item in the middle of the room, the arrow keys to position it. See [[Keyboard shortcuts|Keyboard-shortcuts]].
 - **P** opens and closes the side panels, and **2** switches between 3D and the [[2D plan|The-2D-plan]].
 
@@ -37,7 +39,8 @@ The full list is on [[Keyboard shortcuts|Keyboard-shortcuts]]. The walkthrough's
 ## Screen readers
 
 - Every field in the side panels has a name: Paint's tab rows, the wall, floor and roof colours, the search and filter boxes, the layout and floor names, and the room-shape width and depth sliders, which read out their size in metres.
-- The 3D view is announced as a picture, "3D view of *house name*", and the 2D plan as "Floor plan of *house name*, *floor*".
+- The 3D view is announced as "3D view of *house name*", and the 2D plan as "Floor plan of *house name*, *floor*", each with a description of the keys: "Tab and Shift+Tab step through the items on this floor. Enter opens the selected one." Both pass keys through to the editor rather than reading the page with them.
+- Each item reached with Tab is announced in a status line, for example "Sofa selected, 4 of 12.", with "Locked." on a locked item.
 - The panels button says whether the panels are open, and the side-panel tabs are announced as tabs, with the one that's open marked as selected.
 - The **2D** switch at the head of the walls pill is announced as "2D plan", pressed while the plan is showing.
 - Catalogue tiles say the item's name as well as its price. **Sloped site** and **Recessed entrance** are switches named after their label, the drawer's **All** button says whether it's on, and the floor buttons say the floor's name. Selected item colours are announced as selected.

@@ -33,7 +33,7 @@ Four catalogue items give off light from an hour before sunset:
 
 They start at 17:00 and go out at 07:00, an hour after sunrise, casting a warm light on the floor, walls and furniture around them. They fade in over the evening and reach full strength about 19:30, and fade out the same way before morning. Set the time to **Night** to see it best, with the walls on **Cut** so you can look inside.
 
-![Night, with a floor lamp, a table lamp and the pendant lit inside and the lamppost lit outside](images/night-lamps.png)
+![Night, with the floor lamp and the pendant lights lit over the dining table and in the kitchen](images/night-lamps.png)
 
 At night the house looks lived in, without any extra lights:
 

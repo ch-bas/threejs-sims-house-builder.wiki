@@ -25,14 +25,28 @@ The house never shrinks below half the size it would have on its own. If garden 
 
 The plan is measured once when you press and stays still while you drag, so dragging an item past the walls never rescales the plan under the pointer; it refits when you let go.
 
+## Zooming and panning
+
+The plan can be zoomed in, up to eight times its fitted size, to work on a small room or pick a small item on a phone.
+
+| To | With a mouse | By touch |
+| --- | --- | --- |
+| Zoom in or out | Scroll the wheel; the point under the pointer stays put | Pinch |
+| Pan | Drag empty floor once zoomed in | Two fingers, or drag empty floor with one once zoomed in |
+| Fit the whole plan again | Scroll all the way back out | Double-tap empty floor |
+
+A drag that starts on an item, a wall or a zone handle still edits it, so panning only happens from empty floor. A click or tap on empty floor clears the selection as before; a pan or a pinch keeps it. The zoom is only a view: it isn't saved, shared or undone, and the plan is fitted again each time you switch back to it. Opening the item sheet or turning the phone keeps the same spot in the middle. The minimap, the blueprint and the exports always show the whole plan.
+
+![The 2D plan zoomed in on a phone](images/plan-zoom-phone.png)
+
 ## Editing on the plan
 
-- **Click** to select, **Ctrl/⌘+click** to add to the selection, **Alt+click** for one member of a group.
+- **Click** to select, **Ctrl/⌘+click** to add to the selection, **Alt+click** for one member of a group. From the keyboard, **Tab** and **Shift+Tab** step through the floor's items with the plan focused; see [[Keyboard shortcuts|Keyboard-shortcuts]].
 - **Drag** to move, with the same snapping, wall settling, locking and single undo step as in 3D. A door or window dragged to another wall turns to that wall before you let go.
 - A drag that meets a locked item leaves it where it is and a notice says how to unlock it (see [[Furnishing|Furnishing]]).
 - **Drop** a catalogue tile straight onto the plan.
 - A drag released over a panel or off the plan is cancelled and the item goes back.
-- There's no pinch zoom on the plan; a second finger cancels a drag in progress.
+- A second finger cancels a drag in progress (the item goes back) and starts a pinch.
 
 ## Walls on the plan
 
@@ -44,7 +58,7 @@ Interior walls can be drawn, stamped, selected, moved and demolished on the plan
 - **Stamp**: press **Stamp Room** in the Room Stamp panel, then click to drop the room or drag to size it. The room shows as dashed walls, red where it can't land.
 - **Stop**: **Esc** ends the chain, and **Esc** again or **Walls** again leaves the tool.
 - **Select**: click or tap an interior wall where no item is in the way. It turns green with a round handle on each end, and the Paint panel opens for it, set to the side of the line you clicked. Outside walls are selected in 3D only.
-- **Move**: drag the wall to slide it, or a handle to move that end. In DESIGN mode with a mouse you can drag a wall straight away without selecting it first. Joined walls, doors, windows and hung decor come along, and it's one undo step. The plan stays still while you drag.
+- **Move**: drag the wall to slide it, or a handle to move that end. In DESIGN mode you can drag a wall straight away without selecting it first, with the mouse or one finger; it's selected when you let go. Joined walls, doors, windows and hung decor come along, and it's one undo step. The plan stays still while you drag. A move that would leave a picture, mirror, shelf or clock hanging over a door or window is refused, and a notice names both, for example "Painting would end up over Door: move one first."
 - **Demolish**: press **Demolish wall** in the Paint panel, or **Delete**. **Esc** clears the selection.
 
 Controls that only make sense in 3D (the walls pill's **Up**, **Cut** and **Down**, the **All** floors toggles, the minimap, walkers, camera cones and the time of day) are disabled on the plan, with a "switch back to 3D view" tooltip.

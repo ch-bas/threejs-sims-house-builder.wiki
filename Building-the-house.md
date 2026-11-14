@@ -23,7 +23,7 @@ The house is a rectangle of outside walls, or an L if you cut a corner out, spli
 
 When you cut a corner, on every floor:
 
-- Indoor items in the corner move to the nearest clear spot, and doors and windows settle on a wall that's left.
+- Indoor items in the corner move to the nearest clear spot, and doors and windows settle on a wall that's left. Pictures, mirrors, shelves and clocks move along their wall to a spot clear of doors and windows.
 - Interior walls stop at the corner's edge.
 - Zones are trimmed to the new shape. A zone with nothing left is removed.
 - Garden items stay where they are. The corner is outside, so a table or a tree can stand there.
@@ -31,6 +31,8 @@ When you cut a corner, on every floor:
 A notice says what moved, for example "Moved 3 items out of the cut corner. Removed 1 zone in the cut corner.", with **Undo**. Filling a corner in leaves any garden item there standing indoors, and the notice says that too.
 
 The whole editor follows the real outline: furniture, doors, walls, zones, Statistics areas, the walkthrough, the 2D plan and every export. The header's **Room** chip still shows the overall width and depth.
+
+Selecting an outside wall of an L-shaped house outlines every face that side's paint covers, including the short wall of the notch that faces the same way, so you can see what a colour will change before you pick it. Focusing the camera on a garden item standing in the notch keeps the camera out of the other wing.
 
 ### What an L-shaped house can't do
 
@@ -67,7 +69,7 @@ Doors and windows hide with their wall, on an L-shaped house too, so none is lef
 
 ## Interior walls and rooms
 
-In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
+In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. A move that would leave a picture, mirror, shelf or clock over a door or window is refused. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
 
@@ -75,7 +77,7 @@ In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, wi
 
 In DESIGN mode, press **Openings** and drag a **Door** or **Window** onto the lot. It snaps to the nearest wall, outside or interior, faces the right way and cuts its opening through the wall. Dragging it later slides it along walls in the same way.
 
-- Doors and windows are wall-mounted: **Centre** is disabled for them, and typed positions, Align or a group rotate always put them back on a wall.
+- Doors and windows are wall-mounted: **Centre** is disabled for them, and typed positions, Align or a group rotate always put them back on a wall. One dragged quickly past the end of its wall stops at that end.
 - A window's **Sill height** is in the size panel (Style tab, with the window selected). The hole in the wall always matches the window.
 - **Mirror** swings a door from the other jamb, in 3D and on the exported plans.
 

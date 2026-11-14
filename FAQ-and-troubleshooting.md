@@ -18,7 +18,7 @@ Yes, if you clear the site's data or cookies. Keep what matters with **Manage �
 They're 3D only. The 2D plan and the plan exports draw floors: walls, openings, items, stairs, zones and coverage. See [[Site and neighbours|Site-and-neighbours]] and [[Roof and dormers|Roof-and-dormers]].
 
 **How do I walk upstairs or out into the garden?**
-In EXPLORE, walk onto the stairs to climb them, or press PgUp and PgDn. Walk through any outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+In EXPLORE, walk onto the stairs to climb them, or press PgUp and PgDn (on a touch screen, the floor buttons beside the thumb stick). Walk through any outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
 
 **My achievements are gone.**
 Achievements are kept in the browser, not in the house, so a different browser or cleared site data starts them again. See [[Achievements and statistics|Achievements-and-statistics]].
@@ -32,13 +32,31 @@ No. The catalogue's items are built by the app. You can export the whole buildin
 It's locked. Items lock themselves when placed and after every drag. Select it and press **U** or **Unlock** in the item editor. See [[Furnishing|Furnishing]].
 
 **An item has turned red and see-through.**
-It overlaps another item, a wall, a stairwell opening, the porch or the cut corner of an L-shaped house ("Part of it is outside the room."), or (for a garden item) part of it is inside the house. Move it until the tint goes. The item editor and the Style tab say which, and the Placed Items list marks every colliding item with ⚠.
+It overlaps another item, a wall, a stairwell opening, the porch or the cut corner of an L-shaped house ("Part of it is outside the room."), or (for a garden item) part of it is inside the house. Move it until the tint goes. The item editor (in a red box at the top) and the Style tab say which, and the Placed Items list marks every colliding item with ⚠.
 
 **Can I draw walls on the 2D plan?**
 Yes. Press **Walls** in DESIGN mode and click or tap on the plan. Click an interior wall to select it, then use **Demolish wall** in the Paint panel or **Delete**. See [[Rooms and zones|Rooms-and-zones]].
 
 **How do I move a wall I've already drawn?**
-Select it and drag it, or drag the round handle on either end. Joined walls, doors, windows and hung decor come along, and one Undo takes it all back. In 3D the first press only selects the wall. See [[Rooms and zones|Rooms-and-zones]].
+Select it and drag it, or drag the round handle on either end. Joined walls, doors, windows and hung decor come along, and one Undo takes it all back. In 3D the first press only selects the wall; on the 2D plan in DESIGN mode you can drag it straight away, with the mouse or one finger. See [[Rooms and zones|Rooms-and-zones]].
+
+**A wall won't move: "Painting would end up over Door".**
+The move would leave a picture, mirror, shelf or clock hanging over a door or window. Move the decor or the opening first, then move the wall again.
+
+**The 2D plan is too small to tap on my phone.**
+Pinch to zoom in on the plan, drag empty floor to pan, and double-tap empty floor to fit it again. With a mouse, use the wheel. See [[The 2D plan|The-2D-plan]].
+
+**How do I turn an item on a touch screen?**
+Twist two fingers on it in 3D: it turns in 15° steps. Or press **Rotate** in the item sheet. A locked item has to be unlocked first.
+
+**Can I pick items without a mouse?**
+Yes. Tab to the 3D view or the plan, then **Tab** and **Shift+Tab** step through the floor's items and **Enter** opens the selected one's editor. See [[Keyboard shortcuts|Keyboard-shortcuts]].
+
+**How do I turn the vibration off?**
+On an Android phone or tablet, the vibration switch is beside the sound switch (in the **⋯** tray on a phone). iPhones and iPads never vibrate. See [[Phones and tablets|Phones-and-tablets]].
+
+**What happens if I switch windows in the middle of a drag?**
+The drag is cancelled and the item goes back to where it was, so it's never left stuck to the pointer.
 
 **How do I make a wall an exact length?**
 With the wall started, type the length and press Enter, or press **Type length** on the chip. See [[Rooms and zones|Rooms-and-zones]].

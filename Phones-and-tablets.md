@@ -24,7 +24,7 @@ At the top of the screen are the panels button (which opens the side panels full
 
 ### The ⋯ tray
 
-**⋯** folds out the rest of the controls above the mode bar: the cost with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, camera cones, walkers and View options.
+**⋯** folds out the rest of the controls above the mode bar: the cost with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, vibration (on phones that can vibrate), camera cones, walkers and View options.
 
 While the [[hard budget|Budget]] is on, the funds left stay on the dock as a row of their own above the mode bar, with the switch beside them, so you can see why a tile is greyed out without opening the tray.
 
@@ -35,8 +35,9 @@ Down the left edge are **Orbit**, **Pan**, **In**, **Out** and **Fit**. On a sho
 - One finger orbits; with **Pan** on, one finger pans instead.
 - Pinch to zoom, two fingers to pan.
 - **Fit** frames the house again.
+- **Twist** two fingers on an unlocked item to turn it in 15° steps, as **Shift+R** does on a keyboard. However long the twist, one Undo takes the whole turn back.
 
-A pinch that starts on a piece of furniture zooms the camera instead of dragging the furniture, and the camera never drifts while you drag an item.
+Two fingers on an item wait a moment to see what you mean: a clear twist turns the item, while a pinch, a spread or a slide zooms or pans the camera as usual. A pinch that starts off an item always moves the camera, and so do two fingers on a locked item, a door, a window or a wall camera. The camera never drifts while you drag an item.
 
 ## Adding and editing items
 
@@ -44,7 +45,13 @@ A pinch that starts on a piece of furniture zooms the camera instead of dragging
 - **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre, Demolish), so the item stays in view. Tap or swipe up the handle for the size sliders and colours. The handle, **Close**, the colour controls and the sliders are finger-sized.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
 - New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. On a locked item, the sheet says so under the name, which is why Rotate and Centre are off. See [[Furnishing|Furnishing]].
-- A drag that ends over the controls is cancelled and the item goes back. So is a drag when you turn the phone.
+- A drag that ends over the controls is cancelled and the item goes back. So is a drag when you turn the phone, or when you switch to another app mid-drag.
+
+## Vibration
+
+On an Android phone or tablet, the device gives a short buzz when you place an item, a lighter tick when a piece of furniture you drag snaps flush against an outside wall, and a double knock when something is refused. The sounds start off, so this is the feedback you feel under your finger. The **vibration** switch sits beside the sound switch (in the **⋯** tray on a phone) and turns it off for that device; the choice is remembered.
+
+iPhones and iPads don't let web pages vibrate, so they show no switch. Nothing buzzes with a mouse, or while the system's "reduce motion" setting is on.
 
 ## Walls on a phone
 
@@ -52,7 +59,7 @@ Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and ta
 
 For a room stamp, unfold Room Stamp and press **Stamp Room**. The chip says "Tap to place · drag to size": tap the floor to drop the room, or drag a finger from corner to corner.
 
-On the plan, tap an interior wall to select it; the target is wider than the wall. Paint unfolds for it, set to the side you tapped, with **Side A**, **Side B** and **Both**, and **Demolish wall** to remove it. Then drag the wall or its round end handles to move it: tap first, drag second. There's no Shift on a touch screen, so drawn and moved walls always keep the 15° steps and the 0.1 m grid.
+On the plan, tap an interior wall to select it; the target is wider than the wall. Paint unfolds for it, set to the side you tapped, with **Side A**, **Side B** and **Both**, and **Demolish wall** to remove it. In DESIGN mode, drag a wall with one finger to move it, even before it's selected; it's selected when you lift your finger. Drag a selected wall's round end handles to move one end. There's no Shift on a touch screen, so drawn and moved walls always keep the 15° steps and the 0.1 m grid.
 
 Zones have handles sized for fingers, and with **Draw zone** on a tap on an unnamed room names it: see [[Rooms and zones|Rooms-and-zones]].
 
@@ -62,7 +69,17 @@ Status messages and achievement toasts show one at a time near the top and never
 
 ## The 2D plan
 
-On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above the dock. There's no pinch zoom on the plan.
+On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above the dock.
+
+On a small screen a chair is only a few millimetres across, so the plan zooms:
+
+- **Pinch** to zoom in, up to eight times the fitted size, and move two fingers to pan.
+- Once zoomed in, **drag empty floor** with one finger to pan. A drag that starts on an item still moves the item.
+- **Double-tap empty floor** to fit the whole plan again.
+
+The zoom is only a view: it isn't saved and doesn't touch the house, and the plan is fitted again each time you come back to it. A tap on empty floor still clears the selection; a pan or a pinch keeps it.
+
+![The 2D plan zoomed in on a phone: the living room's furniture large enough to tap](images/plan-zoom-phone.png)
 
 On a tablet, as on a desktop, the **2D** switch sits at the head of the walls pill (top right): tap it to show the plan and again to go back to 3D. No keyboard needed. A phone on its side counts as a phone and keeps the switch in the tray.
 
@@ -77,6 +94,7 @@ On a touch tablet the desktop-style panels have larger targets. A computer with 
 - Pinch replaces the camera pad's zoom row.
 - A catalogue category that fits one page, such as Openings, shows no empty slots or Previous and Next buttons. The strip stays the same size, so the tools above it never move.
 - The walkthrough's thumb stick sits in the bottom-left corner, and the Sit and Stand button is on screen.
+- On a short tablet, such as one on its side, choosing the wall tool scrolls the left-hand column so the whole **Room Stamp** panel shows above the build tools; Paint is a scroll away.
 
 On any touch screen, phones included, the buttons in the side panels are 44 px rows, and the floor list says to tap the pencil to rename a floor.
 
@@ -85,18 +103,19 @@ On any touch screen, phones included, the buttons in the side panels are 44 px r
 Press **EXPLORE** in the mode bar to walk through the house by touch:
 
 - **Drag** on the view with one finger to look around.
-- The **thumb stick** at the bottom left walks: push it the way you want to go, a little for a slow walk, all the way for full speed.
+- The **thumb stick** at the bottom left walks: push it the way you want to go, a little for a slow walk, most of the way for walking speed. Push it right to the rim to **sprint**, as Shift does on a keyboard; its knob fills while you sprint.
+- In a house with more than one floor, **floor up** and **floor down** buttons sit beside the stick. They take you to the stairs on the next floor, like PgUp and PgDn.
 - When a chair, sofa or bed is in reach, a **Sit** button appears at the bottom right; it becomes **Stand** while you sit. Sitting turns you to face the TV.
-- The bar at the top shows the floor and the time, with **✕** to leave. Leaving takes you back to the mode you came from.
+- The bar at the top shows the floor and the time, with **✕** to leave. **Tap the clock** to move the time on an hour. Leaving takes you back to the mode you came from.
 
-Walk onto the stairs to climb them, or tap a floor button at the top to land at the stairs on that floor. Walk through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
+Walk onto the stairs to climb them, or use the floor buttons. Walk through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
 
-![Walking on a phone: the floor, clock and leave button at the top, the thumb stick at the bottom left](images/walk-touch.png)
+![Walking on a phone: the floor, clock and leave button at the top, the thumb stick and the floor buttons at the bottom left](images/walk-touch.png)
 
 ## What needs a desktop
 
 - Multi-select uses Ctrl/⌘+click, and copy/paste and most shortcuts need a keyboard.
-- In the walkthrough, changing the time with [ and ] needs a keyboard; on a touch screen, set the time before you start.
+- In the walkthrough, the clock moves forward only: tap it to go on an hour at a time. Going back needs the [ key, or setting the time before you start.
 
 ## How a phone draws the house
 

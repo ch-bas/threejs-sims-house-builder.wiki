@@ -36,6 +36,8 @@ The keys, all prefixed `standalone-room-organizer-`:
 
 `lib/storage-meter.ts` sorts every key into a tenant for **Manage → Storage & backup**. `other` is whatever another project wrote: GitHub Pages serves many projects from one origin, and they share the quota.
 
+The meter re-measures when something in this tab changes what it counts. Restore points and custom sets already published a change signal; since 1.31.0 `lib/library.ts` does too (`subscribeLibrary`), after every library save and delete, so a layout saved in Saved Layouts shows in the meter straight away. A backup restore writes many library entries, so it wraps them in `batchLibraryChanges` and the meter measures once at the end. A new writer whose size the meter shows should publish the same kind of signal.
+
 ### Eviction order
 
 **Restore points are the lowest-priority tenant.** The main save, the library, the paste-board and custom sets all write through `setItemEvictingSnapshots` (`lib/version-history.ts`), which on a quota error drops restore points oldest-first and retries. Never add a writer that can fill the quota without yielding the same way.

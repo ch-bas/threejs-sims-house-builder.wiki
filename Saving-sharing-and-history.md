@@ -85,7 +85,7 @@ A house that crashes the editor is never saved over the last good one, so a relo
 
 ![The Storage & backup card: a usage bar, a size per part, saved layouts with delete buttons, and the Backup buttons](images/storage-backup.png)
 
-- The bar and the list show how much is used, split into the open house, saved layouts, restore points, recovery copies, received houses, custom sets, settings and other sites on this address. GitHub Pages serves many projects from one address, and they share the storage. A warning appears when it's nearly full.
+- The bar and the list show how much is used, split into the open house, saved layouts, restore points, recovery copies, received houses, custom sets, settings and other sites on this address. GitHub Pages serves many projects from one address, and they share the storage. A warning appears when it's nearly full. The meter updates as soon as you save or delete a layout, and once after a backup restore.
 - **Saved layouts** lists each one with its size and a delete button.
 - **Delete all restore points** frees their space, after asking. Saved layouts and the open house are kept.
 

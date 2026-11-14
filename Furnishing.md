@@ -53,6 +53,7 @@ The house has a $25,000 budget. The header shows the running cost. Normally the 
 ## Selecting
 
 - **Click** an item to select it. **Ctrl/⌘+click** adds or removes items from the selection.
+- From the keyboard, focus the 3D view or the plan and press **Tab** or **Shift+Tab** to step through the floor's items; **Enter** moves into the item editor. See [[Keyboard shortcuts|Keyboard-shortcuts]].
 - **Esc** clears the selection. **F** frames the selected item.
 - With more than one item selected, a chip at the top of the view offers **Copy**, **Group**, **Ungroup** and **Save as set**, and the side panel shows an **Align** card.
 
@@ -87,7 +88,8 @@ A locked item says so, and says what to do. The item editor shows "Locked in pla
 - **Drag** an unlocked item. With several items selected, dragging any one of them moves them all by the same amount; locked members stay put.
 - **Arrow keys** nudge by 0.1 m, or 1 m with **Shift**.
 - **R** rotates by 90°, **Shift+R** by 15°. With several items selected, each one turns; doors and windows in the selection stay on their walls.
-- Releasing a drag over a panel, or off the canvas, cancels it and puts the item back.
+- On a touch screen, **twist two fingers** on an unlocked item in 3D to turn it in 15° steps; one Undo takes the whole twist back. A pinch or a slide still moves the camera. See [[Phones and tablets|Phones-and-tablets]].
+- Releasing a drag over a panel, or off the canvas, cancels it and puts the item back. So does switching to another window or app in the middle of a drag, so the item is never left stuck to the pointer.
 - Each drag, nudge or turn is one undo step.
 
 ### Snapping
@@ -99,9 +101,13 @@ A locked item says so, and says what to do. The item editor shows "Locked in pla
 
 Items that overlap each other, poke through a wall or interior wall, sit over a stairwell or stand in the porch turn red and see-through. The Placed Items list (Buy tab) marks them with a red row and ⚠, and the stats count them.
 
-The item editor and the Style tab say why: "It overlaps the Sofa.", "Part of it is outside the room.", "It stands in the porch, which is outside the house.", "It stands over the stairwell hole." or "It stands inside an interior wall." A garden item in the house gets "Outdoor items go outside the house."
+The item editor says why in a red box at the top, and the Style tab says it too: "It overlaps the Sofa.", "Part of it is outside the room.", "It stands in the porch, which is outside the house.", "It stands over the stairwell hole." or "It stands inside an interior wall." A garden item in the house gets "Outdoor items go outside the house."
+
+![The item editor on a red armchair, saying it overlaps the sofa](images/item-collision-reason.png)
 
 The check is sensible about what can share space: a rug goes under furniture, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. A chair, armchair or bench counts as colliding when it stands inside a dresser, nightstand, coffee table or counter; seats still tuck under desks and tables when the seat clears the tabletop. Garden items collide as soon as any part of them is inside the house.
+
+Wall decor never ends up over a door or window by itself. Moving or shortening a wall that would leave a picture, mirror, shelf or clock over a door or window is refused, with a notice naming both ("Painting would end up over Door: move one first."), and cutting a corner off the house moves such decor along its wall to the nearest clear spot. Curtains are meant to hang over a window and are left alone.
 
 On a low storey, such as a 1.2 m loft, paintings, mirrors, clocks, wall shelves and curtains hang lower, and get shorter if they must, rather than poking through the ceiling. Collisions test them where they're drawn.
 
