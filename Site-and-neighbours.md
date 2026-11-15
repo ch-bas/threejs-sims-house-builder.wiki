@@ -33,7 +33,7 @@ The **Neighbours** row has four buttons. Each one switches on or off independent
 | **Street** | A row of houses continuing along the street in both directions, beyond the West and East houses. |
 | **Across the road** | A facing row on the other side of the road. |
 
-West and East are built to your eaves height and roofed in your roof's style and colour, so a terrace reads as one building. The houses further along and across the road are each their own: different widths, number of storeys, roof style and colour, brick or render, windows, front doors, chimneys, and sometimes a bay window or a dormer. On a sloped site they stand on the ground under them.
+West and East are built to your eaves height and roofed in your roof's style, colour and pitch, so a terrace reads as one building. A terrace keeps its ridge running along the street: with West or East on, a gable roof can't have its ridge turned north–south, and switching either on turns a north–south ridge back, its dormers with it. See [[Roof and dormers|Roof-and-dormers]]. The houses further along and across the road are each their own: different widths, number of storeys, roof style and colour, brick or render, windows, front doors, chimneys, and sometimes a bay window or a dormer. On a sloped site they stand on the ground under them.
 
 ![Party-wall neighbours and the rest of the street along the road](images/neighbours-street.png)
 

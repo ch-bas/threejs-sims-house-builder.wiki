@@ -77,7 +77,28 @@ With the wall started, type the length and press Enter, or press **Type length**
 It turns in 15° steps and lands on a 0.1 m grid. Hold **Shift** to draw it free.
 
 **Can each side of a wall have its own colour?**
-Yes, on interior walls. Select the wall and choose **Side A** or **Side B** in the Paint panel. See [[Building the house|Building-the-house]].
+Yes. On an interior wall, select it and choose **Side A** or **Side B** in the Paint panel; each side takes its own pattern too, such as Tile on the bathroom side. For the outside walls, the Paint panel's **In / Out** switch paints the rooms' side or the facade. See [[Building the house|Building-the-house]].
+
+**I painted the outside brick, but I only see the plaster.**
+The walls pill's **Cut** and **Down** show the walls from the room side. Choose **Up** to see the facade, or switch **In / Out** back to **In** if you meant to paint the inside. **Match inside** (the undo-arrow beside the switch, with **Out** on) gives the facade the inside finish again.
+
+**How do I put in a double door, a sliding door or an archway?**
+Pick it from **Openings** in DESIGN mode, or select a door you've placed and choose another **Type** in its editor. Windows come as **Panes**, **Tall** or **Fixed** in the same way. See [[Building the house|Building-the-house]].
+
+**Can a door open outwards?**
+Yes: select it and choose **Opens → Outward**. Sliding doors and archways don't swing, so they have no such row.
+
+**A door's swing is amber on the plan.**
+Something stands where the door swings open. The door's editor names it. It's only a warning: move the item, turn or mirror the door, or set it to open the other way if you'd like it clear.
+
+**How do I fence the garden?**
+Pick up a **Fence Section** (FURNISH → Outdoor) and drag along the line you want: one drag lays the whole run. Start the next run at the end of the last one to turn the corner. Hedges and stepping stones work the same way. See [[Furnishing|Furnishing]].
+
+**My fence run wasn't laid: "The run would stand in the…".**
+A section would stand in something already in the garden. Draw the run clear of it, or move the item first. Sections that would stand in the house or the porch are simply left out, so a run drawn across the house goes round it.
+
+**Why won't the furniture snap flush against my partition?**
+**Snap to walls** (View options) pulls furniture against partitions that run straight north–south or east–west, not against angled ones, and not when the item stands in a doorway of that partition.
 
 **Can one room have a different floor?**
 Yes. Name the room as a zone, then set a pattern and colour on its row in **Build → Zones**. See [[Rooms and zones|Rooms-and-zones]].
@@ -87,6 +108,15 @@ Yes. Name the room as a zone, then set a pattern and colour on its row in **Buil
 
 **I can't choose a gable or hipped roof.**
 The house is L-shaped. Pitched roofs only cover a rectangle for now, so dormers aren't available either. Set **House shape** back to **Rectangle** first.
+
+**How do I make the roof steeper, or turn the ridge?**
+**Build → Roof**: the **Pitch** slider (with its angle in degrees) for a gable or hipped roof, and **Ridge** for a gable. Dormers move to the turned slopes and come back when you turn it back. See [[Roof and dormers|Roof-and-dormers]].
+
+**I can't turn the ridge north–south.**
+The house has a **West** or **East** neighbour in **Build → Site**. A terrace keeps its ridge along the street, so its eaves don't run into the attached houses. Switch those neighbours off to turn it.
+
+**A dormer disappeared when I changed the pitch.**
+It doesn't fit on a slope that shallow. It's still in the list, and comes back when you raise the pitch or make the dormer lower.
 
 **A zone has no handles.**
 It was made from a closed room and follows its walls. Move the walls to change it. See [[Rooms and zones|Rooms-and-zones]].
@@ -99,6 +129,9 @@ Press **Draw zone**, click the zone, and drag its handles or its middle. A zone 
 
 **A zone's area is smaller than its width times its depth.**
 It crosses a recessed porch. The porch is outside the house, so its area is left out.
+
+**There's a rail round the stairwell upstairs. Can I remove it?**
+No: it comes with every stairwell, as a guard against the drop. It's left open where the stairs arrive and along walls, and it hides with the walls on **Down**. See [[Floors and stairs|Floors-and-stairs]].
 
 **A stair says it's short of headroom.**
 The flight has less than 2 m of clear height, usually because the storey is low or the stairwell is short. It's a warning, not a refusal. See [[Floors and stairs|Floors-and-stairs]].

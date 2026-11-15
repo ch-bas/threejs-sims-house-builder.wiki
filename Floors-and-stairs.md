@@ -53,9 +53,22 @@ The floor above gets a hole only where a tread comes within 2.0 m of headroom un
 - isn't counted as part of a closed room, and a room's own floor stops at it;
 - appears on the floor above in the 2D plan, the minimap, the blueprint and the SVG/DXF exports as a dashed "open below" void;
 - counts as a collision for furniture placed over it on the floor above, and Arrange keeps furniture out of it;
+- has a guard rail round it on the floor above (see below);
 - stops you in the walkthrough, so you can't step into the hole.
 
 Mirroring a winder flips which way it turns, and moves its stairwell with it. Shortening a stair never makes the hole bigger. A hole never runs past the outside walls, and two stairs whose holes overlap make one opening. The plans draw it exactly as the floor is cut.
+
+### The guard rail
+
+The floor above gets a rail round its stairwell: posts, balusters, a bottom rail and a handrail 0.9 m up, standing just inside the edge of the hole so it never takes floor space from furniture. It's left open:
+
+- where you step off the flight, at least a person wide;
+- along an outside wall or a partition, which guards that edge already, except across a door in it, or along an outside wall the storey hides;
+- where two stairwells meet, so overlapping stairs get one rail round their one hole.
+
+The rail follows the hole, so it moves and changes shape with the stairs below. It hides with the walls on **Down**, and in the walkthrough it stops you, but you can see over it. The plan, the minimap, the blueprint and the SVG and DXF exports draw it as a solid line just inside the dashed outline of the hole, and the GLB has it. There's nothing to place or pay for.
+
+![The first floor with the walls cut away: a rail round three sides of the stairwell, open on the side where the stairs arrive](images/stair-rail.png)
 
 ### Headroom
 

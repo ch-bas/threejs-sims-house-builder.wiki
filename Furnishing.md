@@ -4,7 +4,7 @@ Furniture, fittings, garden pieces and people are all **items**: they come from 
 
 ## The catalogue
 
-There are 73 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, doors, windows). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
+There are 78 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, and doors and windows of several types). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
 
 - **FURNISH** mode shows the furniture categories in the **Furniture** panel and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
 - **Buy → Catalogue** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
@@ -50,6 +50,22 @@ A hint chip under the header stats says what to do: "Sofa: click to place · Shi
 
 Nothing is added until you place it, so the placement is a single undo step and a cancel leaves no trace.
 
+### Laying a run of fence, hedge or stepping stones
+
+With a **Fence Section**, a **Hedge Section** or a **Stepping Stone** in hand, a click still places one, but a **drag** lays a whole run from where you press to where you let go, in 3D or on the plan. The hint chip says "Fence Section: click to place · drag to lay a run · Shift for another · Esc cancel" ("Tap to place · drag for a run" on a touch screen).
+
+- Fence and hedge sections stand end to end, each 2 m long, with the last one cut to fit; a stub under 0.3 m isn't laid, and the section before it stretches over it instead. Stepping stones go down one every 0.9 m.
+- The run turns in 15° steps at lengths on a 0.1 m grid, like the wall tool. Start or end it within 0.3 m of the free end of a section of the same kind and it joins on, turning the corner cleanly, so a fence can go round the garden in a few drags.
+- While you drag, the preview shows every section, and on the plan a label at the tip gives the length and the count, for example "9 m · 5 × Fence Section".
+- The run stays on your lot: up to 6 m past the house, not past a party wall, and never onto the pavement or the road. Drawn across the house, it goes round it: the sections that would stand in the house or the porch are left out, and the gap shows in the preview.
+- If a section would stand in something already there, such as a tree or a bench, the preview turns red, the label adds "Oak Tree in the way", and letting go lays nothing: "The run would stand in the Oak Tree. Draw it clear of it."
+- The run is bought as one: the hard budget refuses all of it if you can't afford it, and over the ordinary budget you're asked once ("These 5 pieces cost $600 and put you over the $25,000 budget. Lay them anyway?"). One Undo takes it all back.
+- The new run is selected whole, so **Demolish** or **Delete** removes it in one go, or **Group** keeps it together. Hold **Shift** as you let go to keep another section in hand instead.
+
+Each section is an ordinary item afterwards: move, turn, lock or remove it like any other. Runs are garden items, so they're for the ground floor only.
+
+![Drawing a fence run on the 2D plan along the bottom of the garden, joined onto the fence down the side, with its label: 9 m, 5 Fence Sections](images/fence-run.png)
+
 ### Drag and drop
 
 **Drag** a tile onto the lot. The item lands where you let go.
@@ -77,7 +93,7 @@ Selecting an item opens a small editor beside it (a bottom sheet on a phone):
 
 - **Rotate** (90°; a wall camera on a flush mount turns 180°), **Mirror**, **Lock / Unlock**, **Copy** (duplicates it) and **Centre** (moves it to the middle of the room; not for wall-mounted items).
 - **W / D / H** size sliders.
-- Item-specific controls: sofa shape (**Std**, **L** or **U**); for stairs a **Straight / Winder** switch and the **Lead-in** (steps before the turn); for windows the **Sill** height; and for security cameras the mount (flush or **Stand-off bracket**), **Range** and **FOV**.
+- Item-specific controls: sofa shape (**Std**, **L** or **U**); for stairs a **Straight / Winder** switch and the **Lead-in** (steps before the turn); for doors the **Type** (Single, Double, Sliding or Arch) and which way it **Opens** (Inward or Outward); for windows the **Type** (Panes, Tall or Fixed) and the **Sill** height; and for security cameras the mount (flush or **Stand-off bracket**), **Range** and **FOV**.
 - **Colour**: a swatch row plus a custom colour. Colours you use are remembered in a recent strip.
 - **Demolish** removes the item. Under the hard budget it refunds 80 % of the price; see [[Budget|Budget]].
 
@@ -110,6 +126,7 @@ A locked item says so, and says what to do. The item editor shows "Locked in pla
 
 - **Snap to grid** (**G**, or the grid button in the mode panel): dragged items land on a 0.5 m grid.
 - **Snap to walls** and **Snap to items** are in the View options menu (the eye button). They pull dragged items flush against walls or line them up with their neighbours. Garden items are never pulled into the house.
+- **Snap to walls** works on partitions too: an item dragged near an interior wall that runs straight across the house, north–south or east–west, is pulled flush against the face on its side, when that's closer than the outside wall. It doesn't pull an item standing in a partition's doorway against the wall beside it, and angled partitions don't snap. On a touch screen that can vibrate, meeting a partition gives the same small tick as meeting an outside wall.
 
 ## Collisions
 
@@ -118,6 +135,8 @@ Items that overlap each other, poke through a wall or interior wall, sit over a 
 The item editor says why in a red box at the top, and the Style tab says it too: "It overlaps the Sofa.", "Part of it is outside the room.", "It stands in the porch, which is outside the house.", "It stands over the stairwell hole." or "It stands inside an interior wall." A garden item in the house gets "Outdoor items go outside the house."
 
 ![The item editor on a red armchair, saying it overlaps the sofa](images/item-collision-reason.png)
+
+A door with something standing where it swings open isn't a collision: the plan washes the swing amber and the item editor says what's in the way. See [[Building the house|Building-the-house]].
 
 The check is sensible about what can share space: a rug goes under furniture, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. A chair, armchair or bench counts as colliding when it stands inside a dresser, nightstand, coffee table or counter; seats still tuck under desks and tables when the seat clears the tabletop. Garden items collide as soon as any part of them is inside the house.
 

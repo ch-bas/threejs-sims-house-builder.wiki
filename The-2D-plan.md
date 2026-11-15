@@ -11,9 +11,10 @@ With **ft** chosen in View options, the plan and the header measure in feet and 
 ## What it shows
 
 - The outside and interior walls, the recessed entrance if there is one, and the cut corner of an L-shaped house, which shows as open ground.
-- Doors and windows as proper plan symbols: a gap in the wall, then a door's leaf and swing arc or a window's double line. A mirrored door swings from the other jamb. The minimap and the printed blueprint draw the same symbols, and the ink turns light on a dark floor so they stay readable.
+- Doors and windows as proper plan symbols: a gap in the wall, then a door's leaf and swing arc or a window's double line. A mirrored door swings from the other jamb, and a door set to open **Outward** swings to the other side of its wall. A double door has two leaves and two arcs meeting in the middle; a sliding door shows its two panes overlapping in the wall; an archway has no leaf, only its head drawn as two dashed lines along the wall faces, the usual sign for something overhead. The minimap and the printed blueprint draw the same symbols, and the ink turns light on a dark floor so they stay readable.
+- A door's swing washed **amber** when something stands where it opens, such as a chair or a sofa, with a note in the door's editor naming it. It's a warning, not a collision, and only the plan on screen shows it: the minimap, the blueprint, the exports and the thumbnails don't. See [[Building the house|Building-the-house]].
 - Every item on the floor, layered so nothing small hides: rugs at the bottom, then furniture, then tabletop pieces, then hung decor and wall items. Doors and windows are easy to pick even when furniture is close, and a door's open leaf can be clicked as well as its gap.
-- Stairs as treads with an arrow showing the way up, with a hatch over the treads that sit under the stairwell, and on the floor above, the stairwell as a dashed "open below" void, drawn exactly as the floor is cut: stopped at the outside walls, and one outline where two stairwells overlap. See [[Floors and stairs|Floors-and-stairs]].
+- Stairs as treads with an arrow showing the way up, with a hatch over the treads that sit under the stairwell, and on the floor above, the stairwell as a dashed "open below" void, drawn exactly as the floor is cut: stopped at the outside walls, and one outline where two stairwells overlap. The guard rail round it is a solid line just inside the dashed outline, open where the stairs arrive and along walls. See [[Floors and stairs|Floors-and-stairs]].
 - Room zones, tinted and labelled with their area, in the room's true shape. A room with a floor of its own shows that floor's colour; the plan shows no floor patterns.
 - Under each zone's name, the room its furniture makes and its stars, for example "Kitchen · ★★★☆☆", on a white tag drawn over the furniture so it stays readable. It's left off a zone that isn't a room yet, or one too small for the tag. The stars are game information, so only the plan on screen shows them: the minimap, the blueprint, the exports and the saved-layout thumbnails don't. See [Room scores](Achievements-and-statistics#room-scores).
 - The floor-plan image on the ground floor, at the opacity and fit you chose (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
@@ -50,6 +51,7 @@ A drag that starts on an item, a wall or a zone handle still edits it, so pannin
 - **Drag** to move, with the same snapping, wall settling, locking and single undo step as in 3D. A door or window dragged to another wall turns to that wall before you let go.
 - A drag that meets a locked item leaves it where it is and a notice says how to unlock it (see [[Furnishing|Furnishing]]).
 - **Drop** a catalogue tile straight onto the plan.
+- With a fence, hedge or stepping stone in hand, **drag** to lay a run; a label at the tip gives its length and how many sections it lays. See [[Furnishing|Furnishing]].
 - A drag released over a panel or off the plan is cancelled and the item goes back.
 - A second finger cancels a drag in progress (the item goes back) and starts a pinch.
 

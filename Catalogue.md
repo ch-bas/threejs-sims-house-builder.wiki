@@ -106,25 +106,25 @@ Hung pieces sit at wall height and only collide with things that reach up to the
 
 ## Outdoor
 
-Garden items go on the ground floor only, outside the house. Pick one up from its tile and put it down outside the walls; any part of it inside the house counts as a collision.
+Garden items go on the ground floor only, outside the house. Pick one up from its tile and put it down outside the walls; any part of it inside the house counts as a collision. Fence and hedge sections and stepping stones can also be laid in runs with one drag; see [[Furnishing|Furnishing]].
 
 | Item | Size | Price | Notes |
 | --- | --- | --- | --- |
 | Oak Tree | 1.4 × 1.4 × 3.8 | $250 | |
 | Pine Tree | 1.1 × 1.1 × 4.5 | $280 | |
 | Bush | 0.8 × 0.8 × 0.7 | $65 | |
-| Hedge Section | 2.0 × 0.5 × 1.1 | $140 | |
+| Hedge Section | 2.0 × 0.5 × 1.1 | $140 | Drag to lay a run. |
 | Flower Bed | 1.6 × 0.6 × 0.3 | $95 | |
 | Tulips | 0.5 × 0.5 × 0.4 | $35 | |
 | Sunflower | 0.4 × 0.4 × 1.6 | $45 | |
 | Rose Bush | 0.6 × 0.6 × 0.9 | $75 | |
-| Fence Section | 2.0 × 0.15 × 1.2 | $120 | |
+| Fence Section | 2.0 × 0.15 × 1.2 | $120 | Drag to lay a run. |
 | Swimming Pool | 4.0 × 2.5 × 0.1 | $4,500 | Shows its water. |
 | BBQ Grill | 0.8 × 0.6 × 1.1 | $320 | |
 | Mailbox | 0.4 × 0.3 × 1.1 | $60 | |
 | Birdbath | 0.7 × 0.7 × 0.9 | $140 | |
 | Lamppost | 0.4 × 0.4 × 3.2 | $220 | Lights up at night. |
-| Stepping Stone | 0.6 × 0.6 × 0.06 | $25 | |
+| Stepping Stone | 0.6 × 0.6 × 0.06 | $25 | Drag to lay a path, one every 0.9 m. |
 | Garden Bench | 1.5 × 0.5 × 0.85 | $180 | |
 | Picnic Table | 1.8 × 1.4 × 0.75 | $260 | |
 | Garden Pond | 2.2 × 1.5 × 0.25 | $1,200 | Shows its water. |
@@ -146,9 +146,16 @@ In **DESIGN → Openings**.
 | --- | --- | --- | --- |
 | Stairs | 1.2 × 2.4 × 3.0 | $1,500 | Straight flight to the floor above. |
 | Winder Stairs | 2.0 × 2.6 × 3.0 | $2,200 | Half-turn flight. |
-| Door | 0.9 × 0.12 × 2.05 | $320 | Snaps to walls and cuts an opening. |
-| Window | 1.2 × 0.12 × 1.2 | $240 | Snaps to walls and cuts an opening; sill 0.9 m to start. |
+| Door | 0.9 × 0.12 × 2.05 | $320 | Snaps to walls and cuts an opening. One swinging leaf. |
+| Window | 1.2 × 0.12 × 1.2 | $240 | Snaps to walls and cuts an opening; four panes, sill 0.9 m to start. |
+| Double Door | 1.6 × 0.12 × 2.1 | $640 | Two leaves, hung on both jambs. |
+| Sliding Door | 2.0 × 0.12 × 2.1 | $980 | Two glazed panes; one slides. |
+| Archway | 1.2 × 0.12 × 2.2 | $180 | An open arch, no door. |
+| Tall Window | 0.8 × 0.12 × 2.0 | $360 | Tall and narrow; sill 0.3 m. |
+| Picture Window | 1.8 × 0.12 × 1.4 | $420 | One fixed pane. |
+
+Every door and window can be switched to another type after placing it, with **Type** in its item editor; it then takes that type's size and price.
 
 See [[Floors and stairs|Floors-and-stairs]] and [[Building the house|Building-the-house]].
 
-That's 73 catalogue entries in 12 categories (Security counts its one camera entry; the type menu and model list sit on top of it).
+That's 78 catalogue entries in 12 categories (Security counts its one camera entry; the type menu and model list sit on top of it).

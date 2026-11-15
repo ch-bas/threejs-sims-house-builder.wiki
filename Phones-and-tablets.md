@@ -54,21 +54,23 @@ Two fingers on an item wait a moment to see what you mean: a clear twist turns t
 ## Adding and editing items
 
 - **Tap** a catalogue tile to pick the item up. A see-through copy appears in the middle of the view, cyan where it fits and red where it would collide; a hint at the top says "Tap to place the Sofa". **Tap** the lot (or drag your finger to aim and lift it) to place it there, or press **Cancel** on the hint to put it back. Doors and windows snap to the nearest wall. A second finger cancels the tap, so a pinch never places anything. See [[Furnishing|Furnishing]].
+- **Runs**: with a fence, hedge or stepping stone in hand the hint says "Tap to place · drag for a run". A tap places one; a drag with one finger lays a run from where you touched to where you lift, and lifting over the controls lays nothing. See [[Furnishing|Furnishing]].
 - **Colours**: on a touch screen, a tile with colours shows one round button in its corner instead of the small dots a mouse gets. It shows the colour the tile will place, with the next colour peeking out behind; each tap moves on to the next one. Then tap the tile itself to pick the item up in that colour. This works on phones and touch tablets alike. See [[Furnishing|Furnishing]].
 - **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre, Demolish), so the item stays in view. Tap or swipe up the handle for the size sliders and colours. The handle, **Close**, the colour controls and the sliders are finger-sized.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
+- A door's sheet has its **Type** (Single, Double, Sliding, Arch) and **Opens** (Inward, Outward) rows, and a window's its **Type** (Panes, Tall, Fixed), under the size sliders. Unfolded, the sheet also shows the amber note when something stands where the door swings open.
 - New items are locked: tap **Unlock** in the sheet, then drag the item with one finger. On a locked item, the sheet says so under the name, which is why Rotate and Centre are off. See [[Furnishing|Furnishing]].
 - A drag that ends over the controls is cancelled and the item goes back. So is a drag when you turn the phone, or when you switch to another app mid-drag.
 
 ## Vibration
 
-On an Android phone or tablet, the device gives a short buzz when you place an item, a lighter tick when a piece of furniture you drag snaps flush against an outside wall, and a double knock when something is refused. The sounds start off, so this is the feedback you feel under your finger. The **vibration** switch sits beside the sound switch (in the **⋯** tray on a phone) and turns it off for that device; the choice is remembered.
+On an Android phone or tablet, the device gives a short buzz when you place an item, a lighter tick when a piece of furniture you drag snaps flush against an outside wall or a partition, and a double knock when something is refused. The sounds start off, so this is the feedback you feel under your finger. The **vibration** switch sits beside the sound switch (in the **⋯** tray on a phone) and turns it off for that device; the choice is remembered.
 
 iPhones and iPads don't let web pages vibrate, so they show no switch. Nothing buzzes with a mouse, or while the system's "reduce motion" setting is on.
 
 ## Walls on a phone
 
-Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and tap **Walls** again to stop. This works in 3D and on the 2D plan. The chip shows the wall's length and angle, and **Type length** opens a number field for an exact length; press **Place** or an arrow on the chip to lay the wall. The Paint and Room Stamp panels fold to their headers so the house stays visible; tap anywhere on a folded bar to unfold it, one at a time. An unfolded panel folds the catalogue row away, and in landscape it becomes a narrow column on the left, beside the house. Their buttons, swatches and sliders are finger-sized.
+Tap **Walls** in DESIGN mode to draw interior walls: tap to place points, and tap **Walls** again to stop. This works in 3D and on the 2D plan. The chip shows the wall's length and angle, and **Type length** opens a number field for an exact length; press **Place** or an arrow on the chip to lay the wall. The Paint and Room Stamp panels fold to their headers so the house stays visible; tap anywhere on a folded bar to unfold it, one at a time. An unfolded panel folds the catalogue row away, and in landscape it becomes a narrow column on the left, beside the house. Their buttons, swatches and sliders are finger-sized. The Paint panel's **In / Out** switch for the outside walls sits in its header, beside **Walls / Floor**, so it costs the folded panel no height, and the seven wall patterns, Tile included, fit one row.
 
 For a room stamp, unfold Room Stamp and press **Stamp Room**. The chip says "Tap to place · drag to size": tap the floor to drop the room, or drag a finger from corner to corner.
 

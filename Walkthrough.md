@@ -26,14 +26,16 @@ While you walk, a few hints sit over the view:
 
 ## Stairs and floors
 
-- Walk onto a flight and you climb it step by step; the floor you're on becomes the active floor as you reach the landing. Walking down works the same way. You can't step onto a flight from the side half way up, or walk off a landing into the stairwell.
+- Walk onto a flight and you climb it step by step; the floor you're on becomes the active floor as you reach the landing. Walking down works the same way. You can't step onto a flight from the side half way up, or walk off a landing into the stairwell: on the floor above, a guard rail runs round the hole, open only where the stairs arrive and along the walls. It stops you but not your view, and from the top treads you can't climb over it sideways onto the landing. See [[Floors and stairs|Floors-and-stairs]].
 - **PgUp** and **PgDn** change floor without walking. Going up you land at the top of the stairs; going down, at the foot of the flight, facing away from it. Picking a floor in the floor pill, or the floor buttons beside the thumb stick on a touch screen, does the same.
 - Indoors you see your own storey. Near the stairs the storeys above and below are drawn too, so you can look up and down the flight. Stairwells are lined, so you look up a shaft rather than at the sky.
 - Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over. At night a room with a lamp on fills with a soft warm light while you stand in it.
 
 ## Doors
 
-Doors open for you. Walk up to one and, once you're within about 1.8 m, it swings open away from you, so it never swings into your face; by the time you reach the doorway it stands fully open. Walk on and it shuts again behind you. That works for interior doors and outside doors alike, and from either side: a door swings the way you're going.
+Doors open for you. Walk up to one and, once you're within about 1.8 m, it swings open away from you, so it never swings into your face; by the time you reach the doorway it stands fully open. Walk on and it shuts again behind you. That works for interior doors and outside doors alike, and from either side: a door swings the way you're going. A door set to open **Outward** in its editor always swings out of the room it faces, whichever side you come from.
+
+The other door types open their own way. Both leaves of a double door swing open together. A sliding door slides one pane across the other, and only the slid-open part is a way through: walk at the fixed pane and you meet glass. An archway has nothing to open, so you just walk through it.
 
 ![Walking up to an interior door in EXPLORE: it has swung open away from the walker, into the room beyond](images/door-open.png)
 

@@ -77,11 +77,39 @@ In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, wi
 
 ## Doors and windows
 
-In DESIGN mode, press **Openings** and drag a **Door** or **Window** onto the lot. It snaps to the nearest wall, outside or interior, faces the right way and cuts its opening through the wall. Dragging it later slides it along walls in the same way.
+In DESIGN mode, press **Openings** and drag a door or window onto the lot. It snaps to the nearest wall, outside or interior, faces the right way and cuts its opening through the wall. Dragging it later slides it along walls in the same way.
+
+### Door and window types
+
+Openings has more than the plain **Door** and **Window**. The strip holds them all, with the **Picture Window** on its second page:
+
+| Type | Size | What it is |
+| --- | --- | --- |
+| **Door** | 0.9 × 2.05 m | One leaf that swings open. |
+| **Double Door** | 1.6 × 2.1 m | Two leaves hung on both jambs, meeting in the middle. |
+| **Sliding Door** | 2.0 × 2.1 m | Two glazed panes; one stays put and the other slides across it. |
+| **Archway** | 1.2 × 2.2 m | An open arch with no door in it. |
+| **Window** | 1.2 × 1.2 m | The usual four-pane window. |
+| **Tall Window** | 0.8 × 2.0 m | Tall and narrow, with a low 0.3 m sill. |
+| **Picture Window** | 1.8 × 1.4 m | One large fixed pane. |
+
+To change a door or window you've already placed, select it and pick another **Type** in the item editor: **Single**, **Double**, **Sliding** or **Arch** for a door, **Panes**, **Tall** or **Fixed** for a window. It takes that type's size and price, and its name if you hadn't renamed it, and stays on its wall. Under the [[hard budget|Budget]], a dearer type you can't afford is refused with the reason. A locked door or window has to be unlocked first.
+
+![From the garden: a double door, a tall window, a sliding door, another tall window and an archway on the ground floor, and picture windows either side of a four-pane window upstairs](images/door-types.png)
+
+### Which way a door opens
+
+A door with leaves (a single or double door) has an **Opens** row in the item editor: **Inward**, into the room it faces, or **Outward**. On the plan and in the exports its swing is drawn on that side, and in the [[walkthrough|Walkthrough]] an outward door always opens that way. **Mirror** still swings it from the other jamb. Sliding doors and archways have no swing, so they have no Opens row.
+
+The plan warns you when something stands where a door swings open: the quarter circle the leaf sweeps is washed amber, and the door's editor says so, for example "The Armchair stands where it swings open." Select the armchair instead and it says "It stands where the Door swings open." It's a warning, not a collision: nothing turns red and Arrange isn't held up. Rugs, mats and anything on or in the wall don't count. See [[The 2D plan|The-2D-plan]].
+
+![The 2D plan with an armchair in a door's swing: the swing is washed amber, and the item editor says "The Armchair stands where it swings open."](images/door-swing-warning.png)
+
+### Placing and fitting
 
 - Doors and windows are wall-mounted: **Centre** is disabled for them, and typed positions, Align or a group rotate always put them back on a wall. One dragged quickly past the end of its wall stops at that end.
 - A window's **Sill height** is in the size panel (Style tab, with the window selected). The hole in the wall always matches the window.
-- **Mirror** swings a door from the other jamb, in 3D and on the exported plans.
+- **Mirror** swings a door from the other jamb, in 3D and on the exported plans. On a sliding door it swaps which pane slides.
 
 In an outside wall, a door or window sits back in a lined reveal (head, jambs and, under a window, a sill board), so the sun shades a real recess and the window sill still sticks out. Curtains hung in front of one stand clear of it. Only the look changes: the item's position, the plan and collisions are as before. Phones leave the reveals out, and the doors and windows sit flush in the wall.
 
@@ -90,18 +118,32 @@ In an outside wall, a door or window sits back in a lined reveal (head, jambs an
 The **Paint** panel opens with the wall tool, or whenever you click a wall:
 
 - **Walls / Floor** switches what you're painting.
-- **Wall pattern**: Solid, Siding, Brick, Panel, Paper or Plaster. **Floor pattern**: Solid, Wood, Tile, Carpet or Concrete. All patterns are drawn by the app, so there's nothing to download.
-- **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the colour itself, on one face or both: see [Painting each side of a wall](#painting-each-side-of-a-wall).
+- **In / Out** (top of the panel, for the outside walls): whether the pattern and colours you pick go on the rooms' side of the outside walls or on the outside. See [Outside finish](#outside-finish).
+- **Wall pattern**: Solid, Siding, Brick, Panel, Paper, Plaster or Tile. Tile is a small white wall tile for kitchens and bathrooms. **Floor pattern**: Solid, Wood, Tile, Carpet or Concrete. All patterns are drawn by the app, so there's nothing to download.
+- **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the pattern and colour itself, on one face or both: see [Painting each side of a wall](#painting-each-side-of-a-wall).
 - **Wall colour**: palettes (Pastels, Warm, Cool, Neutral for walls; Wood, Stone, Bold for floors) plus a custom colour.
 - **Wall visibility**: N, E, S, W buttons. An outside wall you've hidden (select it and press Delete) is shown crossed out; click it to bring the wall back.
 
 Patterns are drawn at true scale: wood floors have 14 cm boards with staggered joints, and brick and siding have real proportions, running on from one floor to the next without a seam. Floors and walls catch the light, and on a computer or tablet the joints, grout and mortar are in relief. Phones draw the patterns at a smaller size, without the relief.
 
-**Build → 🎨 Walls & Floor** in the side panel has the same **Floor Pattern** and **Wall Pattern** lists for the active floor, plus a colour picker for each outside wall (**North wall**, **South wall**, **East wall**, **West wall**). **Style → Themes** (Modern, Rustic, Minimalist, Cozy, Tropical) recolours walls, floors and furniture across every floor in one step; Undo reverts it. See [[Templates, themes and sets|Templates-themes-and-sets]].
+**Build → 🎨 Walls & Floor** in the side panel has the same **Floor Pattern** and **Wall Pattern** lists (the inside finish) for the active floor, plus a colour picker for each outside wall (**North wall**, **South wall**, **East wall**, **West wall**). **Style → Themes** (Modern, Rustic, Minimalist, Cozy, Tropical) recolours walls, floors and furniture across every floor in one step; Undo reverts it. See [[Templates, themes and sets|Templates-themes-and-sets]].
+
+### Outside finish
+
+The outside walls have two faces, and each can have its own finish. The **In / Out** switch at the top of the Paint panel says which one you're painting:
+
+- **In** (the default) paints the rooms' side of the outside walls, as before.
+- **Out** paints the facade. The pattern you pick goes on all four sides of the active storey's outside; the colour goes on the sides chosen under **Apply to**.
+
+Until you paint the outside, it wears the inside finish, as every house did before. Once it differs, a small undo-arrow button appears beside the switch while **Out** is on: **Match inside** gives the facade the inside finish again. Each storey has its own facade, so a brick ground floor can carry a rendered upper storey.
+
+The facade goes everywhere the outside of the house shows: the gable ends of a pitched roof carry the top storey's outside finish, the recessed porch's back wall faces the street in the facade colour, and the reveals round doors and windows take it too. The GLB export has it. The walls pill's **Cut** and **Down** show you the inside, so look at the outside with the walls **Up**, or hide one side under **Wall visibility** to see both at once.
+
+![A house with brick outside and cream plaster inside, its south wall hidden: the brick on the east wall's outside and the plaster on the walls inside, with the Paint panel set to Out and Brick](images/outside-finish.png)
 
 ### Painting each side of a wall
 
-Select an interior wall and three buttons appear under **Apply To**: **Side A**, **Side B** and **Both**. Each side's dot shows its colour now. The side you clicked is already chosen, so the next colour goes on the face you were looking at: in 3D that's the face towards the camera, and on the plan the side of the line you clicked. Choose **Both** to paint the two faces at once. A wall painted back to one colour is a plain wall again.
+Select an interior wall and three buttons appear under **Apply To**: **Side A**, **Side B** and **Both**. Each side's dot shows its colour now. The side you clicked is already chosen, so the next pattern or colour goes on the face you were looking at: in 3D that's the face towards the camera, and on the plan the side of the line you clicked. Choose **Both** to do the two faces at once. A partition takes the same patterns as the outside walls, so a bathroom wall can be tiled on its bathroom side and papered on the bedroom side. A wall painted back to one colour and one pattern is a plain wall again. The In / Out switch only applies to the outside walls, so it isn't shown while a partition is selected.
 
 ### Room floors
 
@@ -109,7 +151,7 @@ A room can have its own floor, separate from the storey's. Name it as a zone, th
 
 ## Roof and dormers
 
-**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped** and its colour, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. An L-shaped house takes a flat roof or none. See [[Roof and dormers|Roof-and-dormers]].
+**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped**, its colour and, for a pitched roof, its pitch and the gable's ridge direction, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. An L-shaped house takes a flat roof or none. See [[Roof and dormers|Roof-and-dormers]].
 
 ## Site, street and entrance
 
