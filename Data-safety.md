@@ -4,7 +4,7 @@ People's houses live only in their browser, so the code treats every write as so
 
 ## Schema migration and repair
 
-Anything that brings layout data in from outside (the autosave, a JSON import, the library, the paste-board, a share URL, another tab's save) must go through `parseStoredLayout` in `lib/schema.ts`. Never `JSON.parse` straight into a `RoomLayout`.
+Anything that brings layout data in from outside (the autosave, a JSON import, a dropped or launched file, the library, the paste-board, a share URL, another tab's save) must go through `parseStoredLayout` in `lib/schema.ts`. Never `JSON.parse` straight into a `RoomLayout`.
 
 `parseStoredLayout`:
 
@@ -29,11 +29,17 @@ The keys, all prefixed `standalone-room-organizer-`:
 | `layout` | The autosaved house |
 | `layout-recovery-<savedAt>-<random>` | Recovered copies of saves that failed to load (two kept) |
 | `layout-versions`, `layout-versions-meta` | The restore-point ring |
+| `layout-versions-kept` | Kept versions (five at most, about 512 KB) |
 | `layout-pasteboard` | Received houses (30 kept) |
 | `library:_index`, `library:<slug>`, `library:u_<name>` | Saved layouts. A name that doesn't reduce to its own ASCII slug gets a Unicode slot under `u_`; older slots still load |
 | `custom-sets` | User furniture sets |
 | `achievements`, `recent-colors`, `sidebar-tab`, `welcome-dismissed` | Small preferences |
 | `first-steps` | The Getting started card: offered or dismissed, and a boolean per step |
+| `saved-by` | The app version that last saved the house (`lib/saved-by.ts`) |
+| `storage-care` | The browser's answer to `persist()`, when it last said no, and when the last backup was written (`lib/backup-reminder.ts`) |
+| `seen-version` | The last app version this browser opened (`lib/app-version.ts`) |
+
+`saved-by`, `storage-care` and `seen-version` describe this browser, not the houses, so backups don't carry them.
 
 The length unit (`length-unit`, `metric` or `imperial`) is a per-browser preference stored without the prefix; it's never part of the house.
 
@@ -45,9 +51,19 @@ The meter re-measures when something in this tab changes what it counts. Restore
 
 **Restore points are the lowest-priority tenant.** The main save, the library, the paste-board and custom sets all write through `setItemEvictingSnapshots` (`lib/version-history.ts`), which on a quota error drops restore points oldest-first and retries. Never add a writer that can fill the quota without yielding the same way.
 
+**Kept versions sit above restore points and below the open house.** They live in their own key, which the ring never evicts, and the library, the paste-board, sets and backups never evict them either. Their own writes evict nothing: a keep from the ring takes the room of the ring copy it replaces, a keep or unpin that fails puts the bytes it changed back exactly, and a keep is refused when it would leave the open house too little room to grow (`keepRoomShortfall`, the same headroom rule as the library). Only the open house's own save passes `setItemEvictingSnapshots(..., { evictKept: true })`: once the ring is empty, kept versions go too, oldest kept first, each named in a notice ("A kept version, “…”, was removed so your house could be saved."). If the save still fails, they're put back, since nothing was gained for them.
+
 Recovered copies outrank restore points. If a recovery copy still can't be written, autosave stays suspended, so the unreadable save is never overwritten by the fallback house.
 
 The open house outranks the library. `saveNamedLayout` refuses a copy that would leave autosave too little room to grow (`autosaveHeadroom`), with the reason `'autosave-room'`. That check evicts nothing; the save itself may. A save that adds nothing is never refused for room.
+
+### The saved-by stamp
+
+With the offline cache (below), a tab can run an older build after a newer one has saved. The older schema would drop fields it doesn't know, and its autosave would make that permanent. So every main save also writes `standalone-room-organizer-saved-by` with the build's version (`NEXT_PUBLIC_APP_VERSION`, stamped from `package.json` by `next.config.mjs`). `saveLayout` refuses with the reason `'newer'` when the stamp names a newer version than the running build, and the first such refusal of a session asks through `askConfirm`: **Save here anyway** (`chooseSaveHere`, which lets saves through for the rest of the session and saves at once) or **Not now**. The header then shows "Not saved — a newer version saved this house" with the same button. It is never a permanent block: a stamp can be newer for no good reason (a reverted release), so the user can always keep working. Library entries record their own saver, and loading one written by a newer version adds a note (`newerLibraryNote`). Builds without a version (tests) stamp and check nothing.
+
+### Asking the browser to keep the storage
+
+`localStorage` is best-effort: a browser may clear it under storage pressure unless the site is marked persistent, and Safari clears it after a week without a visit. `hooks/use-storage-persist.ts` calls `navigator.storage.persist()` after the first real edit of a session, never on a whole-house load, so opening a link or a template asks nothing. The answer goes into `storage-care` (`lib/backup-reminder.ts`). A yes is final. After a no, Chromium and Safari, which answer silently from their own heuristics, are asked again in the next session with an edit; Firefox, which shows a prompt, waits a week (`PERSIST_ASK_AGAIN_MS`). **Storage & backup** reads `navigator.storage.persisted()` for its "Kept by the browser" or "May be cleared by the browser" line, and `storage-care`'s `lastBackupAt` (written by **Back up all**) for "Last backup". The module also holds a backup-reminder rule (`backupReminderDue`) that nothing shows yet.
 
 ### When saves happen
 
@@ -75,13 +91,23 @@ Since 1.35.0 the photo album (`lib/photo-album.ts`, loaded with `import()` as ph
 - **Several tabs.** Saves and deletes are announced on a `BroadcastChannel`, so every open album stays current. A connection closed by another tab's upgrade is reopened once.
 - **Not in backups.** The backup file, JSON exports, share links and restore points don't carry photos, and the storage meter doesn't count them. Clearing the site's data deletes the album; the user docs tell people to download photos they want to keep.
 
+## The offline cache is not your houses
+
+Since 1.37.0 a service worker (`out/sw.js`, written by `scripts/build-sw.mjs`, registered by `lib/service-worker.ts` after the first frame of a production build) lets the app open offline. It caches only the app's own files: the page, the manifest and icons, and everything under `_next/static/`. It never touches `localStorage`, IndexedDB, the houses, the restore points or the backups, and clearing its caches loses no work. Conversely, clearing the site's data clears the houses as well as the cache, so the user docs keep pointing at **Back up all**.
+
+- **Integrity.** GitHub Pages serves every project site of an account from one origin, and the Cache API is per origin, so a sibling site could write into these caches. The worker carries a SHA-256 for every precached file, checks each one at install (copies carried forward from an older cache included) and again before serving it, and builds the content type from the file name, not from the cache. A mismatch deletes the entry and goes to the network; offline, the worker answers with its own script-free "Couldn’t open offline" page.
+- **What it answers.** Hashed files (`_next/static/{chunks,css,media}`) cache first; the page and the other precached files network first, so online the page is always the deployed one. Anything else isn't touched. Cache names are `pc-shell:<scope path>:<hash of the worker>`, and `activate` deletes only this site's older caches.
+- **Updates.** A new worker waits while an old one controls a page. A reload of the only tab hands over: the page tells the old worker it is leaving, and the new one takes over for that navigation. With several tabs open, an older build can keep running, which is what the saved-by stamp above is for.
+- **Kill switch.** Building with `NEXT_PUBLIC_SERVICE_WORKER=off` (or `false`, or `0`) writes a worker that deletes this site's caches, unregisters itself and reloads its pages; CI takes the value from the repository variable `SERVICE_WORKER`. See [[Releasing|Releasing]]. In development the page removes any worker an earlier `npm start` left on the same origin.
+
 ## Backups
 
-`lib/backup.ts` writes one versioned file (`format: 'house-builder-backup'`, `BACKUP_VERSION`) holding the open house, library, restore points, recovery copies, received houses, custom sets and an explicit list of settings keys (`BACKUP_SETTINGS_KEYS`).
+`lib/backup.ts` writes one versioned file (`format: 'house-builder-backup'`, `BACKUP_VERSION`) holding the open house, library, restore points, kept versions, recovery copies, received houses, custom sets and an explicit list of settings keys (`BACKUP_SETTINGS_KEYS`). Kept versions are a part of their own (`keptVersions`); a file written before 1.37.0 lacks it and reads as having none, and an older editor ignores it.
 
 - **Validated whole first.** `parseBackup` checks the entire file before anything is written, and every house goes through `parseStoredLayout`. A file from a newer version is refused.
 - **Add-only.** `restoreBackup` never replaces or deletes a house, set or setting. A library name that's taken becomes "name (backup)", a house already held is skipped, the backup's open house goes to the library, and a setting is written only where none is stored. It never writes the main save.
-- **Restore order.** Library first; received houses, sets, settings and restore points fill what their caps leave; recovery copies come last, into free room only, so they can't take room anything else needs.
+- **Restore order.** Library first; then kept versions (before restore points, so a point the file keeps comes back kept, not into the ring), within the kept caps and the autosave headroom rule; received houses, sets, settings and restore points fill what their caps leave; recovery copies come last, into free room only, so they can't take room anything else needs.
+- **One path in.** The **Restore…** button and a backup file dropped on the page both go through `offerBackupRestore` (`lib/backup-file.ts`): the question, the add-only restore and the notice.
 - **Only known keys.** A crafted file can't plant arbitrary keys or reach another site's data.
 - **Report honestly.** `describeRestore` says only what happened: what was added, what wasn't and why, and how many older restore points gave way.
 
@@ -108,7 +134,8 @@ Autosave is last-writer-wins across tabs. `use-layout-persistence.ts` listens fo
 
 - Ingesting data? Route it through `parseStoredLayout`, with a size check first.
 - Writing to storage? Use `safe-storage`, and `setItemEvictingSnapshots` for anything that can be large.
-- Replacing the whole house? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then `history.commitNow()`, `applyLayout`, `markLayoutLoaded()`.
+- Replacing the whole house? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then `history.commitNow()`, `applyLayout`, `markLayoutLoaded()`. A dropped or launched house file reuses `handleImport`, which does all of that.
+- Writing the main save? Go through `saveLayout`, which checks and writes the saved-by stamp and is the only writer allowed to evict kept versions.
 - Asking or refusing? `askConfirm` and `notifyRefused`, never a native dialog. See [[Architecture|Architecture]].
 - Adding a stored key? Decide its storage-meter tenant, and whether a backup carries it. Large binary data (like the album) belongs in IndexedDB, not `localStorage`.
 - Adding a layout field? Teach the schema to validate and repair it, keep it optional so old saves still load, and add tests in `lib/schema.test.ts`. The challenge brief (`layout.challenge`, 1.35.0) is the latest example: `repairChallenge` drops an unknown brief and the house loads without it, never refused.

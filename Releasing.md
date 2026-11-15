@@ -61,10 +61,23 @@ Everything runs in one workflow, `.github/workflows/ci.yml`, on the `ubuntu-24.0
 
 If the release commit fails the gate, land the fix, then run the workflow by hand on `main` (**Actions → CI → Run workflow**): a manual run releases from the commit it runs on.
 
+### The offline worker and its kill switch
+
+Since 1.37.0 every build ships `sw.js`, the service worker that lets the app open offline. Visitors keep the version they have until it updates: a reload of a single open tab moves to the new build once its worker has installed, and with several tabs open an older build can keep running, which is why a save stamps its version and an older build asks before saving over a newer one's house.
+
+If a deployed worker ever misbehaves, there's a kill switch for maintainers:
+
+1. In the repository, **Settings → Secrets and variables → Actions → Variables**, add a variable `SERVICE_WORKER` with the value `off` (or `false`, or `0`).
+2. Run the workflow on `main` (**Actions → CI → Run workflow**). CI passes the variable to the build as `NEXT_PUBLIC_SERVICE_WORKER`, and that build ships a worker that deletes the app's offline caches, unregisters itself and reloads its pages. Browsers fetch `sw.js` on their own when they check for updates, so this reaches even a page too broken to run its own scripts.
+3. When the fix has landed, delete the variable and deploy again to turn offline support back on.
+
+The worker only ever touches this site's own caches (`pc-shell:/threejs-sims-house-builder/:…`), never a sibling Pages site's, and never the saved houses.
+
 ## 4. Afterwards
 
 - Check the [releases page](https://github.com/ch-bas/threejs-sims-house-builder/releases) for the new release and its notes, and the milestone's issues for "closed by" the release pull request.
-- Open the [live app](https://ch-bas.github.io/threejs-sims-house-builder/) and do a quick smoke test: it loads, a saved house reopens, 3D and 2D both draw. Browsers holding the previous version's HTML may hit a missing chunk once; the app reloads itself once to pick up the new build.
+- Open the [live app](https://ch-bas.github.io/threejs-sims-house-builder/) and do a quick smoke test: it loads, a saved house reopens, 3D and 2D both draw. A browser that already has the offline worker keeps the old build until the worker has installed the new one: reload once more if the version in **View options → Getting started**'s tooltip is still the old one. Browsers holding the previous version's HTML may hit a missing chunk once; the app reloads itself once to pick up the new build.
+- Check offline: with the developer tools' network set to Offline, a reload still opens the editor. CI's smoke test checks the same on the build, but report-only.
 - Close the milestone.
 - Update this wiki: the version on [[Home|Home]], and the pages for what changed.
 

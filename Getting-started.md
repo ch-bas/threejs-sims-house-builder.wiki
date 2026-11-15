@@ -26,7 +26,13 @@ Once you've chosen, a **Getting started** card appears under the pills at the to
 
 ![The Getting started card at the top right, with one of its five steps done](images/getting-started.png)
 
-The next step shows a few tips that help with it. A step is ticked when you do it, however you do it: drawing walls or a zone, placing a door or a piece of furniture, walking through, sharing. Loading a template or a saved house doesn't tick anything, because those rooms aren't yours yet. The card remembers which steps are done, so a reload keeps the ticks. When all five are done it says "All done. Enjoy the house!" and doesn't appear again. Press **✕** to put it away for good at any time.
+The next step shows a few tips that help with it. A step is ticked when you do it, however you do it: drawing walls or a zone, placing a door or a piece of furniture, walking through, sharing. Loading a template or a saved house doesn't tick anything, because those rooms aren't yours yet. The card remembers which steps are done, so a reload keeps the ticks. When all five are done it says "All done. Enjoy the house!" and doesn't appear again by itself. Press **✕** to put it away at any time.
+
+### Bringing the card back
+
+Open **View options** (the eye button at the end of the mode panel's lower row) and press **Getting started**, at the right of the Quality heading. The card comes back with its tips and the steps you've already ticked, whether you dismissed it, finished it or never saw it. Hovering over the button shows which version of the app you're running.
+
+![View options open, with the Getting started button at the right of the Quality row](images/help-getting-started.png)
 
 The card hides while you walk through the house and in photo mode. On a phone it's a single line above the dock with the next step and its button (see [[Phones and tablets|Phones-and-tablets]]).
 
@@ -89,7 +95,15 @@ The builder can be installed, so it opens in its own window without the browser'
 - **Android**: the browser menu, then **Install app** or **Add to Home screen**.
 - **iPhone and iPad**: Safari's **Share** button, then **Add to Home Screen**.
 
-The installed app is the same site: it shares its saved houses with the browser you installed it from, and it still needs an internet connection to open. Share links work as before: **Share** copies the link, so you don't need the address bar.
+The installed app is the same site: it shares its saved houses with the browser you installed it from. Share links work as before: **Share** copies the link, so you don't need the address bar. On a computer with Chrome or Edge, the installed app can also open .json house files from your system's **Open with** menu (see [[Saving, sharing and history|Saving-sharing-and-history]]).
+
+## Working offline
+
+Once you've opened the builder online, it opens without a connection too, in the browser or as an installed app: it keeps a copy of its own files, checked against the published version before they're used. Your houses don't need the connection either, since they were always kept in your browser. Opening a share link offline works as long as the app has been opened online before.
+
+When a new version is published, a tab that's open while you're online fetches it in the background; the next reload of that tab opens the new version. With several tabs of the builder open, they keep the version they started with until you reload them all. If an older tab then tries to save over a house the newer version saved, it asks first (see [[Saving, sharing and history|Saving-sharing-and-history]]).
+
+The copy of the app's files is not a copy of your houses: clearing it loses nothing, and clearing the site's data loses the houses as well. Keep a backup with **Manage → Storage & backup → Back up all**.
 
 ## Where to go next
 

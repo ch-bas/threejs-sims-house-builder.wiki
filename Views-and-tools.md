@@ -24,7 +24,7 @@ A lit button means the feature is on. Buttons marked 3D only are disabled on the
 
 ## The View options menu
 
-Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
+Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading, and **Getting started** at the right of the Quality heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
 
 **View**
 
@@ -42,6 +42,12 @@ Press the eye button to open it. It has two groups of switches, each showing whe
 **Quality**
 
 - **Auto**, **Low**, **Medium** or **High**: see [Render quality](#render-quality) below.
+
+**Help**
+
+- **Getting started** brings the Getting started card back, with its tips and the steps you've already done, even after you've dismissed or finished it. Its tooltip names the version of the app you're running. See [[Getting started|Getting-started]].
+
+![View options open, with the Getting started button at the right of the Quality row](images/help-getting-started.png)
 
 ### Metres or feet and inches
 
@@ -173,6 +179,7 @@ Rest the mouse on an item in 3D and a tooltip shows its icon, name, price and fo
 
 - Left-drag to orbit, right-drag to pan, the wheel to zoom.
 - **F** frames the selected item. It looks past partitions, and frames an item outside the house from outside.
+- Tooltips on buttons that have a key name it, for example "Show the 2D plan (2)", with the Mac's key names on a Mac. The full list is on [[Keyboard shortcuts|Keyboard-shortcuts]].
 
 ### The camera pad
 
@@ -198,6 +205,8 @@ The camera glides to a stop after you let go. With the system's "reduce motion" 
 - **📸 Screenshot PNG**: saves the current view. See [[Export and print|Export-and-print]].
 
 The presets and Fit are 3D only; the screenshot also works on the 2D plan, but not during the walkthrough.
+
+A preset, **Fit** (the pad's centre button or **Fit to room**) and **F** glide the camera to the new view in about a third of a second instead of cutting to it. The camera swings round the house on an arc, so a preset on the far side goes round the house rather than through it. With the system's "reduce motion" setting on, they cut straight to the view as before; see [[Accessibility|Accessibility]].
 
 ### Touch screens
 

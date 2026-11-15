@@ -14,7 +14,13 @@ On load, and whenever you press **Fit**, the camera frames the whole house, roof
 
 ## Installing it on the home screen
 
-Add the builder to your home screen (Android: the browser menu, then **Install app** or **Add to Home screen**; iPhone and iPad: Safari's **Share**, then **Add to Home Screen**) and it opens full-window with its own icon, without the browser's address bar, which leaves more of the screen for the house. It's the same site, with the same saved houses, and it still needs a connection to open. See [[Getting started|Getting-started]].
+Add the builder to your home screen (Android: the browser menu, then **Install app** or **Add to Home screen**; iPhone and iPad: Safari's **Share**, then **Add to Home Screen**) and it opens full-window with its own icon, without the browser's address bar, which leaves more of the screen for the house. It's the same site, with the same saved houses. Once you've opened it online, it opens without a connection too, from the home screen or in the browser. See [[Getting started|Getting-started]].
+
+Opening .json house files with the installed app works on a computer (Chrome or Edge), not on a phone or tablet. On a phone, open a house file with **Import** in **Manage → Layout actions**.
+
+## The back gesture
+
+On Android, the system back gesture (or back button) closes what's open instead of leaving the editor, in the same order as **Esc** on a keyboard: a question or dialog first, then the side panels, then the item sheet. With nothing open, back works as usual. iPhone and iPad have no back gesture inside an installed app, so nothing changes there.
 
 ## The first visit and the Getting started line
 
@@ -116,6 +122,8 @@ On any touch screen, phones included, the buttons in the side panels are 44 px r
 ## Sharing, and opening a shared house
 
 Phones and tablets narrower than 1101 px hide the header stats, and the header's **Share** button with them. Share from **Manage → Export / share → Link** in the side panels, or the **Share** step of the Getting started line; on a phone either opens the share sheet.
+
+When a share link leaves the floor-plan image out, or the house is too large for a link, the notice offers the whole house as a file. Where the phone's share sheet accepts it, the button reads **Share file** and opens the sheet; Chrome on Android doesn't share JSON files, so there it reads **Download file** and saves it to your downloads.
 
 A shared link opens as a read-only tour (see [[Saving, sharing and history|Saving-sharing-and-history]]). On a phone the house's name moves into the bar at the bottom, in thumb reach, with **2D** (the walls pill drops its own 2D switch there), **Walk through**, **Keep a copy** and **Build your own**. On a phone on its side, the name shares the bar's row so the bar stays one tap high. The camera pad is hidden as usual; drag, pinch and the touch buttons move the camera. On a touch screen the bar's buttons are finger-sized.
 

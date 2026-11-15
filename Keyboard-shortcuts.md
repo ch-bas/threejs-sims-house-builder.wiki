@@ -1,25 +1,64 @@
 # Keyboard shortcuts
 
-On a Mac, use **⌘** wherever this page says **Ctrl**. Letter keys work with Caps Lock on. Shortcuts are ignored while you type in a text field. The same list is on the **Shortcuts** card at the bottom of the Manage tab.
+The editor has one table of keys: the shortcuts, the walkthrough and the **Shortcuts** card at the bottom of the Manage tab all read it, and so do the tooltips that name a key ("Show the 2D plan (2)"). The three tables below are that table, row for row, in the card's words.
+
+On a Mac the card and the tooltips write the keys the Mac way: **⌘** for Ctrl, **⇧** for Shift, **⌥** for Alt, **Return** for Enter and **⌫** for Backspace. The editor itself takes Ctrl or ⌘ either way. Letter keys work with Caps Lock on, and shortcuts are ignored while you type in a text field.
+
+![The Shortcuts card in the Manage tab, with its Editing section in the Mac's key names](images/shortcut-sheet.png)
 
 ## Editing
 
-| Action | Keys |
-| --- | --- |
-| Undo | Ctrl+Z |
-| Redo | Ctrl+Shift+Z or Ctrl+Y |
-| Delete the selected item(s), or the selected wall | Delete or Backspace |
-| Duplicate | Ctrl+D |
-| Copy / paste the selection | Ctrl+C / Ctrl+V |
-| Rotate 90° | R |
-| Rotate 15° | Shift+R |
-| Nudge 0.1 m (about 4") | Arrow keys |
-| Nudge 1 m (3' 3") | Shift+arrow keys |
-| Lock or unlock the selected item | U |
-| Clear the selection, an item or a wall | Esc |
-| Frame the selected item | F |
+| Action | Windows and Linux | Mac |
+| --- | --- | --- |
+| Undo | Ctrl+Z | ⌘Z |
+| Redo | Ctrl+Shift+Z / Ctrl+Y | ⇧⌘Z / ⌘Y |
+| Delete item or wall | Del / Backspace | Del / ⌫ |
+| Duplicate | Ctrl+D | ⌘D |
+| Copy | Ctrl+C | ⌘C |
+| Paste | Ctrl+V | ⌘V |
+| Rotate (Shift: 15°) | R / Shift+R | R / ⇧R |
+| Nudge 0.1 m (Shift: 1 m) | Arrows / Shift+Arrows | Arrows / ⇧+Arrows |
+| Lock / unlock | U | U |
+| Focus on item | F | F |
+| Next / previous item (scene focused) | Tab / Shift+Tab | Tab / ⇧+Tab |
+| Open the item's editor (scene focused) | Enter | Return |
+| Multi-select | Ctrl+click | ⌘+click |
+| Close the top menu, cancel, then deselect | Esc | Esc |
+| Select one item of a group | Alt+click | ⌥+click |
+| Confirm a keyboard placement | Enter | Return |
+| Put down the item on the pointer | Enter / Space | Return / Space |
+| Put it down and keep placing | Shift+Enter / Shift+Space | ⇧+Return / ⇧+Space |
+| Turn the item on the pointer (Shift: the other way) | R / Shift+R | R / ⇧R |
+| Leave photo mode | Esc | Esc |
+| 2D plan / 3D view | 2 | 2 |
+| Dimension labels | M | M |
+| Snap to grid | G | G |
+| Signals / coverage | W | W |
+| Time of day | [ / ] | [ / ] |
+| Switch floor | PgUp / PgDn | PgUp / PgDn |
+| Show / hide panels | P | P |
 
-Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. The steps are metric whichever unit you've chosen; with feet and inches on, the Shortcuts card writes the Shift step as 3' 3". See [[Furnishing|Furnishing]].
+## Drawing walls
+
+| Action | Windows and Linux | Mac |
+| --- | --- | --- |
+| Draw free of the angle steps and grid | Shift | ⇧ |
+| Type a wall length | 0–9 | 0–9 |
+
+## Walking through
+
+| Action | Windows and Linux | Mac |
+| --- | --- | --- |
+| Walk | WASD / Arrows | WASD / Arrows |
+| Sprint | Shift | ⇧ |
+| Sit down / stand up | E | E |
+| Free the mouse, again to leave | Esc | Esc |
+
+## More about the editing keys
+
+Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. The nudge steps are metric whichever unit you've chosen; with feet and inches on, the card writes them as 4" and 3' 3". **Esc** closes the top menu or question first, then cancels what you're doing, then clears the selection. **W** only acts when the active floor has a Wi-Fi AP or an older CCTV Camera; the 3D camera cones have no key (use the camera-cones button in the mode panel). See [[Furnishing|Furnishing]], [[Views and tools|Views-and-tools]] and [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
+
+A screen reader hears what a keyboard edit did: what Undo or Redo took back, where a nudged or turned item now stands, and that an item was locked or unlocked. See [[Accessibility|Accessibility]].
 
 ## Selecting from the keyboard
 
@@ -36,14 +75,6 @@ Tab walks the floor's items the way the plan reads: rows from the top (the stree
 
 ![Keyboard selection: the 3D view with its focus ring and a selected sofa](images/keyboard-select.png)
 
-## Selecting with the mouse
-
-| Action | Mouse |
-| --- | --- |
-| Add to or remove from the selection | Ctrl+click |
-| Pick one member of a group | Alt+click |
-| Move the whole selection | Drag any selected item |
-
 ## Placing from the keyboard
 
 | Action | Keys |
@@ -52,6 +83,10 @@ Tab walks the floor's items the way the plan reads: rows from the top (the stree
 | Place the item in the middle of the room | Enter |
 | Position it | Arrow keys (Shift for 1 m), R to rotate |
 | Confirm / cancel | Enter / Esc |
+
+## With the placement preview
+
+After you click a catalogue tile, a see-through copy follows the mouse (see [[Furnishing|Furnishing]]). A click puts it down, and Shift+click puts it down and keeps another in hand, as **Enter** or **Space** and **Shift+Enter** or **Shift+Space** do. **R** turns it 90°, **Shift+R** the other way, and **Esc** puts it back without placing.
 
 ## In a question
 
@@ -62,31 +97,6 @@ While the editor asks you something, these keys answer it and don't reach the ho
 | Press the highlighted button | Enter |
 | Cancel | Esc |
 | Move between the buttons | Tab |
-
-## With the placement preview
-
-After you click a catalogue tile, a see-through copy follows the mouse (see [[Furnishing|Furnishing]]):
-
-| Action | Keys |
-| --- | --- |
-| Place it | Click, or Enter |
-| Place it and keep another in hand | Shift+click, or Shift+Enter |
-| Turn it 90° / the other way | R / Shift+R |
-| Put it back without placing | Esc |
-
-## View
-
-| Action | Key |
-| --- | --- |
-| Switch between 3D and the 2D plan | 2 |
-| Dimension labels on the 2D plan on or off | M |
-| Snap to grid on or off | G |
-| Wi-Fi rings and 2D camera wedges on or off (only when the active floor has a Wi-Fi AP or an older CCTV Camera) | W |
-| One hour earlier / later | [ / ] |
-| Floor up / floor down | PgUp / PgDn |
-| Show or hide the side panels | P |
-
-The 3D camera cones have no key: use the camera-cones button in the mode panel. See [[Views and tools|Views-and-tools]] and [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Side panels
 
@@ -114,20 +124,18 @@ The walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and **
 | Move through the chooser's buttons and templates | Tab / Shift+Tab |
 | Press a Getting started step (Walls, Door, Furnish, Explore, Share) | Tab to it, then Enter or Space |
 
-**Door** pressed from the keyboard places a door in the room, selected, so the arrow keys move it; Enter confirms and Esc cancels, as under Placing from the keyboard, and focus then comes back to the card. Holding Enter on a step presses it once. See [[Getting started|Getting-started]].
+**Door** pressed from the keyboard places a door in the room, selected, so the arrow keys move it; Enter confirms and Esc cancels, as under Placing from the keyboard, and focus then comes back to the card. Holding Enter on a step presses it once. **Getting started** in View options brings the card back. See [[Getting started|Getting-started]].
 
 ## In a length field
 
 With **ft** chosen in View options, length fields take `12'6"`, `12'-6"`, `6 1/2"`, `12.5 ft` or `3.5 m`, and a bare number is in feet. Enter or leaving the field applies the value. In Room Settings, **Up** and **Down** step the width and depth by 6 inches, one step per press. See [[Views and tools|Views-and-tools]].
 
-## Drawing tools
+## More drawing keys
 
 | Action | Key |
 | --- | --- |
-| Type a wall's exact length, with a wall started | 0–9, point or comma |
-| Place the typed length, the way the preview points | Enter |
+| Place the typed wall length, the way the preview points | Enter |
 | Close the length field and keep the wall you're drawing | Esc |
-| Draw free of the 15° steps and the 0.1 m grid | Hold Shift |
 | End the current wall chain | Esc |
 | Leave the wall tool | Esc again, or Walls |
 | Put a room stamp back | Esc |
@@ -136,7 +144,7 @@ With **ft** chosen in View options, length fields take `12'6"`, `12'-6"`, `6 1/2
 | Apply the length typed while calibrating a traced plan | Enter |
 | Close the calibration's length field and pick the points again | Esc |
 
-With a wall started, digits go to the length field, so **2** types a 2 instead of switching to the plan. See [[Rooms and zones|Rooms-and-zones]].
+The length field takes digits and a point or a comma. With a wall started, digits go to the length field, so **2** types a 2 instead of switching to the plan. See [[Rooms and zones|Rooms-and-zones]].
 
 ## Photo mode
 
@@ -149,21 +157,11 @@ With a wall started, digits go to the length field, so **2** types a 2 instead o
 
 Every other shortcut is off while photo mode is on, except the walking keys during a walkthrough. See [[Views and tools|Views-and-tools]].
 
-## Walkthrough
+## More walkthrough keys
 
-| Action | Keys |
-| --- | --- |
-| Walk | W A S D or arrow keys |
-| Sprint | Hold Shift |
-| Look around | Move the mouse (after clicking the view) |
-| Sit down on the seat in reach / stand up | E |
-| Switch the lamp in reach off or on (at night) | E |
-| Floor up / floor down (lands you at the stairs) | PgUp / PgDn |
-| One hour earlier / later | [ / ] |
-| Release the mouse pointer | Esc |
-| Leave the walkthrough | Esc again |
+Besides the Walking through table: look around by moving the mouse (after clicking the view), **E** also switches the lamp in reach off or on at night, **PgUp** and **PgDn** change floor and land you at the stairs, and **[** and **]** change the hour. The first **Esc** frees the mouse pointer and the second leaves the walkthrough.
 
-While you walk, the other single-key shortcuts above, and copy, paste and duplicate, are switched off so walking forward doesn't toggle anything. Undo and redo still work. See [[Walkthrough|Walkthrough]].
+While you walk, the other single-key shortcuts, and copy, paste and duplicate, are switched off so walking forward doesn't toggle anything. Undo and redo still work. See [[Walkthrough|Walkthrough]].
 
 ## While dragging
 

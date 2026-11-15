@@ -16,7 +16,7 @@ npm run dev
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Dev server at <http://localhost:3000> (Next moves to 3001 if 3000 is taken). |
-| `npm run build` | Production build. The app is a static export, so the output is plain files in `out/`. A `postbuild` step then preloads the editor and engine chunks from `out/index.html`, adds the Content-Security-Policy to every page and writes `third-party-licenses.txt` (see below). It needs no network: the Sora and Nunito fonts are committed under `app/fonts/`. |
+| `npm run build` | Production build. The app is a static export, so the output is plain files in `out/`. A `postbuild` step then preloads the editor and engine chunks from `out/index.html`, adds the Content-Security-Policy to every page, writes `third-party-licenses.txt` and writes the offline service worker, `out/sw.js` (see below). It needs no network: the Sora and Nunito fonts are committed under `app/fonts/`. |
 | `npm start` | Serves the built `out/` folder locally (`serve`, fetched by `npx`). `next start` doesn't work on a static export. |
 | `npm run typecheck` | `next typegen && tsc --noEmit`: Next writes its route types first, then TypeScript checks the whole project. |
 | `npm run lint` | ESLint 9 over `app/`, `components/`, `lib/` and `scripts/`, configured in the flat `eslint.config.mjs`. |
@@ -26,6 +26,8 @@ npm run dev
 | `npm run test:smoke` | After a build: loads `out/` in a headless browser and fails on errors (see below). Needs Playwright. |
 
 Setting `GITHUB_PAGES=true` during the build adds the `/threejs-sims-house-builder` base path used on GitHub Pages.
+
+The build also stamps the version from `package.json` into the bundle (`NEXT_PUBLIC_APP_VERSION`, set in `next.config.mjs`). The app uses it to note which version saved a house (`lib/saved-by.ts`) and which version this browser last opened (`lib/app-version.ts`).
 
 Builds are reproducible: `next.config.mjs` names the build after the commit (`GITHUB_SHA` in CI, `dev` on your machine) instead of Next's random id, so two builds of one commit in CI give the same files, and the same CSP hashes. Only builds from the same checkout directory match byte for byte, because Next's entry modules hash their absolute path.
 
@@ -39,6 +41,14 @@ GitHub Pages can't send headers, so the policy is a `<meta http-equiv="Content-S
 
 GitHub Pages serves every project site of an account from one origin, so `'self'` would also allow a script from a sibling site. On a build with the Pages base path the script source is therefore narrowed to the app's own folder, `https://<owner>.github.io/threejs-sims-house-builder/_next/`. The origin is `CSP_SITE_ORIGIN` when set, otherwise the repository owner's `github.io` in Actions, otherwise the origin of `homepage` in `package.json`. The step fails if a page loads a script from outside that one `_next/` folder. A local build without the base path keeps `'self'`. Because the policy names the address, a Pages build only runs at its real address; the deploy checks that address before publishing (see [[Releasing|Releasing]]).
 
+### The offline service worker
+
+`scripts/build-sw.mjs` runs last in `postbuild` and writes `out/sw.js`. It lists the page, the shell (manifest, icons, the 404 page) and every file under `_next/static/` with a SHA-256 each, and prints how many files and bytes it precaches. The page registers it after the first frame, in production builds only (`lib/service-worker.ts`, `hooks/use-service-worker.ts`); `npm run dev` removes any worker an earlier `npm start` left on the same origin, so a dev server never runs from a stale precache. The CSP allows that one file as a worker (`worker-src`). See [[Data safety|Data-safety]] for what it caches and how it checks it.
+
+To build with the worker switched off, set `NEXT_PUBLIC_SERVICE_WORKER=off` (or `false`, or `0`): `NEXT_PUBLIC_SERVICE_WORKER=off npm run build`. That build ships a worker that deletes the app's offline caches, unregisters itself and reloads its pages. On the deployed site the repository variable `SERVICE_WORKER` does the same; see [[Releasing|Releasing]].
+
+When checking a change in a browser against `npm start`, remember the worker: a hard reload, or **Application → Service workers → Unregister** in the developer tools, makes sure you're looking at the new build.
+
 ### Third-party licences
 
 The minifier strips licence comments from the chunks, so `scripts/third-party-notices.mjs` writes `out/third-party-licenses.txt` instead, served at [/third-party-licenses.txt](https://ch-bas.github.io/threejs-sims-house-builder/third-party-licenses.txt). It lists the production dependencies from `package-lock.json` (and Tailwind, whose base CSS ships), the React builds and polyfill libraries Next bundles from its own copies (their texts are kept in `scripts/licenses/`), and the assets: both fonts and the people model. It reads the lockfile and `node_modules`, not the network, and fails if Next's bundled core-js version moves away from the one its text was taken for.
@@ -51,9 +61,10 @@ The minifier strips licence comments from the chunks, so `scripts/third-party-no
 
 `scripts/smoke-test.mjs` serves `out/` at the base path it was built with and loads it in headless Chromium with software WebGL, so no GPU is needed. It fails on any console or page error, failed request, HTTP error, CSP violation or unexpected reload, and checks that:
 
-1. `/` starts the 3D engine within 60 s (and on a phone viewport too, with `SMOKE_PHONE=1`);
+1. `/` starts the 3D engine within 60 s (and on a phone viewport too, with `SMOKE_PHONE=1`); at the desktop viewport, under forced colours, the selected option of a radio group must look different from the others;
 2. `/404.html` and an unknown path show the "Nothing built here" page with its link back;
-3. when the editor chunk answers 404, the page reloads exactly once and then shows the error screen.
+3. when the editor chunk answers 404, the page reloads exactly once and then shows the error screen;
+4. **offline**: after the desktop load, once the service worker is active, a reload with the network cut off opens the editor from the precache. The page must be this build's, and no request may reach the server.
 
 Playwright isn't a project dependency: install `playwright` (with its Chromium) or `playwright-core` with an installed Chrome (`SMOKE_BROWSER_CHANNEL=chrome`) in your checkout first. `SMOKE_SCREENSHOTS=<dir>` saves a screenshot per check and `SMOKE_VERBOSE=1` logs progress.
 
@@ -66,10 +77,10 @@ Playwright isn't a project dependency: install `playwright` (with its Chromium) 
 3. `npm run typecheck`
 4. `npm run lint -- --max-warnings=0`: a warning fails CI
 5. `npm run test`
-6. `npm run build` with `GITHUB_PAGES=true`, so a pull request checks the very build `main` deploys
+6. `npm run build` with `GITHUB_PAGES=true`, so a pull request checks the very build `main` deploys, and `NEXT_PUBLIC_SERVICE_WORKER` from the repository variable `SERVICE_WORKER` (unset: the offline worker is on)
 7. `node scripts/add-csp.mjs`, the Content-Security-Policy step
 8. `npm run check:bundle -- --report-only`: the bundle budget, reported in the job summary; over budget is a warning for now
-9. `npm run test:smoke`: the smoke test, with the runner's own Chrome. It's report-only for now: a failure shows as an annotation but doesn't fail the job or block the deploy
+9. `npm run test:smoke`: the smoke test, with the runner's own Chrome, including the offline reload. It's report-only for now: a failure shows as an annotation but doesn't fail the job or block the deploy
 
 The job runs on the pinned `ubuntu-24.04` image rather than `ubuntu-latest`, so the build doesn't change under it. A separate weekly workflow, `.github/workflows/audit.yml`, audits every dependency, dev dependencies included; see [[Releasing|Releasing]].
 

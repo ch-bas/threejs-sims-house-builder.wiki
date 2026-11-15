@@ -13,7 +13,20 @@ If a save fails, the header says so in place of "Saved" and explains why:
 - **Storage full — changes not saved**: the browser's storage for the site (typically about 5 MB) is used up. **Manage → Storage & backup** shows what is taking the room. Remove the floor-plan image, delete saved layouts or recovered copies, or keep your work with **Manage → Export / share → JSON**.
 - **Saving is blocked in this browser**: private browsing, blocked cookies or a privacy setting stops the site storing anything. Export a JSON to keep the house.
 
+- **Not saved — a newer version saved this house**: see Opened in an older version below.
+
 These notices show on every screen size. The editor never writes over a saved house it couldn't back up first.
+
+### Opened in an older version
+
+Each save notes which version of the app wrote it. The app can now open offline (see [[Getting started|Getting-started]]), so a tab can still be running an older version after a newer one has saved your house, and the older one might drop details it doesn't know about. So an older version doesn't save over a newer one's house without asking. The first time it would, it asks:
+
+![The question: this house was last saved by version 1.38.0, newer than this one (1.37.0), with Not now and Save here anyway](images/save-anyway.png)
+
+- **Save here anyway** saves in this version, now and for the rest of the visit.
+- **Not now** leaves the house as the newer version saved it. The header then says "Not saved — a newer version saved this house" with its own **Save here anyway** button, so you can change your mind. **Manage → Export / share → JSON** keeps what's on screen either way.
+
+If a newer version is already waiting, the question adds that reloading the page opens it. Loading a saved layout that a newer version wrote says so too, since details only that version knows may be missing.
 
 Autosave keeps one house: the one on screen. To keep several, use the library.
 
@@ -32,6 +45,18 @@ Removing items also shows a notice with its own **Undo** button; see [[Furnishin
 - Each entry shows a small plan thumbnail, its item count and the date it was saved, with buttons to load or delete it. Deleting asks first, because a saved layout can't be brought back.
 - Loading asks first if the house on screen has work in it, and Undo brings that house back.
 
+## Opening a house file
+
+To open a house from a JSON file, use **Import** in **Manage → Layout actions**, or drag the file from your desktop or downloads and drop it anywhere on the page. While you drag, the page shows what dropping will do:
+
+![A file dragged over the editor: a dashed frame round the page and "Drop to open the house file"](images/file-drop.png)
+
+- A **house file** (the JSON that Export writes) opens like Import: it asks first if the house on screen has work in it, takes a restore point, and Undo brings your house back.
+- A **backup file** (from **Back up all**) restores the way **Restore…** does: it adds what this browser lacks and replaces nothing (see Storage & backup below).
+- Drop one file at a time; anything that isn't a .json file is refused with the reason. A file can't be opened while a question or another dialog is open, during a shared-house tour, in EXPLORE or in photo mode: the overlay says why, and nothing changes. The start chooser on a first visit is the exception: a house dropped on it opens, and answers the chooser.
+
+If you've installed the app on a computer (Chrome or Edge), it can also open .json house files: choose it in your system's **Open with** menu, and the file opens in the app's window as if you'd dropped it there.
+
 ## Share links
 
 There are two ways to make one:
@@ -41,8 +66,8 @@ There are two ways to make one:
 
 Either copies a link that contains the whole house. On a touch screen that has one, it opens the phone's share sheet instead. Anyone who opens it gets your house in their own browser; nothing is uploaded. On a phone or a tablet narrower than 1101 px the header stats are hidden, so use **Manage → Export / share → Link**, or the **Share** step of the Getting started card.
 
-- The floor-plan image is left out to keep the link short, and the message says so.
-- A very large house may not fit in a link. The editor says so at once, without a pause: "This layout is too large to fit in a share link. Try exporting it as JSON and sharing the file instead."
+- The floor-plan image is left out to keep the link short, and the notice says so. It also has a **Share file** button (on a touch screen whose share sheet takes files) or a **Download file** button (everywhere else), which hands over the whole house, image included, as the same JSON file Export writes.
+- A very large house may not fit in a link. The editor says so at once, without a pause, and offers the same **Share file** or **Download file** button. Your friend opens the file by dropping it on the page or with **Import**.
 - If the browser won't let the page write to the clipboard or refuses the share sheet, the link is shown for you to copy, already selected, with a **Share** button where the sheet may still open. It stays until the link has gone; **Esc** puts it away.
 
 ### Opening a shared link: the tour
@@ -75,7 +100,7 @@ To keep a friend's house beside yours rather than in its place, paste their link
 
 ## History: restore points
 
-**Manage → Saved Layouts → History** lists automatic restore points of your work:
+**Manage → Saved Layouts → History** lists automatic restore points of your work, with your kept versions at the top:
 
 - at most one every five minutes while you edit;
 - one when you close the page;
@@ -84,6 +109,21 @@ To keep a friend's house beside yours rather than in its place, paste their link
 Each row names the house it belongs to, says how long ago it was taken ("3 min ago", "2 h ago", "4 days ago") and what changed since the previous one (items and floors added or removed), with a thumbnail. The question **Restore** asks names the house and the time. The list leaves out a restore point that is the house on screen. **Restore** brings it back, and Undo reverses the restore.
 
 Restore points are the first thing given up when storage runs short, so they never stop your house from saving. They don't include the floor-plan image; restoring puts the image back only if it's the same one that point was taken with. The history keeps the ten most recent points.
+
+### Kept versions
+
+A restore point you want to hold on to can be kept, so it isn't cleared as new ones come in:
+
+![History with two kept versions at the top, each with Restore, Rename and Unpin, and the restore points below with Restore and Keep](images/kept-versions.png)
+
+- **📌 Keep** on a restore point keeps it. **📌 Keep this version**, beside the History heading, keeps the house as it is on screen right now.
+- Kept versions sit at the top of History, marked 📌, with their name, the house, how long ago, and the item and floor counts. They start out named after the house; **✏️ Rename** gives one a name of its own (Enter saves, Esc cancels).
+- **↩️ Restore** brings one back like any restore point, and Undo reverses it.
+- **Unpin** stops keeping it, after asking. It goes back among the restore points, and the question says which older points, if any, will be cleared to make room. If History is already full of newer points, the question says it will be deleted instead.
+- Up to **five** versions can be kept, within about 512 KB. Past that, a keep is refused with the reason ("5 versions are kept already. Stop keeping one first."). A keep that would leave your house no room to save is refused too.
+- Kept versions travel in backups (**Back up all**), and a restore adds them back, within the same limits.
+
+Kept versions are never cleared to make room for restore points, saved layouts or anything else. The one exception is your house itself: if the browser's storage is so full that the house on screen can't be saved even after every restore point has gone, the oldest kept version is removed so the house can be saved, and a notice names it: "A kept version, “Kitchen, first try”, was removed so your house could be saved." Like restore points, kept versions don't include the floor-plan image.
 
 ### Recovered copies
 
@@ -101,24 +141,36 @@ A house that crashes the editor is never saved over the last good one, so a relo
 
 ![The Storage & backup card: a usage bar, a size per part, saved layouts with delete buttons, and the Backup buttons](images/storage-backup.png)
 
-- The bar and the list show how much is used, split into the open house, saved layouts, restore points, recovery copies, received houses, custom sets, settings and other sites on this address. GitHub Pages serves many projects from one address, and they share the storage. A warning appears when it's nearly full. The meter updates as soon as you save or delete a layout, and once after a backup restore.
+- The bar and the list show how much is used, split into the open house, saved layouts, restore points, kept versions, recovery copies, received houses, custom sets, settings and other sites on this address. GitHub Pages serves many projects from one address, and they share the storage. A warning appears when it's nearly full. The meter updates as soon as you save or delete a layout, and once after a backup restore.
 - **Saved layouts** lists each one with its size and a delete button.
 - **Delete all restore points** frees their space, after asking. Saved layouts and the open house are kept.
 
+### Kept by the browser, and the last backup
+
+Above the Backup buttons, two lines say how safe your houses are in this browser:
+
+![Storage & backup with "Kept by the browser" and "Last backup 3 days ago" above the Back up all and Restore buttons](images/storage-care.png)
+
+- **Kept by the browser** means the browser has agreed to keep the site's storage. **May be cleared by the browser** means it hasn't: a browser can clear a site's data when the disk runs low, and Safari clears it after weeks without a visit. The editor asks the browser to keep it after your first real edit of a visit (not when you just open a link or a template). Chrome and Safari decide quietly; Firefox shows a prompt, and after a no it isn't asked again for a week.
+- **Last backup** says how long ago you last used **Back up all** in this browser, or **No backup yet**. Hover over it for the date and time.
+
+Either way, a backup file is the copy that survives anything the browser does.
+
 ### Back up everything to one file
 
-**⬇ Back up all** downloads `house-builder-backup-<date>.json`: the house, saved layouts, restore points, recovery copies, received houses, custom sets and settings. A saved layout that can't be read stays in the browser, and a notice says so. Keep this file somewhere safe: it's the only copy that survives clearing the browser's site data.
+**⬇ Back up all** downloads `house-builder-backup-<date>.json`: the house, saved layouts, restore points, kept versions, recovery copies, received houses, custom sets and settings. A saved layout that can't be read stays in the browser, and a notice says so. Keep this file somewhere safe: it's the only copy that survives clearing the browser's site data.
 
 ### Restoring adds, and never replaces
 
-**⬆ Restore…** reads a backup file, tells you what it holds and asks before going on. A restore adds what this browser lacks. It never replaces or deletes your houses, sets or settings, and the open house stays as it is:
+**⬆ Restore…** reads a backup file, tells you what it holds and asks before going on. Dropping a backup file on the page does the same. A restore adds what this browser lacks. It never replaces or deletes your houses, sets or settings, and the open house stays as it is:
 
 - A saved layout whose name is taken by a different house comes back as "name (backup)". A house that's already here isn't added twice.
 - The backed-up open house goes to **Saved Layouts**, unless it's untouched or already here.
+- Kept versions come back as kept, up to the five-version limit.
 - Received houses, custom sets and restore points only fill the room left beside your own. Older restore points may give way to make room.
 - A setting is only written where none is stored.
 
-The notice afterwards says what was added and names whatever didn't fit, for example "Added 1 saved layout, 1 restore point. Nothing here was replaced or deleted." To open a single house rather than a backup, use **Import** in Layout actions.
+The notice afterwards says what was added and names whatever didn't fit, for example "Added 1 saved layout, 1 restore point. Nothing here was replaced or deleted." To open a single house rather than a backup, use **Import** in Layout actions, or drop the house file on the page.
 
 ## Working in two tabs
 
@@ -126,4 +178,4 @@ Each tab autosaves the house it shows. If another tab saves over this one, the h
 
 ## Moving houses between browsers
 
-Local storage belongs to one browser on one computer. To move a house, send yourself a share link or export a JSON file and import it on the other side. See [[Export and print|Export-and-print]]. To move everything, use **Back up all** and **Restore…** (see Storage & backup above).
+Local storage belongs to one browser on one computer. To move a house, send yourself a share link, or export a JSON file and import it (or drop it on the page) on the other side. See [[Export and print|Export-and-print]]. To move everything, use **Back up all** and **Restore…** (see Storage & backup above).

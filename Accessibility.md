@@ -13,12 +13,16 @@ Turn on your system's "reduce motion" setting (on a Mac: System Settings → Acc
 - **Rain and snow** hang still in the air instead of falling.
 - **Walkers** stand where they appear instead of wandering about.
 - **Camera cones** stop sweeping. They still turn red when a person is in view.
-- **The camera** stops as soon as you let go instead of gliding to a stop.
+- **The camera** stops as soon as you let go instead of gliding to a stop, and the camera presets, **Fit** and **F** (Focus) cut straight to the new view instead of gliding there.
 - In the [[Walkthrough|Walkthrough]], sitting down and standing up happen in one step, without the ease.
 - The achievement notice and the saving icon don't pulse.
 - On an Android touch screen, nothing vibrates (see [[Phones and tablets|Phones-and-tablets]]).
 
 The editor follows the setting live: you don't need to reload. Everything else, including the weather, walkers and cones themselves, stays as you set it; see [[Lighting, weather and time of day|Lighting-weather-and-time]] and [[Views and tools|Views-and-tools]].
+
+## High-contrast mode
+
+In Windows' high-contrast (Contrast themes) mode, the system replaces the app's colours with its own, which used to make the chosen option look like all the others. Now the selected walls mode (**Up**, **Cut**, **Down**), the current mode and tool, the open side-panel tab, the chosen options in a group and every switch that's on are drawn in the theme's highlight colours with an outline, and a switch draws its knob on the side that matches its state. Keyboard focus rings use the highlight colour too. None of this changes anything outside high-contrast mode.
 
 ## Readable panels
 
@@ -37,6 +41,8 @@ The glass panels are dark enough that their text stays readable over the grass, 
 - **The Getting started card**: each step's button arms its tool. From the keyboard, **Door** places a door in the room, selected and ready to move with the arrow keys, and focus comes back to the card afterwards. Holding Enter presses a step once, so it never places a second door. Dismissing the card with **✕** moves focus to the current mode's button in the mode panel.
 - **The shared-house tour**: the bar's buttons (**Walk through**, **Keep a copy**, **Build your own**) are ordinary buttons, and holding Enter presses each once. So does the header's **Share** button.
 - **P** opens and closes the side panels, and **2** switches between 3D and the [[2D plan|The-2D-plan]].
+- **The Shortcuts card** at the bottom of the Manage tab lists every key from the same table the editor uses, with ⌘, ⇧ and ⌥ on a Mac, and tooltips name their key from it too, for example "Show the 2D plan (2)".
+- **The Android back gesture** closes what's open, in the order **Esc** would: a question or dialog, then the side panels, then the item sheet (see [[Phones and tablets|Phones-and-tablets]]).
 
 The full list is on [[Keyboard shortcuts|Keyboard-shortcuts]]. The walkthrough's mouse look needs a mouse or a touch screen.
 
@@ -47,6 +53,11 @@ The full list is on [[Keyboard shortcuts|Keyboard-shortcuts]]. The walkthrough's
 - In a tour, the house's name is a status line, and the bar is a group named "Shared house". The header's link icon is named "Share a link to this house".
 - The 3D view is announced as "3D view of *house name*", and the 2D plan as "Floor plan of *house name*, *floor*", each with a description of the keys: "Tab and Shift+Tab step through the items on this floor. Enter opens the selected one." Both pass keys through to the editor rather than reading the page with them.
 - Each item reached with Tab is announced in a status line, for example "Sofa selected, 4 of 12.", with "Locked." on a locked item.
+- **Keyboard edits are spoken** in the same polite status line:
+  - **Undo** and **Redo** say what they took back or put back, for example "Undone: move Sofa on Ground Floor.".
+  - After a nudge with the arrow keys or a turn with **R**, the line says where the item now stands, measured to the nearest outer walls by compass side (north is the street, as on the plan), so it reads the same from any camera angle: "Sofa, 2.4 m from the west wall, 1.1 m from the north wall, turned 90°." A door or window is "in the north wall"; an item outside is "in the garden, 1.2 m from the east wall", and one in the recessed entrance "in the porch". If the item now collides, the reason follows. Holding an arrow key, or pressing it several times in a row, speaks once, when the item comes to rest. Turning a selection of several items says "3 items turned 90°", and how many locked ones stayed.
+  - **U** says "Sofa locked." or "3 items unlocked.".
+  - Notices such as a refusal or "Removed Sofa" are spoken as notices, not repeated here, and dragging with the mouse stays silent.
 - The panels button says whether the panels are open, and the side-panel tabs are announced as tabs, with the one that's open marked as selected.
 - The **2D** switch at the head of the walls pill is announced as "2D plan", pressed while the plan is showing.
 - Catalogue tiles say the item's name as well as its price. **Sloped site** and **Recessed entrance** are switches named after their label, the drawer's **All** button says whether it's on, and the floor buttons say the floor's name. Selected item colours are announced as selected.

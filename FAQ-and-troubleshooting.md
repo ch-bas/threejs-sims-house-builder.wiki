@@ -9,10 +9,16 @@ No. The app is a static web page. Your house is stored in your browser's local s
 Current desktop versions of Chrome, Edge, Firefox and Safari, and their mobile versions, with WebGL and hardware acceleration enabled. If the 3D view can't start, you'll see "WebGL Not Available" with suggestions: enable hardware acceleration, update your graphics drivers, or try another browser.
 
 **Can I install it as an app?**
-Yes. In Chrome or Edge on a computer, use the install button in the address bar; on Android, the browser menu's **Install app** or **Add to Home screen**; on an iPhone or iPad, Safari's **Share → Add to Home Screen**. It then opens in its own window with its own icon. It's the same site underneath: it keeps its houses in the browser you installed it from, and it still needs an internet connection to open. See [[Getting started|Getting-started]].
+Yes. In Chrome or Edge on a computer, use the install button in the address bar; on Android, the browser menu's **Install app** or **Add to Home screen**; on an iPhone or iPad, Safari's **Share → Add to Home Screen**. It then opens in its own window with its own icon. It's the same site underneath: it keeps its houses in the browser you installed it from. On a computer it can also open .json house files. See [[Getting started|Getting-started]].
+
+**Does it work offline?**
+Yes, once you've opened it online in that browser (installed or not): it keeps a copy of its own files and opens from it without a connection. Your houses were always kept in the browser, so they're there too. A new version arrives the next time you reload while online. See [[Getting started|Getting-started]].
+
+**Is the offline copy a backup of my houses?**
+No. It holds only the app's own files. Your houses live in the browser's site storage, and clearing the site's data removes both. Use **Manage → Storage & backup → Back up all** to keep a copy that survives.
 
 **Where's my house if I switch computer or browser?**
-Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there. To move everything at once, use **Manage → Storage & backup → Back up all** and **Restore…**. See [[Saving, sharing and history|Saving-sharing-and-history]].
+Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there (or drop it on the page). To move everything at once, use **Manage → Storage & backup → Back up all** and **Restore…**. See [[Saving, sharing and history|Saving-sharing-and-history]].
 
 **Does clearing my browsing data delete my houses?**
 Yes, if you clear the site's data or cookies. Keep what matters with **Manage → Storage & backup → Back up all** first, or export a house as JSON. Private or incognito windows forget everything when they close. Clearing the site's data also empties the photo albums, which the backup doesn't hold: download the photos you want to keep first.
@@ -27,7 +33,10 @@ In EXPLORE, walk onto the stairs to climb them, or press PgUp and PgDn (on a tou
 Yes. Open **View options** (the eye) and switch **m | ft** to **ft**. Every length and area on screen, and the SVG, print and blueprint, then use feet and inches, and length fields take `12'6"`, `12'-6"`, `6 1/2"` or `12.5 ft`. The choice is remembered in this browser, not in the house. The DXF stays in metres. See [[Views and tools|Views-and-tools]].
 
 **The start chooser or the Getting started card is gone. How do I get it back?**
-Both appear once, on a first visit. The chooser's templates are also in **Manage → Templates**. The card is gone for good once you press **✕** or finish all five steps. Clearing the site data brings both back, along with deleting your houses, so back up first. See [[Getting started|Getting-started]].
+Both appear by themselves once, on a first visit. The chooser's templates are also in **Manage → Templates**. The card comes back from **View options → Getting started**, with the steps you've already done ticked. See [[Getting started|Getting-started]].
+
+**How do I open a house file someone sent me?**
+Drag it onto the page from your desktop or downloads, or use **Import** in **Manage → Layout actions**. A backup file dropped on the page restores like **Restore…**: it only adds what this browser lacks. See [[Saving, sharing and history|Saving-sharing-and-history]].
 
 **My achievements are gone.**
 Achievements are kept in the browser, not in the house, so a different browser or cleared site data starts them again. See [[Achievements and statistics|Achievements-and-statistics]].
@@ -256,6 +265,18 @@ The browser refuses to let the site store anything: usually a private window, bl
 **"Changed in another tab" appeared.**
 The same house is open in another tab, and that tab saved last. **Load** takes its version (Undo reverses this); **✕** keeps yours, which will be saved over it.
 
+**It asks "This house was last saved by version …, newer than this one", or the header says "Not saved — a newer version saved this house".**
+This tab is running an older version of the app (usually a tab left open, or one opened offline) and a newer version has saved the house since. Saving from the older one could drop details it doesn't know about, so it asks first. Reload the page to get the newer version, which is the safe answer. If you'd rather carry on here, press **Save here anyway**: it saves in this version for the rest of the visit. **Not now** leaves the saved house alone; the header keeps a **Save here anyway** button for later. See [[Saving, sharing and history|Saving-sharing-and-history]].
+
+**How do I keep a version for good?**
+In **Manage → Saved Layouts → History**, press **📌 Keep** on a restore point, or **📌 Keep this version** to keep the house as it is now. Kept versions stay at the top of History until you **Unpin** them, aren't cleared as new restore points come in, and go into backups. Up to five can be kept. **✏️ Rename** gives one a name.
+
+**A notice says a kept version "was removed so your house could be saved".**
+The browser's storage was so full that the house on screen couldn't be saved even after every restore point had gone, so the oldest kept version gave way: your house always comes first. The notice names the version. To stop it happening again, free space in **Manage → Storage & backup** (a large floor-plan image is the usual culprit, then saved layouts), and keep a backup with **Back up all**, which holds your kept versions.
+
+**Storage & backup says "May be cleared by the browser".**
+The browser hasn't agreed to keep the site's storage for sure, so it may clear it when the disk runs low, or after weeks without a visit. The editor asks for it after your first edit of a visit; browsers decide by how much you use the site, and Firefox asks you. Either way, **Back up all** now and then keeps you safe; the line under it says when you last did.
+
 ## When things go wrong
 
 **The page says "JavaScript is off".**
@@ -268,6 +289,12 @@ The address doesn't exist on the site, often a typo or an old bookmark. Press **
 
 **The page says "Couldn't load the app".**
 Part of the app couldn't be downloaded, usually because a new version was being published as you loaded. The page reloads itself once automatically; if that doesn't help, it stops on this screen. Press **Reload**. Your saved house isn't touched.
+
+**Offline, the page says "Couldn’t open offline".**
+The copy of the app kept for offline use couldn't be used: it was incomplete, or it failed the check against the published version, so the app won't run from it. Your houses are safe in the browser. Connect to the internet and reload; the copy is fetched again.
+
+**Offline, the browser shows its own "no internet" page.**
+This browser hasn't opened the builder online yet (or its site data was cleared), so it has no offline copy. Open it once with a connection.
 
 **The page says "Something went sideways".**
 The editor hit an error. Press **Reload**; that usually fixes it. If it fails again straight after reloading, the saved house itself may be what fails to open, and the screen offers **Start fresh, keep a copy**: your house is moved aside as a recovered copy (restore or download it from History) and you get an empty lot. Starting fresh downloads a little code first; if that fails, nothing is changed: press **Download my house** to keep it safe, then reload or try again.
