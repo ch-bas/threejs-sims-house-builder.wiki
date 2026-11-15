@@ -1,6 +1,6 @@
 # Three.js House Builder
 
-A house builder that runs entirely in your browser. Lay out a lot, raise walls, make the house a rectangle or an L, add floors and a roof, furnish every room from a catalogue of 73 items, some in a choice of colours, then walk through it in first person, upstairs and out into the street, with walkers who go about their day, or export the plan for print and CAD. Lengths show in metres or in feet and inches, whichever you prefer.
+A house builder that runs entirely in your browser. Lay out a lot, raise walls, make the house a rectangle or an L, add floors and a roof, furnish every room from a catalogue of 73 items, some in a choice of colours, then walk through it in first person, upstairs and out into the street, with walkers who keep the clock and use the whole house, play a challenge brief with its own funds and goals, keep the best shots in a photo album, or export the plan for print and CAD. Lengths show in metres or in feet and inches, whichever you prefer.
 
 There is no account and no server: your house is saved in your browser, and you share it by sending a link, which opens as a read-only tour your friend can keep a copy of. You can also install it, so it opens in its own window like an app (see [[Getting started|Getting-started]]).
 
@@ -21,15 +21,15 @@ There is no account and no server: your house is saved in your browser, and you 
 5. [[Site and neighbours|Site-and-neighbours]] — sloped ground, neighbours, the street, pavement and a recessed porch.
 6. [[Tracing a floor plan|Tracing-a-floor-plan]] — build over a drawing of a real house.
 7. [[Furnishing|Furnishing]] — placing, moving, locking, grouping and copying items. The [[Catalogue|Catalogue]] lists every item, and [[Budget|Budget]] covers the funds, the budget and the optional hard budget.
-8. [[Templates, themes and sets|Templates-themes-and-sets]] — ready-made houses, colour themes, furniture sets, Surprise me.
+8. [[Templates, themes and sets|Templates-themes-and-sets]] — ready-made houses, challenge briefs, colour themes, furniture sets, Surprise me.
 9. [[Floors and stairs|Floors-and-stairs]] — more storeys and the stairs between them.
 10. [[Lighting, weather and time of day|Lighting-weather-and-time]] — the sun and sky, lit windows and lamps at night, rain and snow.
 11. [[Wi-Fi and security planning|Wi-Fi-and-security-planning]] — access point coverage and CCTV vision cones.
-12. [[Views and tools|Views-and-tools]] — the camera, metres or feet and inches, the distance tool, labels, the heatmap, the minimap, render quality and photo mode.
+12. [[Views and tools|Views-and-tools]] — the camera, metres or feet and inches, the distance tool, labels, the heatmap, the minimap, render quality, sounds, photo mode and the photo album.
 13. [[The 2D plan|The-2D-plan]] — a top-down plan where you can edit items, walls and zones.
-14. [[Walkthrough|Walkthrough]] — walk the house, climb the stairs, open doors, sit down and step outside, with the keyboard and mouse or by touch.
+14. [[Walkthrough|Walkthrough]] — walk the house, climb the stairs, open doors, sit down, switch the lamps and step outside, with the keyboard and mouse or by touch.
 15. [[Phones and tablets|Phones-and-tablets]] — the touch layout.
-16. [[Achievements and statistics|Achievements-and-statistics]] — the 15 achievements, room scores and the numbers behind your house.
+16. [[Achievements and statistics|Achievements-and-statistics]] — the 19 achievements, room scores, what the walkers go without and the numbers behind your house.
 17. [[Saving, sharing and history|Saving-sharing-and-history]] — autosave, the library, share links and the shared-house tour, restore points and the one-file backup.
 18. [[Export and print|Export-and-print]] — JSON, CSV, GLB, PNG, SVG, DXF and print to scale.
 19. [[Accessibility|Accessibility]] — reduced motion, the keyboard and screen readers.
@@ -49,4 +49,4 @@ The app is a Next.js 15 static export with React 18 and raw Three.js (no react-t
 - [[Development and testing|Development-and-testing]] — commands, CI, checking changes in a browser.
 - [[Releasing|Releasing]] — milestone branches, the release pull request, the GitHub release and the Pages deploy.
 
-The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.34.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added. The site's [third-party-licenses.txt](https://ch-bas.github.io/threejs-sims-house-builder/third-party-licenses.txt) lists the licences of every package, font and model it ships.
+The code lives at [ch-bas/threejs-sims-house-builder](https://github.com/ch-bas/threejs-sims-house-builder). Bugs and ideas go in [the issue tracker](https://github.com/ch-bas/threejs-sims-house-builder/issues). This wiki describes version 1.35.0; the [changelog](https://github.com/ch-bas/threejs-sims-house-builder/blob/main/CHANGELOG.md) lists what each release added. The site's [third-party-licenses.txt](https://ch-bas.github.io/threejs-sims-house-builder/third-party-licenses.txt) lists the licences of every package, font and model it ships.

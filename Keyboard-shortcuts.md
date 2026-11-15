@@ -142,9 +142,10 @@ With a wall started, digits go to the length field, so **2** types a 2 instead o
 
 | Action | Keys |
 | --- | --- |
-| Move between Take photo and Done | Tab / Shift+Tab |
+| Move between Take photo, Save to album, Album and Done | Tab / Shift+Tab |
 | Press the focused button | Enter or Space |
-| Leave photo mode | Esc |
+| Close the album, if it's open | Esc |
+| Leave photo mode | Esc (again, if the album was open) |
 
 Every other shortcut is off while photo mode is on, except the walking keys during a walkthrough. See [[Views and tools|Views-and-tools]].
 
@@ -156,6 +157,7 @@ Every other shortcut is off while photo mode is on, except the walking keys duri
 | Sprint | Hold Shift |
 | Look around | Move the mouse (after clicking the view) |
 | Sit down on the seat in reach / stand up | E |
+| Switch the lamp in reach off or on (at night) | E |
 | Floor up / floor down (lands you at the stairs) | PgUp / PgDn |
 | One hour earlier / later | [ / ] |
 | Release the mouse pointer | Esc |

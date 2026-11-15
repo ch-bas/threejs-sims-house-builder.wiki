@@ -41,6 +41,7 @@ At night the house looks lived in, without any extra lights:
 - **Glowing lamps**: lamp shades and bulbs glow brighter as it gets dark, and each lamp that casts light has a soft halo round its bulb.
 - **The street**: the neighbours' houses have some windows lit and some dark.
 - **Walking at night**: in the [[Walkthrough|Walkthrough]], a room with a lamp on fills with a soft warm light while you're in it. From inside, the windows show the dark outside rather than glowing.
+- **Switching lamps**: in EXPLORE, while the lamps are lit, press **E** facing a lamp to switch it off or on. A lamp switched off casts no light, its shade stays dark and its room's windows stop glowing unless another lamp lights them. It's only for that walk: every lamp is back on when you leave EXPLORE. See [[Walkthrough|Walkthrough]].
 
 Limits:
 
@@ -48,6 +49,18 @@ Limits:
 - Lamps don't cast shadows.
 - Light stays on its side of the outside walls: a lamp indoors doesn't light the garden, the neighbours, the outside of the walls, the eaves or the dormers.
 - A lamp on a floor that isn't being shown lights nothing; with **All** floors on, every floor's lamps can light.
+
+## The walkers' day
+
+The [[walkers|Furnishing]] keep the same clock:
+
+| Time | What they do |
+| --- | --- |
+| 23:00 to 07:00 | They head for bed, or the sofa. A walker who gets there sleeps for 60 to 90 seconds of real time, then gets up and wanders a while before going back, so a stopped clock doesn't pin everyone in bed. At 07:00 everyone gets up. |
+| Around 08:00, 13:00 and 19:00 | Mealtimes, from 45 minutes before to 45 minutes after: hunger presses sooner, so they drift to the fridge and the stove. |
+| The rest of the day | They go where their needs take them, or wander. |
+
+A bed sleeps one walker, or two if it's a double (1.35 m wide or more). In EXPLORE, walking up to a sleeper's bed or sofa gets them up. Speed up time to watch a house go to bed and get up again.
 
 ## Weather
 

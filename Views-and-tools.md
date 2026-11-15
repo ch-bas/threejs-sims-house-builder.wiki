@@ -1,6 +1,6 @@
 # Views and tools
 
-This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (metres or feet and inches, photo mode, distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
+This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (metres or feet and inches, photo mode and the photo album, distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
 
 None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The exceptions are **Quality** and the length unit (**m | ft**), which this browser remembers.
 
@@ -15,7 +15,7 @@ The row of buttons under the three modes (bottom right) holds, from left to righ
 | **Surprise me** | Refurnishes the floor. See [[Templates, themes and sets|Templates-themes-and-sets]]. |
 | **Show minimap** / **Hide minimap** | The minimap, below. 3D only. |
 | **Snap to grid** / **Snap off** | Dragged items land on a 0.5 m (1' 8") grid. Also **G**. |
-| **Enable sounds** / **Mute sounds** | Sound effects, below. |
+| **Enable sounds** / **Add ambience: rain and footsteps in EXPLORE** / **Mute sounds and ambience** | Steps through Off, Sounds and Sounds + ambience. See [Sounds](#sounds) below. |
 | **Show camera cones** / **Hide camera cones** | Security cameras' 3D vision cones. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]]. 3D only. |
 | **Show walkers** / **Hide walkers** | People who go about their day on each storey you can see. See [[Furnishing|Furnishing]]. 3D only. |
 | **View options** (the eye) | Opens the View options menu, below. |
@@ -74,12 +74,25 @@ The SVG, the print to scale and the blueprint follow the unit, with sizes, areas
 
 Photo mode saves a clean picture of the 3D view, without any of the editor's panels.
 
-1. Open **View options** and press **Photo mode** (beside the View heading). The menu closes and every panel, pill and chip disappears, leaving the house and a small shutter bar at the bottom: "Frame the shot", **Take photo** and **Done**.
+1. Open **View options** and press **Photo mode** (beside the View heading). The menu closes and every panel, pill and chip disappears, leaving the house and a small shutter bar at the bottom: "Frame the shot", **Take photo**, **Save to album**, **Album** with the number of photos, and **Done**.
 2. Frame the shot with the mouse or your fingers: drag to orbit, right-drag or two fingers to pan, the wheel or a pinch to zoom. The view is centred on the whole window while the panels are hidden, and dragging only moves the camera: nothing in the house can be picked or moved.
 3. Press **Take photo**. The browser downloads a PNG named after the house, such as `garden-cottage-photo.png`, at twice the screen's resolution (a 1440 × 900 window gives a 2880 × 1800 picture; the longer side is capped at 4096 pixels, 3072 on a phone). Take as many as you like.
-4. Press **Done** or **Esc** to bring the editor back, with the keyboard focus on View options.
+4. Or press **Save to album** to keep the shot in the house's album instead; see below.
+5. Press **Done** or **Esc** to bring the editor back, with the keyboard focus on View options.
 
 ![Photo mode: the HUD hidden, the house framed, and the shutter bar at the bottom](images/photo-mode.png)
+
+#### The photo album
+
+Each house has its own album of up to **30 photos**, kept in this browser.
+
+![Photo mode at night with the album open above the shutter bar: three photos of the house, taken at 21:15 in clear weather, 18:30 in the rain and noon, each with Download and Delete](images/photo-album.png)
+
+- **Save to album** takes the shot and keeps a copy: a JPEG of at most 2048 pixels on its longer side, with a small thumbnail, the time you took it and the scene's hour and weather. The hint on the bar says how it went: "Kept in the album", "Kept · oldest removed", "Not kept", "No room left to keep it" or "Couldn't keep it". The full-size PNG is what **Take photo** downloads; the album doesn't keep it.
+- **Album** opens the album above the shutter bar, newest first. Each photo shows its thumbnail, how long ago it was taken ("3 min ago"), and the scene's hour and weather ("18:30 · Rain"). **Download** saves the album's JPEG, named after the house (`garden-cottage-photo.jpg`). **Delete** asks first, since a deleted photo can't be brought back. Press **Album** again, or **Esc**, to close it; a second **Esc** leaves photo mode.
+- With 30 photos of the house already kept, saving another asks first ("The album keeps 30 photos of each house"), and **Keep and remove** makes room by removing the oldest. Cancel keeps the album as it was.
+- Albums go by house: a house's copies (a library copy, a kept copy of a shared house) share its album. A new house, a template or a challenge starts an empty one.
+- The album lives in the browser's IndexedDB, apart from the saved houses: it isn't in share links, JSON files, restore points or the backup file, and clearing the site's data deletes it. A browser that won't store it, such as some private windows, keeps the photos until the tab closes and says so. Several tabs share the album, and a save or delete in one shows in the others. See [[Data safety|Data-safety]].
 
 While photo mode is on, the editor's keyboard shortcuts are switched off, so a stray key can't change the house; only **Tab**, **Enter** and **Space** on the shutter bar's buttons and **Esc** work. During a walkthrough the walking keys still work too, so you can take a photo from inside the house. Photo mode is 3D only: on the 2D plan its button is disabled ("Photo mode — switch back to 3D view"). For a picture with the panels in it, use **Manage → Camera → Screenshot PNG**; see [[Export and print|Export-and-print]].
 
@@ -202,7 +215,15 @@ On a touch screen, round **Orbit**, **Pan**, **In**, **Out** and **Fit** buttons
 
 ## Sounds
 
-**Enable sounds** in the mode panel turns on short sound effects, made by the browser on the spot (nothing is downloaded): a click when you place an item, one for removing, one for rotating, and a chime when you unlock an achievement. Sounds are off when the editor opens.
+The sound tile in the mode panel steps through three settings, and its tooltip says what the next press does:
+
+| Setting | Tooltip | What plays |
+| --- | --- | --- |
+| Off | **Enable sounds** | Nothing. This is how the editor opens. |
+| Sounds | **Add ambience: rain and footsteps in EXPLORE** | Short sound effects: a click when you place an item, one for removing, one for rotating, and a chime when you unlock an achievement. |
+| Sounds + ambience | **Mute sounds and ambience** | The same, plus rain on the roof and your footsteps while you walk in EXPLORE. See [[Walkthrough|Walkthrough]]. |
+
+Muting turns both off, so the ambience never plays with the sounds off. Everything is made by the browser on the spot; nothing is downloaded.
 
 Every action plays its sound once, however many items it touches: rotating, duplicating or deleting a whole selection is one cue, not one per item. When the editor declines something, a short low **refused** sound plays instead, so it isn't silent: turning a locked item, a purchase over the [[hard budget|Budget]], a furniture set with no free spot, or a new item on a floor that already holds as many items as it can.
 

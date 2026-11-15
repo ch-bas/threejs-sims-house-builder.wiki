@@ -32,9 +32,13 @@ At the top of the screen are the panels button (which opens the side panels full
 
 ### The ⋯ tray
 
-**⋯** folds out the rest of the controls above the mode bar: the cost with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, sounds, vibration (on phones that can vibrate), camera cones, walkers and View options.
+**⋯** folds out the rest of the controls above the mode bar: the cost with the **Hard budget** switch, the **2D / 3D** switch, speed up time, Surprise me, the minimap, snap to grid, the sound tile (off, sounds, or sounds with EXPLORE's rain and footsteps), vibration (on phones that can vibrate), camera cones, walkers and View options.
 
 While the [[hard budget|Budget]] is on, the funds left stay on the dock as a row of their own above the mode bar, with the switch beside them, so you can see why a tile is greyed out without opening the tray. The **Funds** field joins that line when you open **⋯**, reading for example "$4,005 LEFT · Hard budget · $8,000" (on a narrow phone the field wraps to a line of its own). Tap it to type new funds; the number pad opens. See [[Budget|Budget]].
+
+## A challenge's checklist
+
+Under a [[challenge brief|Templates-themes-and-sets]], the checklist sits at the top right under the walls pill, folded to its title and the count ("Family of four 2/4"), so it covers little of the house. Tap it to see the goals, and again to fold it. It steps aside while the zone, wall or calibration chip takes that row, and isn't shown while you walk.
 
 ## Camera buttons and gestures
 
@@ -121,13 +125,14 @@ Press **EXPLORE** in the mode bar to walk through the house by touch:
 - The **thumb stick** at the bottom left walks: push it the way you want to go, a little for a slow walk, most of the way for walking speed. Push it right to the rim to **sprint**, as Shift does on a keyboard; its knob fills while you sprint.
 - In a house with more than one floor, **floor up** and **floor down** buttons sit beside the stick. They take you to the stairs on the next floor, like PgUp and PgDn.
 - When a chair, sofa or bed is in reach, a **Sit** button appears at the bottom right; it becomes **Stand** while you sit. Sitting turns you to face the TV.
+- At night, with a lamp in reach, the same button reads **Switch off** or **Switch on**, with a lamp icon, and does what **E** does on a keyboard. See [[Walkthrough|Walkthrough]].
 - The bar at the top shows the floor and the time, with **✕** to leave. **Tap the clock** to move the time on an hour. Leaving takes you back to the mode you came from.
 
 Walk onto the stairs to climb them, or use the floor buttons. Doors swing open as you come up to them. Walk through an outside door to go out onto the lot. See [[Walkthrough|Walkthrough]].
 
 ## Photo mode and calibration by touch
 
-**Photo mode** is in **View options**, in the **⋯** tray, beside the **m | ft** switch for metres or feet and inches. In feet, length fields switch to a text keyboard, since a number pad has no ' or " key. With the HUD hidden, one finger orbits and a pinch zooms; tap **Take photo** to save the picture, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
+**Photo mode** is in **View options**, in the **⋯** tray, beside the **m | ft** switch for metres or feet and inches. In feet, length fields switch to a text keyboard, since a number pad has no ' or " key. With the HUD hidden, one finger orbits and a pinch zooms; tap **Take photo** to save the picture, **Save to album** to keep it in the house's album, **Album** to look through it, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
 
 To **calibrate a traced plan**, open the side panels, press **Calibrate scale** in Room Settings and tap the two points on the plan; a drag between taps pans, as usual. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 

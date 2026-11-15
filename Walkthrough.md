@@ -1,6 +1,6 @@
 # Walkthrough
 
-**EXPLORE** mode puts you inside the house at eye height. You can walk from room to room, with the doors opening as you come, climb the stairs, go out of the front door and look round the street. It works with a keyboard and mouse, and on phones and tablets with touch controls.
+**EXPLORE** mode puts you inside the house at eye height. You can walk from room to room, with the doors opening as you come, climb the stairs, switch the lamps at night, go out of the front door and look round the street, with rain on the roof and your footsteps if you like. It works with a keyboard and mouse, and on phones and tablets with touch controls.
 
 ![Walking through the living room in EXPLORE mode](images/walkthrough.png)
 
@@ -22,7 +22,7 @@ While you walk, a few hints sit over the view:
 
 - **At the top**: the floor you're on and the time of day, with a sun or moon.
 - **At the bottom**, before you click: "Click to look around · Esc again to exit". Once the pointer is locked it lists the walking keys: **WASD** walk, **Shift** sprint, **PgUp/PgDn** floor (only in a house with more than one floor), **[ ]** time and **Esc** release.
-- **In the middle**, a small dot marks where you're looking. When a seat is in reach it grows into a ring with a prompt such as "E Sit on Sofa", or "E Stand up" while you're sitting.
+- **In the middle**, a small dot marks where you're looking. When a seat is in reach it grows into a ring with a prompt such as "E Sit on Sofa", or "E Stand up" while you're sitting. At night a lamp in reach gives "E Switch off Floor Lamp" or "E Switch on Floor Lamp" (see [Switching lamps](#switching-lamps)).
 
 ## Stairs and floors
 
@@ -37,7 +37,7 @@ Doors open for you. Walk up to one and, once you're within about 1.8 m, it swing
 
 ![Walking up to an interior door in EXPLORE: it has swung open away from the walker, into the room beyond](images/door-open.png)
 
-Doors only move while you walk. In DESIGN and FURNISH, on the 2D plan, in the exports and in the GLB they are always shut, and leaving EXPLORE shuts any door that was open. With the system's "reduce motion" setting on, a door opens and shuts in one step instead of swinging.
+Doors open for the walkers too, the nearest person deciding which way a door swings, and with the walkers on they do so in the orbit view as well; see [[Furnishing|Furnishing]]. Otherwise doors move only while you walk. On the 2D plan, in the exports and in the GLB they are always shut, and leaving EXPLORE shuts any door that was open (unless a walker is passing through it). With the system's "reduce motion" setting on, a door opens and shuts in one step instead of swinging, and since the walkers then stand still, only you open doors.
 
 ## Outside
 
@@ -48,6 +48,26 @@ Garden items are solid outside, like furniture is indoors.
 ## Sitting down
 
 Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and press **E**. The seat has to be on your side of the wall: you can't sit on a seat behind a wall or a partition, or on an indoor sofa from the lawn outside. You sit down facing the nearest TV in front of the seat, if it's in the same room, or the way the seat faces if not. You sit at the same height as the walkers on the same sofa, chair or bench, and a resized seat raises you both. Press **E** again, or take a step, to stand up where you were. A garden bench works too. Sitting and standing ease you into place, unless the system's "reduce motion" setting is on, in which case they happen in one step.
+
+## Switching lamps
+
+At night, when the lamps are lit (from 17:00 to 07:00), walk up to a lamp, floor lamp, pendant light or lamppost, look towards it and press **E** to switch it off; press **E** again to switch it back on. The prompt in the middle names the lamp and says which way it will go. A switched-off lamp casts no light, its shade goes dark and the windows of its room stop glowing if no other lamp lights them.
+
+![At 22:00 in EXPLORE, facing a lit lamp in the bedroom: the prompt reads "E Switch off Lamp"](images/lamp-switch.png)
+
+- Like a seat, a lamp has to be within reach and on your side of the wall. What you face comes first, and a seat before a lamp, so a lamp beside the sofa never takes **E** from sitting down.
+- By day no lamp is offered: switching one would change nothing you can see.
+- Switching a lamp isn't an edit. It's only for this walk: there's no undo step and nothing is saved, every lamp is back on when you leave EXPLORE, and loading another house resets them.
+- On a touch screen the **Sit** button becomes **Switch off** or **Switch on**, with a lamp icon, while a lamp is in reach.
+
+## Rain and footsteps
+
+The sound tile in the mode panel has a third setting, **Sounds + ambience** (see [[Views and tools|Views-and-tools]]). With it on, EXPLORE adds two sounds, both made by the browser on the spot:
+
+- **Rain** while the weather is rain: soft and dull through the roof when you're indoors, louder and brighter out on the lot. It fades in and out rather than starting with a click. Snow is silent.
+- **Footsteps** paced by the distance you walk, about one every 0.75 m: standing still or walking into a wall makes no sound, and sprinting steps twice as often. They land on a floor indoors and, softer, on grass outside. With the system's "reduce motion" setting on, the footsteps are left out and the rain stays.
+
+The ambience plays only on the 3D walk, and goes quiet while the tab is hidden.
 
 ## Time of day
 
@@ -76,7 +96,7 @@ See [[Phones and tablets|Phones-and-tablets]].
 - Every template has a front door and windows, so you can walk out of any of them onto the lot.
 - On a low attic or loft, pictures and curtains hang below the ceiling instead of poking through it. See [[Furnishing|Furnishing]].
 - Camera cones hide with their storey while you walk, and don't show through floors and ceilings.
-- If the walkers are on, they keep going about their day while you walk: wandering, sitting down, giving way, and going to the fridge, the sofa or the TV when they need to (see [[Furnishing|Furnishing]]). You and they are solid to each other: you can't walk through a walker, and a walker never walks into you, but waits a moment and then goes round you. Nobody takes a seat someone else is sitting in, so a walker won't sit on top of you, and you can't sit where a walker sits. A walker who is in your way on the way to or from a seat steps aside after a couple of seconds.
+- If the walkers are on, they keep going about their day while you walk: wandering, sitting down, giving way, going to the fridge, the sofa, the TV, the computer or the bathroom when they need to, to bed at night and to the kitchen at mealtimes (see [[Furnishing|Furnishing]]). Walk up to a sleeper's bed or sofa and they get up: it's yours. You and they are solid to each other: you can't walk through a walker, and a walker never walks into you, but waits a moment and then goes round you. Nobody takes a seat someone else is sitting in, so a walker won't sit on top of you, and you can't sit where a walker sits. A walker who is in your way on the way to or from a seat steps aside after a couple of seconds.
 - Walkers belong to their storey. Climbing the stairs, pressing PgUp or PgDn or switching floors doesn't make them vanish and reappear somewhere else: the walkers on the floor you left carry on where they were when you come back.
 - Security cameras spot you, as they spot the walkers: a camera's cone turns red when you walk into it. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Standing still costs nothing: the view only redraws when you move or something in it does. Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
@@ -95,7 +115,7 @@ EXPLORE is for looking around, whichever view you're in. Controls that would cha
 - Surprise me, Add floor and the Hard budget switch;
 - the side panels' Arrange, Clear floor, Lock all, Import, Templates, Saved Layouts, themes and the Build and Buy tabs, and Restore and the delete buttons in Storage & backup.
 
-**Still on:** undo and redo, the exports, Back up all, time of day and the weather.
+**Still on:** undo and redo, the exports, Back up all, time of day, the weather, and switching lamps with **E**, which isn't an edit.
 
 ## Limitations
 

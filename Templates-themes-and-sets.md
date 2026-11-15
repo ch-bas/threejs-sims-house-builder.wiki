@@ -1,6 +1,6 @@
 # Templates, themes and sets
 
-Three shortcuts get you from an empty lot to a furnished house quickly: **templates** replace the whole house with a ready-made one, **themes** recolour what you have, and **furniture sets** drop a group of matching pieces into the room. **Surprise me** does a bit of all three for one floor.
+Three shortcuts get you from an empty lot to a furnished house quickly: **templates** replace the whole house with a ready-made one, **themes** recolour what you have, and **furniture sets** drop a group of matching pieces into the room. **Surprise me** does a bit of all three for one floor. For something to aim at, a **challenge** gives you an empty lot, funds and goals to meet.
 
 Everything here is a normal change: one Undo reverses it.
 
@@ -23,6 +23,32 @@ Every template has a front door and windows, so in EXPLORE you can walk out onto
 Choosing one **replaces the whole house**: its size, floors and furniture. Your hard budget switch and what earlier sales wrote off stay yours. If the house on screen has any work in it, the editor asks first. Before replacing it, a restore point of your house is taken (see [[Saving, sharing and history|Saving-sharing-and-history]]), and a line under the list confirms, for example "Loaded the Kitchen template. Undo brings back the house it replaced." You can pick the same template again to start it over.
 
 Under the [[hard budget|Budget]], the furniture the template replaces sells back at 80 %, and a template you can't afford is refused with a message saying what it costs and what is left.
+
+## Challenges
+
+Under the templates in **Manage → Templates**, the **Challenges** list has five briefs: "An empty lot, funds and goals to meet. Draw a zone round each room to score it." Each button shows the brief's name, its funds and one line about it; resting the mouse on it lists the goals.
+
+| Challenge | Lot | Funds | Goals |
+| --- | --- | --- | --- |
+| Starter home: "A first place of your own on a small lot." | 9 × 7 m | $8,000 | A bedroom, a kitchen and a bathroom, each at 3★ or more |
+| Shoestring studio: "Somewhere to sleep and cook, for very little." | 6 × 5 m | $4,000 | A bedroom at 1★ or more, a kitchen at 1★ or more, spend under $3,000 |
+| Family of four: "Two bedrooms, room to cook and wash, over two storeys." | 10 × 8 m | $20,000 | 2 bedrooms at 3★ or more, a kitchen and a bathroom at 3★ or more, 2 storeys |
+| Show home: "One perfect room to sell the rest." | 8 × 8 m | $12,000 | A room with all 5 stars, a living room at 4★ or more |
+| Night shift: "A home that works after dark." | 9 × 8 m | $10,000 | 3 rooms, every one with a lamp; a study at 3★ or more |
+
+Pressing one **replaces the whole house** with an empty lot of that size, one storey high, with the brief's funds and the [[hard budget|Budget]] switched on. If the house on screen has any work in it, the editor asks first ("Replace your current house with the Family of four challenge?"), and the question says the challenge brings its own funds and that your house's funds come back with it on Undo. A brief's lot that nothing has been done on yet is replaced without asking. A restore point is taken first, as for a template, and a line under the list confirms: "Started the Family of four challenge. Undo brings back the house it replaced." Nothing is sold back: a challenge is a new game, not a purchase.
+
+### The checklist
+
+While the house is played under a brief, its checklist sits under the house card at the top left: the brief's name, how many goals are met ("2/4", then "Done!" in green), and each goal with an empty ring or a green tick. It ticks off live as you build. Press its title to fold it down to that one line, and again to open it.
+
+![The Family of four checklist at the top left: two goals of four met, the kitchen and the bathroom at three stars, with the hard budget on and $7,125 left of $20,000](images/challenge-chip.png)
+
+- **A zone is needed per room.** The room goals read the [room scores](Achievements-and-statistics#room-scores), and a room is scored only once a zone is drawn round it, so a furnished kitchen with no zone counts for nothing. While a room goal is still open, the checklist says "Draw a zone round each room to score it." See [[Rooms and zones|Rooms-and-zones]].
+- **Spend under** counts what you have spent as the hard budget does: the price of everything standing, plus what selling things back has lost. See [[Budget|Budget]].
+- **Storeys** counts the floors: add one with **+** in the floor pill. **3 rooms, every one with a lamp** needs at least three furnished rooms, and a lamp in every furnished room.
+- The brief is part of the house: it rides undo and redo, autosave, Saved Layouts, JSON files and share links. A template or another house loaded over it ends it.
+- The checklist isn't shown in a shared-link tour or while you walk the house, and it steps aside while the zone, wall or calibration chip would cover it. On a phone it sits at the top right, folded to its title; tap it to open. See [[Phones and tablets|Phones-and-tablets]].
 
 ## Themes
 
@@ -71,4 +97,4 @@ A saved set keeps the pieces' sizes, colours, rotations and groups. Doors and wi
 - Under the hard budget, the furniture it replaces is sold back at 80 %, as if you had demolished it.
 - Press it again for a different result; Undo brings back what was there.
 
-Templates, themes, furniture sets and Surprise me are all switched off in EXPLORE, which never edits the house. See [[Walkthrough|Walkthrough]].
+Templates, challenges, themes, furniture sets and Surprise me are all switched off in EXPLORE, which never edits the house. See [[Walkthrough|Walkthrough]].

@@ -65,6 +65,16 @@ The ring (`lib/version-history.ts`) keeps at most ten points within a size budge
 - **Stable ids.** Entries are looked up by an `id` written once, never by `savedAt`, which may be clamped after a clock change.
 - **Deduplication.** An unchanged design doesn't use up a slot.
 
+## The photo album (IndexedDB)
+
+Since 1.35.0 the photo album (`lib/photo-album.ts`, loaded with `import()` as photo mode opens) is the app's first use of IndexedDB: a database named `standalone-room-organizer-album` with one `photos` store, indexed by `houseId`. It is a separate tenant with its own quota and never goes near `localStorage`, the restore points or the backup.
+
+- **Per house, capped.** Photos are keyed by `layout.id`, so copies of a house share an album. At 30 photos (`ALBUM_CAP`) a save asks before the oldest go, writes the new photo first and only then removes the old ones, so a full disk loses nothing; another tab's save in between is caught by re-reading.
+- **Plain bytes.** Records hold an `ArrayBuffer` (a JPEG copy of at most 2048 px) and a data-URL thumbnail, never a Blob: Safari's private windows open IndexedDB but refuse to store Blobs. Records this version can't read are skipped (`isAlbumPhoto`).
+- **Fallbacks.** Where the database won't open, the album runs in memory for the session (`session`), or `blocked` when a newer version of the page holds the database in another tab; the album says so. A failure other than the quota moves it to memory for the rest of the session; a full quota reports "No room left to keep it".
+- **Several tabs.** Saves and deletes are announced on a `BroadcastChannel`, so every open album stays current. A connection closed by another tab's upgrade is reopened once.
+- **Not in backups.** The backup file, JSON exports, share links and restore points don't carry photos, and the storage meter doesn't count them. Clearing the site's data deletes the album; the user docs tell people to download photos they want to keep.
+
 ## Backups
 
 `lib/backup.ts` writes one versioned file (`format: 'house-builder-backup'`, `BACKUP_VERSION`) holding the open house, library, restore points, recovery copies, received houses, custom sets and an explicit list of settings keys (`BACKUP_SETTINGS_KEYS`).
@@ -100,5 +110,5 @@ Autosave is last-writer-wins across tabs. `use-layout-persistence.ts` listens fo
 - Writing to storage? Use `safe-storage`, and `setItemEvictingSnapshots` for anything that can be large.
 - Replacing the whole house? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then `history.commitNow()`, `applyLayout`, `markLayoutLoaded()`.
 - Asking or refusing? `askConfirm` and `notifyRefused`, never a native dialog. See [[Architecture|Architecture]].
-- Adding a stored key? Decide its storage-meter tenant, and whether a backup carries it.
-- Adding a layout field? Teach the schema to validate and repair it, keep it optional so old saves still load, and add tests in `lib/schema.test.ts`.
+- Adding a stored key? Decide its storage-meter tenant, and whether a backup carries it. Large binary data (like the album) belongs in IndexedDB, not `localStorage`.
+- Adding a layout field? Teach the schema to validate and repair it, keep it optional so old saves still load, and add tests in `lib/schema.test.ts`. The challenge brief (`layout.challenge`, 1.35.0) is the latest example: `repairChallenge` drops an unknown brief and the house loads without it, never refused.

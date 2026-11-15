@@ -15,7 +15,7 @@ Yes. In Chrome or Edge on a computer, use the install button in the address bar;
 Local storage belongs to one browser profile on one machine. Send yourself a share link, or export a JSON file and import it there. To move everything at once, use **Manage → Storage & backup → Back up all** and **Restore…**. See [[Saving, sharing and history|Saving-sharing-and-history]].
 
 **Does clearing my browsing data delete my houses?**
-Yes, if you clear the site's data or cookies. Keep what matters with **Manage → Storage & backup → Back up all** first, or export a house as JSON. Private or incognito windows forget everything when they close.
+Yes, if you clear the site's data or cookies. Keep what matters with **Manage → Storage & backup → Back up all** first, or export a house as JSON. Private or incognito windows forget everything when they close. Clearing the site's data also empties the photo albums, which the backup doesn't hold: download the photos you want to keep first.
 
 **Why don't the neighbours, the roof or the slope show on the plan?**
 They're 3D only. The 2D plan and the plan exports draw floors: walls, openings, items, stairs, zones and coverage. See [[Site and neighbours|Site-and-neighbours]] and [[Roof and dormers|Roof-and-dormers]].
@@ -140,16 +140,34 @@ Switch on the **Hard budget** in the mode panel; a **Funds** field appears besid
 Click one of the small dots in the corner of its catalogue tile (on a touch screen, tap the round colour button until it shows the colour you want), then place it as usual. Only some items have colours; you can still recolour any item after placing it. See [[Furnishing|Furnishing]].
 
 **Why does Statistics give my kitchen only three stars?**
-Room scores check five things: enough decor for the room's size, a window on its walls, a lamp, no collisions, and furniture covering under 70 % of the floor. The line under the room says which it's missing. A zone gets scored only once its furniture makes a room, such as a fridge, a stove and a counter for a kitchen. See [[Achievements and statistics|Achievements-and-statistics]].
+Room scores check five things: enough decor for the room's size, a window on its walls, a lamp, no collisions, and furniture covering under 70 % of the floor. The line under the room says which it's missing. A zone gets scored only once its furniture makes a room, such as a fridge, a stove and a counter for a kitchen. With **Draw zone** on, click the zone on the plan and the chip at the top says what would earn more stars. See [[Achievements and statistics|Achievements-and-statistics]].
+
+**My kitchen doesn't count for a challenge or an achievement.**
+Rooms are scored by zone, so a furnished room with no zone over it counts for nothing. Draw a zone round it, or press **Name this room** in **Build → Zones**. The plan then writes its type and stars under its name. See [[Rooms and zones|Rooms-and-zones]].
+
+**How do I start a challenge, and how do I stop one?**
+**Manage → Templates → Challenges** starts one on an empty lot, with its own funds and the hard budget on; Undo brings your house back. A challenge ends when another house replaces it, such as a template or a saved layout. See [[Templates, themes and sets|Templates-themes-and-sets]].
 
 **My traced plan is the wrong size.**
 In **Build → Room Settings**, press **Calibrate scale**, click the two ends of a length you know on the drawing, type that length, then drag the drawing into place. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 
 **How do I take a picture without the panels?**
-Open **View options** (the eye) and press **Photo mode**, frame the shot, then press **Take photo**. It saves a PNG at twice the screen's resolution. See [[Views and tools|Views-and-tools]].
+Open **View options** (the eye) and press **Photo mode**, frame the shot, then press **Take photo**. It saves a PNG at twice the screen's resolution. **Save to album** keeps a copy in the house's album instead, which **Album** opens. See [[Views and tools|Views-and-tools]].
+
+**Where are my album photos? Are they in my backup?**
+In this browser only, in its IndexedDB storage, 30 per house at most. They aren't in the backup file, JSON exports, share links or restore points, so use **Download** on any photo you want to keep. In a private window they last until the tab closes. See [[Data safety|Data-safety]].
 
 **The walkers keep going to the fridge.**
-They're hungry. Walkers get hungry, tired and bored over time and go to the fridge or stove, the sofa or bed, or the TV or bookshelf to put it right, then wander again. See [[Furnishing|Furnishing]].
+They're hungry, or it's a mealtime: around 08:00, 13:00 and 19:00 hunger presses sooner. Walkers get hungry, tired, bored and in need of a wash over time and go to the fridge or stove, the sofa or bed, the TV, computer or bookshelf, or the bathroom to put it right, then wander again. See [[Furnishing|Furnishing]].
+
+**All the walkers have gone to bed.**
+It's night. From 23:00 to 07:00 they head for a bed or the sofa and sleep for a minute or so before getting up again. Move the clock past 07:00 (**]**, or the slider in **Style → Time of Day**) and they're up. **Manage → Statistics → Household** says whether each floor has somewhere to eat, rest and wash. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
+
+**E won't switch a lamp off.**
+Lamps switch only while they're lit, from 17:00 to 07:00, in EXPLORE. Stand close, on the same side of the wall, and face the lamp: a seat in front of you takes **E** first. See [[Walkthrough|Walkthrough]].
+
+**I hear no rain or footsteps.**
+They're the sound tile's third setting: press it until its tooltip reads "Mute sounds and ambience". Then they play in EXPLORE only, the rain only when the weather is rain. See [[Views and tools|Views-and-tools]].
 
 **A walker is in my way in EXPLORE.**
 Walkers are solid, so you can't walk through them, but they don't walk into you either: they stop and then go round you. Step aside, or wait a moment. See [[Walkthrough|Walkthrough]].

@@ -30,7 +30,7 @@ While the hard budget is on, a **Funds** field sits on the switch's line, after 
 - Type a whole amount, with or without "$" and with commas or spaces between the thousands: "8000", "8,000" and "$8 000" all work. Anything else, such as "5k", "1e6", a negative number or a decimal, is refused with a notice ("Funds take a plain amount, like $8,000") and the funds stay as they were.
 - Funds run from **$100** to **$100,000,000**. An amount outside that range is set to the nearest end, and a notice says so ("Funds go up to $100M", "Funds start at $100").
 - The field always shows the amount with commas ("12,000"), whatever the language of your browser.
-- Setting the funds is one undo step. They belong to the house: they're saved with it and travel with undo, autosave, Saved Layouts, restore points, JSON files and share links. Loading a template keeps your funds, like the rest of your budget.
+- Setting the funds is one undo step. They belong to the house: they're saved with it and travel with undo, autosave, Saved Layouts, restore points, JSON files and share links. Loading a template keeps your funds, like the rest of your budget; a challenge brief brings its own (see [Challenge funds](#challenge-funds)).
 - The funds count whether or not the hard budget is on: the header's Cost chip, **Manage → Statistics**, **Surprise me** and the soft budget's "Place it anyway?" all measure against them. Switching the hard budget off hides the field but keeps the amount.
 
 Undo still works under the hard budget. Undoing a purchase gives the money back, and undoing a sale takes it back.
@@ -42,6 +42,10 @@ What you have spent is the price of everything standing in the house, plus what 
 ### Switching it off
 
 Switching the hard budget off goes back to the soft budget and the plain furniture total, but the house remembers what selling back has lost. Switch it on again and the loss is counted again, so turning it off and on can't wipe it. Loading a template keeps both your hard budget switch and what earlier sales wrote off, because the budget is yours, not the template's. The hard budget, and the loss, are saved with the house: they travel with undo, autosave, Saved Layouts, restore points, JSON files and share links.
+
+## Challenge funds
+
+A [[challenge brief|Templates-themes-and-sets]] brings its own funds, from $4,000 for the Shoestring studio to $20,000 for the Family of four, and starts with the hard budget on and nothing written off. Unlike a template, it doesn't keep your funds, your switch or your write-off: it is a new game on an empty lot, so nothing is sold back either. The question before it replaces your house says so, and Undo brings back your house with its own funds. Once the brief has started, the funds are an ordinary house's: you can switch the hard budget off or change the funds, though a **Spend under** goal still counts what you've spent, sell-back losses included.
 
 ## In EXPLORE
 

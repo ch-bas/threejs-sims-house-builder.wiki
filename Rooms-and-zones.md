@@ -114,6 +114,12 @@ A zone is a closed room you've named (above) or a rectangle you draw on the 2D p
 
 ![The 2D plan of the ground floor, with zones, stairs and the garden](images/plan-2d.png)
 
+### How a room is doing
+
+With **Draw zone** on, click or tap a zone that the furniture makes a room of, and the chip at the top gains a second line: the room's type and stars, then what it lacks, for example "Living room · ★★★★☆ · For more stars: a lamp for the night". A room with all five stars shows just its type and stars. On the plan itself each scored zone carries the same "Living room · ★★★★☆" tag under its name; see [[The 2D plan|The-2D-plan]].
+
+![Draw zone on the 2D plan with the living room selected: the chip at the top says it has four stars and needs a lamp for the night, and each room's type and stars are written under its name](images/room-stars-plan.png)
+
 The Zones panel lists the active floor's zones, each with its item count, cost and area:
 
 - the colour box recolours the zone;
@@ -161,4 +167,5 @@ The corner of an L-shaped house is outside too. A rectangle drawn across it keep
 - An item belongs to a zone when its centre is inside it. The CSV inventory lists each item's zone.
 - **Arrange** (Manage → Layout actions) keeps each room's furniture in its zone, and packs what stands outside every zone into the space left over. See [[Furnishing|Furnishing]].
 - **Manage → Statistics** has a "By zone" list, under the list of rooms: each zone's item count, cost and area, with the floor's name when the house has more than one floor. See [[Achievements and statistics|Achievements-and-statistics]].
-- **Room scores**, at the end of Statistics, name the room each zone's furniture makes (a bed makes a bedroom, a sofa a living room, a toilet with a bathroom sink a bathroom, and so on) and give it up to five stars: decor, a window on its edge, a lamp, no collisions, and room to move. A zone you draw over a room is what gets scored, so name your rooms with zones to see how they do. See [Room scores](Achievements-and-statistics#room-scores).
+- **Room scores**, at the end of Statistics, name the room each zone's furniture makes (a bed makes a bedroom, a sofa a living room, a toilet with a bathroom sink a bathroom, and so on) and give it up to five stars: decor, a window on its edge, a lamp, no collisions, and room to move. The plan writes them under each zone's name. A zone you draw over a room is what gets scored, so name your rooms with zones to see how they do. See [Room scores](Achievements-and-statistics#room-scores).
+- The scores count towards four achievements (A Real Kitchen, Five Stars, Home Sweet Home and Night Owl) and towards the goals of a challenge brief, so a room without a zone counts for none of them. See [[Achievements and statistics|Achievements-and-statistics]] and [[Templates, themes and sets|Templates-themes-and-sets]].
