@@ -101,7 +101,7 @@ To change a door or window you've already placed, select it and pick another **T
 
 A door with leaves (a single or double door) has an **Opens** row in the item editor: **Inward**, into the room it faces, or **Outward**. On the plan and in the exports its swing is drawn on that side, and in the [[walkthrough|Walkthrough]] an outward door always opens that way. **Mirror** still swings it from the other jamb. Sliding doors and archways have no swing, so they have no Opens row.
 
-The plan warns you when something stands where a door swings open: the quarter circle the leaf sweeps is washed amber, and the door's editor says so, for example "The Armchair stands where it swings open." Select the armchair instead and it says "It stands where the Door swings open." It's a warning, not a collision: nothing turns red and Arrange isn't held up. Rugs, mats and anything on or in the wall don't count. See [[The 2D plan|The-2D-plan]].
+The plan warns you when something stands where a door swings open: the quarter circle the leaf sweeps is washed amber, and the door's editor says so, for example "The Armchair stands where it swings open." Select the armchair instead and it says "It stands where the Door swings open." It's a warning, not a collision: nothing turns red and Arrange isn't held up, but since 1.38.0 a room with furniture in a door's swing loses its room-to-move star (see [Room scores](Achievements-and-statistics#room-scores)). Rugs, mats, people, pets and anything on or in the wall don't count. See [[The 2D plan|The-2D-plan]].
 
 ![The 2D plan with an armchair in a door's swing: the swing is washed amber, and the item editor says "The Armchair stands where it swings open."](images/door-swing-warning.png)
 
@@ -122,7 +122,7 @@ The **Paint** panel opens with the wall tool, or whenever you click a wall:
 - **Wall pattern**: Solid, Siding, Brick, Panel, Paper, Plaster or Tile. Tile is a small white wall tile for kitchens and bathrooms. **Floor pattern**: Solid, Wood, Tile, Carpet or Concrete. All patterns are drawn by the app, so there's nothing to download.
 - **Apply to**: All, or one side (N, E, S, W). A selected interior wall takes the pattern and colour itself, on one face or both: see [Painting each side of a wall](#painting-each-side-of-a-wall).
 - **Wall colour**: palettes (Pastels, Warm, Cool, Neutral for walls; Wood, Stone, Bold for floors) plus a custom colour.
-- **Wall visibility**: N, E, S, W buttons. An outside wall you've hidden (select it and press Delete) is shown crossed out; click it to bring the wall back.
+- **Wall visibility**: N, E, S, W buttons. An outside wall you've hidden (select it and press Delete) is shown crossed out; click it to bring the wall back. A hidden wall takes its doors and windows with it, in 3D and in the GLB, so no frame is left hanging in the air; they come back with the wall.
 
 Patterns are drawn at true scale: wood floors have 14 cm boards with staggered joints, and brick and siding have real proportions, running on from one floor to the next without a seam. Floors and walls catch the light, and on a computer or tablet the joints, grout and mortar are in relief. Phones draw the patterns at a smaller size, without the relief.
 

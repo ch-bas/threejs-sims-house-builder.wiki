@@ -60,7 +60,8 @@ Two fingers on an item wait a moment to see what you mean: a clear twist turns t
 ## Adding and editing items
 
 - **Tap** a catalogue tile to pick the item up. A see-through copy appears in the middle of the view, cyan where it fits and red where it would collide; a hint at the top says "Tap to place the Sofa". **Tap** the lot (or drag your finger to aim and lift it) to place it there, or press **Cancel** on the hint to put it back. Doors and windows snap to the nearest wall. A second finger cancels the tap, so a pinch never places anything. See [[Furnishing|Furnishing]].
-- **Runs**: with a fence, hedge or stepping stone in hand the hint says "Tap to place · drag for a run". A tap places one; a drag with one finger lays a run from where you touched to where you lift, and lifting over the controls lays nothing. See [[Furnishing|Furnishing]].
+- **Runs**: with a fence, hedge or stepping stone in hand the hint says "Tap to place · drag for a run". A tap places one; a drag with one finger lays a run from where you touched to where you lift, and lifting over the controls lays nothing. See [[Furnishing|Furnishing]]. With a fence or hedge section in hand on the ground floor, a portrait phone's hint shortens to "Drag for a run" beside the **Fence the lot** (or **Hedge the lot**) button, which runs it round the whole lot.
+- **Walkers**: tap a walker to open its card, with its name, what it's doing and a bar per need. Tap empty floor, **✕** or use the back gesture to close it.
 - **Colours**: on a touch screen, a tile with colours shows one round button in its corner instead of the small dots a mouse gets. It shows the colour the tile will place, with the next colour peeking out behind; each tap moves on to the next one. Then tap the tile itself to pick the item up in that colour. This works on phones and touch tablets alike. See [[Furnishing|Furnishing]].
 - **Tap** an item to select it. The item editor opens as a **sheet** at the bottom, folded down to its name and the action row (Rotate, Mirror, Lock/Unlock, Copy, Centre, Demolish), so the item stays in view. Tap or swipe up the handle for the size sliders and colours. The handle, **Close**, the colour controls and the sliders are finger-sized.
 - While the sheet is open, the catalogue and tool chips step aside and the mode bar rides above the sheet, so Undo and Redo stay in reach.
@@ -82,7 +83,7 @@ For a room stamp, unfold Room Stamp and press **Stamp Room**. The chip says "Tap
 
 On the plan, tap an interior wall to select it; the target is wider than the wall. Paint unfolds for it, set to the side you tapped, with **Side A**, **Side B** and **Both**, and **Demolish wall** to remove it. In DESIGN mode, drag a wall with one finger to move it, even before it's selected; it's selected when you lift your finger. Drag a selected wall's round end handles to move one end. There's no Shift on a touch screen, so drawn and moved walls always keep the 15° steps and the 0.1 m grid.
 
-Zones have handles sized for fingers, and with **Draw zone** on a tap on an unnamed room names it: see [[Rooms and zones|Rooms-and-zones]].
+Zones have handles sized for fingers, and with **Draw zone** on a tap on an unnamed room names it: see [[Rooms and zones|Rooms-and-zones]]. With a zone selected, **Select room** gives a one-line row of glyphs (← → ↑ ↓, ⇆, ⇅, Copy, Done) to move, mirror or copy the room; see [Moving, mirroring and copying a room](Rooms-and-zones#moving-mirroring-and-copying-a-room).
 
 ## Notices
 
@@ -104,7 +105,7 @@ The zoom is only a view: it isn't saved and doesn't touch the house, and the pla
 
 On a tablet, as on a desktop, the **2D** switch sits at the head of the walls pill (top right): tap it to show the plan and again to go back to 3D. No keyboard needed. A phone on its side counts as a phone and keeps the switch in the tray.
 
-The plan's walls, room stamps, zones and door symbols work here as on a computer. See [[The 2D plan|The-2D-plan]].
+The plan's walls, room stamps, zones, garden surfaces and door symbols work here as on a computer, and so does the distance tool: tap two points (each catches on a corner, a centre or an edge a little further from your finger than from a mouse), then **Pin** to keep the measurement. See [[The 2D plan|The-2D-plan]].
 
 ## Touch tablets
 
@@ -142,7 +143,7 @@ Walk onto the stairs to climb them, or use the floor buttons. Doors swing open a
 
 ## Photo mode and calibration by touch
 
-**Photo mode** is in **View options**, in the **⋯** tray, beside the **m | ft** switch for metres or feet and inches. In feet, length fields switch to a text keyboard, since a number pad has no ' or " key. With the HUD hidden, one finger orbits and a pinch zooms; tap **Take photo** to save the picture, **Save to album** to keep it in the house's album, **Album** to look through it, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
+**Photo mode** is in **View options**, in the **⋯** tray, beside the **m | ft** switch for metres or feet and inches. In feet, length fields switch to a text keyboard, since a number pad has no ' or " key. With the HUD hidden, one finger orbits and a pinch zooms; tap **Presets** for a ready-made shot (Morning, Midday, Golden hour, Night, Rainy day, Snowy day), **Take photo** to save the picture, **Save to album** to keep it in the house's album, **Album** to look through it, with **Share** on each photo to send it through the phone's share sheet, and **Done** to come back. On a phone the picture's longer side is capped at 3072 pixels. See [[Views and tools|Views-and-tools]].
 
 To **calibrate a traced plan**, open the side panels, press **Calibrate scale** in Room Settings and tap the two points on the plan; a drag between taps pans, as usual. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 

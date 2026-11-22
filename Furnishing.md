@@ -62,6 +62,12 @@ With a **Fence Section**, a **Hedge Section** or a **Stepping Stone** in hand, a
 - The run is bought as one: the hard budget refuses all of it if you can't afford it, and over the ordinary budget you're asked once ("These 5 pieces cost $600 and put you over the $25,000 budget. Lay them anyway?"). One Undo takes it all back.
 - The new run is selected whole, so **Demolish** or **Delete** removes it in one go, or **Group** keeps it together. Hold **Shift** as you let go to keep another section in hand instead.
 
+#### Fence the lot
+
+With a **Fence Section** or a **Hedge Section** in hand on the ground floor, the hint chip also has a **Fence the lot** (or **Hedge the lot**) button. It lays a run round the whole lot in one go: along all four edges, just inside them, the corners meeting cleanly, and with a 1.2 m gap for a gate where the front path meets the street side. With **Pavement** frontage there's no front garden, so there's no gate either. The run stays on the lot as a dragged run does, so it stops at a party wall, and sections that would stand in the house or the porch are left out. Something already standing in the way, such as a tree on the edge of the lot, refuses the whole run and names it. The run is bought and undone as one, like a dragged run, and the section in hand is put down afterwards. Stepping stones don't run round the lot. On a phone the chip shortens its hint to "Drag for a run" to make room for the button.
+
+On the plan, runs along the edge of the lot are drawn whole, as lines of sections, without a size label on each, and the plan and the blueprint fit them in instead of marking them as far-off items.
+
 Each section is an ordinary item afterwards: move, turn, lock or remove it like any other. Runs are garden items, so they're for the ground floor only.
 
 ![Drawing a fence run on the 2D plan along the bottom of the garden, joined onto the fence down the side, with its label: 9 m, 5 Fence Sections](images/fence-run.png)
@@ -202,12 +208,18 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 
   | Need | Goes to | What it does there |
   | --- | --- | --- |
-  | Hungry | the **refrigerator** or the **stove** | reaches in |
-  | Tired | the **sofa** or the end of a **bed** | sits a while longer |
-  | Bored | the **TV** or the **computer**, or the **bookshelf** | sits in a seat facing the screen (for the computer, the desk chair within about 1.3 m), or stands in front of it if no seat faces it; takes a book from the shelf |
+  | Hungry | the **refrigerator** or the **stove** | reaches in, then often takes it to the dining table to eat (see below) |
+  | Tired | the **sofa** or the end of a **bed**, or the **garden bench** | sits a while longer |
+  | Bored | the **TV** or the **computer**, or the **bookshelf**; in the garden the **barbecue**, the **pool** or the **picnic table** | sits in a seat facing the screen (for the computer, the desk chair within about 1.3 m), or stands in front of it if no seat faces it; takes a book from the shelf; stands at the barbecue or the pool's edge, or sits on one of the picnic table's benches |
   | A wash | the **toilet**, the **shower**, the **bathtub** or the **bathroom sink** | uses the toilet, or washes at the others |
 
-  The more pressing the need and the nearer the thing, the likelier the walker picks it, and it won't head for a spot another walker, or you, already holds. A use that runs its course meets the need, and a walker whose needs are all met just wanders as before. Needs aren't saved and no walker shows its own: they're there to make the house look lived in, and a floor without a fridge, sofa or TV simply sees more wandering. **Manage → Statistics** says which floors lack somewhere to eat, rest or wash, or something to do; see [Household](Achievements-and-statistics#household).
+  The more pressing the need and the nearer the thing, the likelier the walker picks it, and it won't head for a spot another walker, or you, already holds. A use that runs its course meets the need, and a walker whose needs are all met just wanders as before. Needs aren't saved: they're there to make the house look lived in, and a floor without a fridge, sofa or TV simply sees more wandering. **Manage → Statistics** says which floors lack somewhere to eat, rest or wash, or something to do; see [Household](Achievements-and-statistics#household).
+- **Walkers eat at the table.** A walker who has fetched something from the fridge or the stove takes it to a free chair at a dining table it can reach, sits down and eats there: always at mealtimes, now and then between them. A chair pushed right in under the table, which walkers otherwise leave alone, is pulled out for a meal. With no free chair at a table, reaching into the fridge or the stove is the meal, as before.
+- **Walkers go into the garden.** On the ground floor they step out through any outside door, a sliding door included, and come back in the same way. Out there they rest on the garden bench, stand at the barbecue or at the edge of the pool, sit at the picnic table, and wander along the paths and the garden surfaces (see [[Site and neighbours|Site-and-neighbours]]). They walk round fences, hedges, the pool and the neighbours' houses, and keep to the lot. The garden is open from 06:00 to 19:30 in dry weather: at dusk, and as soon as it rains or snows, nobody heads out and anyone outside comes in at their next stop. A walker shut out by a fence you've just put across the way in is brought indoors.
+- **A walker who can't meet a need says so.** When a walker's most pressing need runs low and nothing on its storey (or in its garden) can meet it, a thought bubble appears over its head with a mark for that need: food, a bed, something to do or a wash. It goes once the need is met, or once you add something that meets it. Photo mode hides the bubbles.
+- **Tap a walker to see how it's doing.** A click or a tap on a walker opens its card beside it: its first name (each walker in the house has its own), what it's doing ("Eating", "Off for a rest", "Having fun", "Asleep", "Pottering about" and so on), and a bar for each need, **Food**, **Energy**, **Fun** and **Hygiene**, fuller when the need is met. A walker with a thought bubble also gets a line in red saying what it can't find, for example "Hungry, and can't find food". The card follows the walker live; **✕**, **Esc**, the back gesture or a tap on empty floor closes it, and so does the walker leaving the view. It isn't shown on a walk or in photo mode.
+
+![The walker card: Ash, pottering about in the garden, with bars for Food, Energy, Fun and Hygiene](images/walker-card.png)
 
 ![A walker at the refrigerator in the kitchen](images/walkers-needs.png)
 
@@ -216,12 +228,14 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 - **Walkers keep the clock.** They follow the time of day you set (see [[Lighting, weather and time of day|Lighting-weather-and-time]]). From 23:00 to 07:00 rest presses even for a rested walker, so they head for a bed or the sofa, and one who gets there sleeps for a minute to a minute and a half of real time, then gets up and wanders a while, so a stopped clock doesn't pin everyone in bed. They are all up at 07:00. Around breakfast, lunch and dinner (08:00, 13:00 and 19:00, from 45 minutes before to 45 minutes after) hunger presses sooner, so the walkers drift to the kitchen. In EXPLORE, walking up to a sleeper's bed or sofa wakes them: it's yours.
 - **Doors open for walkers.** A door swings open as a walker comes up to it and shuts behind them, as it does for you in EXPLORE, in the orbit view as well as on a walk. With the system's "reduce motion" setting on, the walkers stand still, so only you open doors. On the 2D plan and in the exports every door is drawn shut.
 
-- **Walkers belong to their storey.** In a house with more than one floor, each storey keeps its own walkers. Switching floors, climbing the stairs in EXPLORE or changing a storey's height doesn't make them vanish and reappear: a storey that isn't shown keeps its walkers where they were, hidden, and they carry on when it shows again. Only deleting the storey, filling it so there's no free floor, or turning the walkers off removes them.
-- Walkers aren't items: they aren't saved, can't be selected and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
+- **Walkers belong to their storey.** In a house with more than one floor, each storey keeps its own walkers. Switching floors, climbing the stairs in EXPLORE or changing a storey's height doesn't make them vanish and reappear: a storey that isn't shown keeps its walkers where they were, hidden, and they carry on when it shows again. The garden is the one exception: while you work on an upper storey, the ground floor's walkers who are out in the garden stay in view and keep going about their day, since the outside is drawn whatever storey is; those indoors wait, and one who comes in from the garden waits just inside the door. Only deleting the storey, filling it so there's no free floor, or turning the walkers off removes them.
+- Walkers aren't items: they aren't saved, can't be selected or moved (a tap opens their card) and cost nothing. They do trip security cameras' cones. Walkers are a 3D feature; the button is disabled on the 2D plan.
 
 ![Three walkers finding their way round a furnished ground floor](images/walkers.png)
 
 ![Two walkers sitting in the armchairs while a third walks past](images/walkers-sitting.png)
+
+![Walkers in the garden at 11:00: two sitting at the picnic table on the paving, a third on the deck by the back door](images/walkers-garden.png)
 
 ### Lamps, Wi-Fi and cameras
 
@@ -230,4 +244,4 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 
 ## Statistics and achievements
 
-**Manage → Statistics** sums up items, areas, coverage, cost against the budget, and cost by category, zone and floor. It also names the room each zone makes and gives it up to five stars. It also says what the walkers on each floor would go without. **Manage → Achievements** has 19 to unlock, four of them for good rooms. Both are described on [[Achievements and statistics|Achievements-and-statistics]].
+**Manage → Statistics** sums up items, areas, coverage, cost against the budget, and cost by category, zone and floor. It also names the room each zone makes and gives it up to five stars. It also says what the walkers on each floor would go without. **Manage → Achievements** has 19 to unlock, four of them for good rooms, and a badge for each challenge brief you complete. Both are described on [[Achievements and statistics|Achievements-and-statistics]].

@@ -56,7 +56,7 @@ The floor above gets a hole only where a tread comes within 2.0 m of headroom un
 - has a guard rail round it on the floor above (see below);
 - stops you in the walkthrough, so you can't step into the hole.
 
-Mirroring a winder flips which way it turns, and moves its stairwell with it. Shortening a stair never makes the hole bigger. A hole never runs past the outside walls, and two stairs whose holes overlap make one opening. The plans draw it exactly as the floor is cut.
+Mirroring a winder flips which way it turns, and moves its stairwell with it. Shortening a stair never makes the hole bigger. A hole never runs past the outside walls, and two stairs whose holes overlap make one opening: the two flights' own holes joined together, not the box round both, so the floor between them that you can walk on is solid in 3D too. The plans draw it exactly as the floor is cut.
 
 ### The guard rail
 

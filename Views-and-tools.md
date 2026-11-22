@@ -28,7 +28,7 @@ Press the eye button to open it. It has two groups of switches, each showing whe
 
 **View**
 
-- **Distance tool** — "Click two floor points in 3D"
+- **Distance tool** — "Click two points, in 3D or on the plan"
 - **Item labels** — "Names above items in 3D"
 - **Cost heatmap** — "Tints the 2D plan by price"
 - **Floor below** — "Faint guide upstairs in 2D": the storey underneath as faint lines. See [[The 2D plan|The-2D-plan]].
@@ -80,13 +80,30 @@ The SVG, the print to scale and the blueprint follow the unit, with sizes, areas
 
 Photo mode saves a clean picture of the 3D view, without any of the editor's panels.
 
-1. Open **View options** and press **Photo mode** (beside the View heading). The menu closes and every panel, pill and chip disappears, leaving the house and a small shutter bar at the bottom: "Frame the shot", **Take photo**, **Save to album**, **Album** with the number of photos, and **Done**.
-2. Frame the shot with the mouse or your fingers: drag to orbit, right-drag or two fingers to pan, the wheel or a pinch to zoom. The view is centred on the whole window while the panels are hidden, and dragging only moves the camera: nothing in the house can be picked or moved.
+1. Open **View options** and press **Photo mode** (beside the View heading). The menu closes and every panel, pill and chip disappears, leaving the house and a small shutter bar at the bottom: "Frame the shot", **Presets**, **Take photo**, **Save to album**, **Album** with the number of photos, and **Done**.
+2. Frame the shot with the mouse or your fingers: drag to orbit, right-drag or two fingers to pan, the wheel or a pinch to zoom. The view is centred on the whole window while the panels are hidden, and dragging only moves the camera: nothing in the house can be picked or moved. The snap grid and the walkers' thought bubbles stay hidden however you move the camera, so the picture shows the house, not the editor.
 3. Press **Take photo**. The browser downloads a PNG named after the house, such as `garden-cottage-photo.png`, at twice the screen's resolution (a 1440 × 900 window gives a 2880 × 1800 picture; the longer side is capped at 4096 pixels, 3072 on a phone). Take as many as you like.
 4. Or press **Save to album** to keep the shot in the house's album instead; see below.
 5. Press **Done** or **Esc** to bring the editor back, with the keyboard focus on View options.
 
 ![Photo mode: the HUD hidden, the house framed, and the shutter bar at the bottom](images/photo-mode.png)
+
+#### Presets
+
+**Presets** on the shutter bar opens six ready-made shots above it. Each sets the camera, the hour and the weather in one tap, and its button says which hour and weather it brings:
+
+| Preset | Camera | Hour and weather |
+| --- | --- | --- |
+| **Morning** | Corner | 08:00, clear |
+| **Midday** | Isometric | 12:30, clear |
+| **Golden hour** | Front | 17:00, clear: low, warm light an hour before sunset |
+| **Night** | Front | 21:30, clear, with the lamps lit |
+| **Rainy day** | Corner | 14:00, rain |
+| **Snowy day** | Isometric | 11:00, snow |
+
+The camera glides to the preset's view, and you can frame from there as usual; once you move it, no preset shows as chosen. A preset stops the day–night cycle so its hour holds. The hour and the weather are only for the photo: they aren't edits, and **Done** puts back the hour, the weather and the cycle the scene had before ("A preset sets the camera, the hour and the weather. Done puts the hour and weather back."). During a walkthrough a preset sets only the hour and the weather, and the view stays yours. **Presets** again, or **Esc**, closes the list.
+
+![Photo mode with the Presets list open above the shutter bar and Golden hour chosen: the house from the garden at 17:00, with the street behind](images/photo-presets.png)
 
 #### The photo album
 
@@ -95,7 +112,7 @@ Each house has its own album of up to **30 photos**, kept in this browser.
 ![Photo mode at night with the album open above the shutter bar: three photos of the house, taken at 21:15 in clear weather, 18:30 in the rain and noon, each with Download and Delete](images/photo-album.png)
 
 - **Save to album** takes the shot and keeps a copy: a JPEG of at most 2048 pixels on its longer side, with a small thumbnail, the time you took it and the scene's hour and weather. The hint on the bar says how it went: "Kept in the album", "Kept · oldest removed", "Not kept", "No room left to keep it" or "Couldn't keep it". The full-size PNG is what **Take photo** downloads; the album doesn't keep it.
-- **Album** opens the album above the shutter bar, newest first. Each photo shows its thumbnail, how long ago it was taken ("3 min ago"), and the scene's hour and weather ("18:30 · Rain"). **Download** saves the album's JPEG, named after the house (`garden-cottage-photo.jpg`). **Delete** asks first, since a deleted photo can't be brought back. Press **Album** again, or **Esc**, to close it; a second **Esc** leaves photo mode.
+- **Album** opens the album above the shutter bar, newest first. Each photo shows its thumbnail, how long ago it was taken ("3 min ago"), and the scene's hour and weather ("18:30 · Rain"). **Share** hands the photo to the device's share sheet, to send it in a message or save it to the photo library; it's there only where the browser can share an image, as on most phones and tablets. If sharing fails, the photo is downloaded instead, and the hint on the bar says "Photo shared" or "Couldn't share · downloaded". **Download** saves the album's JPEG, named after the house (`garden-cottage-photo.jpg`). **Delete** asks first, since a deleted photo can't be brought back. Press **Album** again, or **Esc**, to close it; a second **Esc** leaves photo mode.
 - With 30 photos of the house already kept, saving another asks first ("The album keeps 30 photos of each house"), and **Keep and remove** makes room by removing the oldest. Cancel keeps the album as it was.
 - Albums go by house: a house's copies (a library copy, a kept copy of a shared house) share its album. A new house, a template or a challenge starts an empty one.
 - The album lives in the browser's IndexedDB, apart from the saved houses: it isn't in share links, JSON files, restore points or the backup file, and clearing the site's data deletes it. A browser that won't store it, such as some private windows, keeps the photos until the tab closes and says so. Several tabs share the album, and a save or delete in one shows in the others. See [[Data safety|Data-safety]].
@@ -104,16 +121,28 @@ While photo mode is on, the editor's keyboard shortcuts are switched off, so a s
 
 ### Distance tool
 
-Measures the straight-line distance between two points on the floor.
+Measures the straight-line distance between two points on the floor, in 3D or on the 2D plan, and on the plan can pin the measurement so it stays.
 
-1. Open **View options** and switch on **Distance tool**. If the 2D plan was showing, the editor switches to 3D, and wall or zone drawing stops, since the tool needs the 3D floor. A chip at the top says "Click a floor point to measure from · Esc to stop".
-2. Click a point on the floor. A green marker appears and the chip says "Click a second point…".
+1. Open **View options** and switch on **Distance tool** ("Click two points, in 3D or on the plan"). It stays in the view you're in, and wall or zone drawing stops, since they'd share its clicks; picking one of those afterwards puts the distance tool away. A chip at the top says "Click a floor point to measure from · Esc to stop" ("Tap a floor point to measure from" on a touch screen).
+2. Click a point. A green marker appears and the chip says "Click a second point…".
 3. Click a second point. A line joins the two and the chip shows the distance, for example "Distance: 3.42 m", or in feet and inches with **ft** chosen.
 4. Click again to start a new measurement from that point.
 
-Clicks go to the floor, even over furniture, so you can measure across a room. A right-click places no point: it pans the camera. **Esc** (or the switch) turns the tool off and clears the markers; changing floor clears them too. Top-down (Manage → Camera) makes it easy to measure precisely.
+**Points snap.** A point near something worth measuring from catches on it: a corner (the end of a wall, a corner of the house, a corner of an item), an item's centre or the middle of one of its sides, and failing those, the line of an item's side or a wall's face, inside or out. On the plan, a dot under the pointer shows where the point would land before you click. Hold **Shift** as you click to place the point exactly where the pointer is. In 3D the catch reaches 15 cm; on the plan it's a few pixels, a little more under a finger.
 
-![The distance tool measuring diagonally across the ground floor from above](images/distance-tool.png)
+In 3D, clicks go to the floor, even over furniture, so you can measure across a room. On the plan, a drag pans and a pinch zooms as usual; only a tap or a click places a point. A right-click places no point: it pans the camera. **Esc** (or the switch) turns the tool off and clears the markers; changing floor clears them too.
+
+![The distance tool on the 2D plan: a measurement from the sofa to the TV snapped to the middle of each, 2.70 m, with Pin on the chip, and two pinned dimensions along the house's north and east walls](images/plan-measure-pins.png)
+
+#### Pinned dimensions
+
+On the 2D plan, once both points are placed, the chip offers **Pin** ("Keep this measurement on the plan, in prints and exports"). Pinning keeps the measurement on that storey as a dimension line, with ticks at both ends and its length written along it, drawn a little to the side of the points so it clears the edges they snapped to.
+
+- A pinned dimension shows on the 2D plan, the printed blueprint, the print to scale, the SVG and the DXF (on its DIMENSIONS layer, always in metres). It belongs to its storey and is saved with the house, in share links and in JSON files. The 3D view doesn't show pins.
+- With the distance tool on, click a pinned line on the plan to pick it. The chip says "Pinned: 4.20 m" with **Unpin**, which takes it off with an Undo on the notice ("Dimension unpinned."). In EXPLORE a pin can be picked but not unpinned.
+- Pinning and unpinning are ordinary edits: each is one undo step.
+- A storey keeps up to 100 pins; the 101st is refused with "A floor keeps at most 100 pinned dimensions: unpin one first."
+- A pin follows the walls it measures: resize the house or change the corner cut of an L and the ends that stood on an outside wall move with it, so "the house is 11 m wide" stays true.
 
 ### Item labels
 
@@ -229,8 +258,8 @@ The sound tile in the mode panel steps through three settings, and its tooltip s
 | Setting | Tooltip | What plays |
 | --- | --- | --- |
 | Off | **Enable sounds** | Nothing. This is how the editor opens. |
-| Sounds | **Add ambience: rain and footsteps in EXPLORE** | Short sound effects: a click when you place an item, one for removing, one for rotating, and a chime when you unlock an achievement. |
-| Sounds + ambience | **Mute sounds and ambience** | The same, plus rain on the roof and your footsteps while you walk in EXPLORE. See [[Walkthrough|Walkthrough]]. |
+| Sounds | **Add ambience: rain, footsteps, birds and doors in EXPLORE** | Short sound effects: a click when you place an item, one for removing, one for rotating, and a chime when you unlock an achievement. |
+| Sounds + ambience | **Mute sounds and ambience** | The same, plus, while you walk in EXPLORE, rain on the roof, your footsteps, birds by day, crickets at night and the doors as they swing. See [[Walkthrough|Walkthrough]]. |
 
 Muting turns both off, so the ambience never plays with the sounds off. Everything is made by the browser on the spot; nothing is downloaded.
 

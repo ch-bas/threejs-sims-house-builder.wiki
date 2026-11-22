@@ -141,6 +141,30 @@ A moved zone stops at the walls, and a resized one stops 0.3 m short of its oppo
 
 A floor holds up to 32 zones; **Draw zone** is disabled once you reach that. Zones are kept inside the house when you resize it. A zone drawn wall to wall ends exactly at the wall, whatever the floor's size, and renaming or recolouring it leaves its size alone.
 
+### Moving, mirroring and copying a room
+
+A whole room can move, flip or be copied with its walls, doors, windows, furniture and zone, in one step. It works on a closed room that a zone names.
+
+1. With **Draw zone** on, click or tap the zone. Under the chip's line about the room, press **Select room** ("Select the room this zone names, with its furniture and walls").
+2. The row now says what the room takes along, for example "4 items · 3 walls": the furniture standing in it, its zone, and the partitions that belong to it alone. A wall it shares with the next room stays put.
+3. Then:
+   - **← → ↑ ↓** move the room 0.5 m west, east, north or south (with **Shift**, 0.1 m), walls and all.
+   - **Mirror ⇆** flips it west to east in place, and **Mirror ⇅** north to south: the furniture, the doors' swings and the walls turn over with it.
+   - **Copy** keeps the room for pasting. **Paste room** then appears on the zone tool's chip, on this storey and on any other: it lays the copy where the room stood, or the nearest free spot beside it, and selects the copy. A paste buys the copied furniture, so the hard budget is asked as for any purchase.
+   - **Done** lets go of the room.
+
+![The room row on the chip: the first floor's bathroom selected with Select room, 4 items and 3 walls, with the move arrows, the two mirrors, Copy and Done; the line above says the room needs furniture clear of door swings for its last star](images/room-transfer-row.png)
+
+Each move, mirror or paste is one undo step and plays one sound. When it can't be done, nothing changes and a notice says why, for example:
+
+- "There is no closed room there." (the zone isn't inside walls that close it), or "Kitchen reaches past its room: select a zone that fits one room."
+- "A room with a stairwell or another room inside it can't move yet." and "A room against the porch or a stairwell stays where it is."
+- "Stairs can't move with a room: move the stairs on their own." and "Sofa is locked: unlock it to move the room."
+- "The room wouldn't fit inside the house there.", "Another wall would run through the room there." or "The room would land on Bed."
+- "There's no free spot for the copy here or beside it."
+
+The row isn't offered in EXPLORE. On a phone it keeps to one line of glyphs, without the count.
+
 ### Room floors
 
 Each zone can have its own floor, so a kitchen can be tile in a wood-floored storey. On the zone's row in **Build → Zones**:

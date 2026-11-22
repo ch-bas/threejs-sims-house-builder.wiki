@@ -187,6 +187,21 @@ Room scores check five things: enough decor for the room's size, a window on its
 **My kitchen doesn't count for a challenge or an achievement.**
 Rooms are scored by zone, so a furnished room with no zone over it counts for nothing. Draw a zone round it, or press **Name this room** in **Build → Zones**. The plan then writes its type and stars under its name. See [[Rooms and zones|Rooms-and-zones]].
 
+**I met every goal of a challenge, but there's no badge.**
+The checklist says why: "Outside the brief's terms", then what broke them. A badge needs the hard budget on, funds no higher than the brief's, no more spent than those funds, and the lot at the brief's size. Put it right and the badge is earned on your next edit. A badge isn't earned by loading a finished house, either. See [[Templates, themes and sets|Templates-themes-and-sets]].
+
+**A room lost a star after the update.**
+Since 1.38.0 the room-to-move star also asks for the furniture to be clear of door swings. The chip and Statistics say "furniture clear of door swings" when that's the missing part, and the 2D plan washes the blocked swing amber. Move the chair or table out of the door's way, flip the door to swing the other way, or set it to open outward. See [Room scores](Achievements-and-statistics#room-scores).
+
+**Why don't the walkers go into the garden?**
+They go out only from the ground floor, through an outside door (a sliding door counts), between 06:00 and 19:30 and in dry weather; at dusk or in rain or snow they come back in. Something must draw them: a garden bench to rest on, or the barbecue, the pool or the picnic table for fun, and a door more than a step above the ground doesn't count as a way out. A fence or hedge with no gap shuts the garden off. See [[Furnishing|Furnishing]].
+
+**I can't pin a measurement.**
+**Pin** is offered on the 2D plan only, once both points are placed; in 3D, measure on the plan to pin it. A storey keeps at most 100 pins. See [[Views and tools|Views-and-tools]].
+
+**Select room says "There is no closed room there."**
+A room moves with its walls, so the zone has to sit inside walls that close it, with doors in the gaps rather than open doorways. Close the room with walls, or draw the zone inside one room only. See [Moving, mirroring and copying a room](Rooms-and-zones#moving-mirroring-and-copying-a-room).
+
 **How do I start a challenge, and how do I stop one?**
 **Manage → Templates → Challenges** starts one on an empty lot, with its own funds and the hard budget on; Undo brings your house back. A challenge ends when another house replaces it, such as a template or a saved layout. See [[Templates, themes and sets|Templates-themes-and-sets]].
 

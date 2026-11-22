@@ -45,7 +45,7 @@ Switching the hard budget off goes back to the soft budget and the plain furnitu
 
 ## Challenge funds
 
-A [[challenge brief|Templates-themes-and-sets]] brings its own funds, from $4,000 for the Shoestring studio to $20,000 for the Family of four, and starts with the hard budget on and nothing written off. Unlike a template, it doesn't keep your funds, your switch or your write-off: it is a new game on an empty lot, so nothing is sold back either. The question before it replaces your house says so, and Undo brings back your house with its own funds. Once the brief has started, the funds are an ordinary house's: you can switch the hard budget off or change the funds, though a **Spend under** goal still counts what you've spent, sell-back losses included.
+A [[challenge brief|Templates-themes-and-sets]] brings its own funds, from $4,000 for the Shoestring studio to $20,000 for the Family of four, and starts with the hard budget on and nothing written off. Unlike a template, it doesn't keep your funds, your switch or your write-off: it is a new game on an empty lot, so nothing is sold back either. The question before it replaces your house says so, and Undo brings back your house with its own funds. Once the brief has started, the funds are an ordinary house's: you can switch the hard budget off or change the funds, though a **Spend under** goal still counts what you've spent, sell-back losses included. The brief's badge, though, is earned only on its terms: with the hard budget on, funds no higher than the brief gave, no more spent than those funds, and the lot at its size. See [Challenges](Achievements-and-statistics#challenges).
 
 ## In EXPLORE
 

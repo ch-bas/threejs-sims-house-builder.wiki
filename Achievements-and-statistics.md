@@ -55,9 +55,9 @@ A room then earns one star for each of five checks:
 | Window | a window on one of its own edges |
 | Lamp | a lamp, floor lamp or pendant light for the night |
 | No collisions | nothing in it that shows red |
-| Room to move | furniture covering under 70 % of its floor (rugs don't count) |
+| Room to move | furniture covering under 70 % of its floor (rugs don't count), and none of it standing where a door swings open |
 
-Under a room that misses a star, "For more stars:" lists what it lacks, such as "more decor (a piece per 10 m²), a window on its walls". A zone whose furniture doesn't make a room yet gets no stars, and a line underneath says what makes one. The scores are worked out as you edit and nothing is saved, but four [achievements](#achievements) and the [[challenge briefs|Templates-themes-and-sets]] read them.
+Under a room that misses a star, "For more stars:" lists what it lacks, such as "more decor (a piece per 10 m²), a window on its walls". For the room-to-move star it names the part that's missing: "furniture under 70% of the floor", "furniture clear of door swings", or both. A door's swing is the area its leaf sweeps, the same one the 2D plan washes amber when something stands in it (see [[Building the house|Building-the-house]]); people and pets step aside for a door, so they never cost the star. Since 1.38.0 this check is stricter, so a house with a chair in a door's way may show one star fewer than before. A zone whose furniture doesn't make a room yet gets no stars, and a line underneath says what makes one. The scores are worked out as you edit and nothing is saved, but four [achievements](#achievements) and the [[challenge briefs|Templates-themes-and-sets]] read them.
 
 The same type and stars are written on the [[2D plan|The-2D-plan]] under each zone's name, for example "Kitchen · ★★★★☆", and with **Draw zone** on, selecting a zone shows what it lacks in the chip at the top.
 
@@ -67,13 +67,13 @@ The same type and stars are written on the [[2D plan|The-2D-plan]] under each zo
 
 ### Household
 
-The **Household** block, after the room scores, says what the walkers would go without, floor by floor. Walkers keep to their own floor, so a fridge upstairs feeds nobody downstairs, and only what stands inside the house counts. A floor can lack:
+The **Household** block, after the room scores, says what the walkers would go without, floor by floor. Walkers keep to their own floor, so a fridge upstairs feeds nobody downstairs. On the ground floor the garden counts too, as long as an outside door leads out to it: a garden bench is somewhere to rest, and the barbecue, the pool and the picnic table are something to do. A floor can lack:
 
 | Line | Add one of these |
 | --- | --- |
 | nowhere to eat | a refrigerator or a stove |
-| nowhere to rest | a bed or a sofa |
-| nothing to do | a TV, a computer or a bookshelf |
+| nowhere to rest | a bed or a sofa (on the ground floor, also a garden bench) |
+| nothing to do | a TV, a computer or a bookshelf (on the ground floor, also a barbecue, a pool or a picnic table in the garden) |
 | nowhere to wash | a bathroom sink, a shower or a bathtub (a toilet alone doesn't count) |
 
 It reads "Walkers would go without:", then one line per floor that lacks something, such as "First Floor: nowhere to eat, nothing to do, nowhere to wash", or "nothing yet" for a floor with none of these things. In a house with one floor the floor's name is left out. When every floor has all four, it says "Walkers find somewhere to eat, rest and wash, and something to do" (with "on every floor" in a house with more than one).
@@ -82,7 +82,7 @@ It reads "Walkers would go without:", then one line per floor that lacks somethi
 
 ## Achievements
 
-**Manage → 🏆 Achievements** shows how many you've unlocked out of 19, a progress bar and the full list. Unlocked ones show their icon; locked ones stay readable, marked by a greyed 🔒 and a dashed border. When you earn one, a toast pops up (with a chime if sounds are on). On a desktop it appears just above the mode panel, without covering the mode buttons. Several earned at once show one at a time, each for its own few seconds.
+**Manage → 🏆 Achievements** shows how many you've unlocked out of 19, a progress bar and the full list, then a **Challenges** section for the challenge briefs' badges. Unlocked ones show their icon; locked ones stay readable, marked by a greyed 🔒 and a dashed border. When you earn one, a toast pops up (with a chime if sounds are on). On a desktop it appears just above the mode panel, without covering the mode buttons. Several earned at once show one at a time, each for its own few seconds.
 
 | Achievement | How to earn it |
 | --- | --- |
@@ -107,6 +107,23 @@ It reads "Walkers would go without:", then one line per floor that lacks somethi
 | 🦉 Night Owl | Give every furnished room a lamp for the night. |
 
 ![The Achievements gallery](images/achievements.png)
+
+### Challenges
+
+Under the 19 achievements, the **Challenges** section has a badge for each of the six [[challenge briefs|Templates-themes-and-sets]], with its own count ("2/6") and progress bar. Finishing a brief earns its badge, with a toast that says **Challenge Complete** instead of Achievement Unlocked:
+
+| Badge | Challenge |
+| --- | --- |
+| 🔑 | Starter home |
+| 🪙 | Shoestring studio |
+| 🧸 | Family of four |
+| 🥇 | Show home |
+| 🌃 | Night shift |
+| 🍲 | Lived-in |
+
+A brief counts only while you play it on its own terms: the hard budget on, the funds no higher than the brief gave you, no more spent than those funds, and the lot at the brief's size. Switch the budget off, raise the funds, overspend or resize the lot, and the checklist says so ("Outside the brief's terms: the lot was resized. No badge until it keeps to them.") until you put it right. Like the achievements, a badge is earned by building, never by loading a finished house, and once earned it stays; in **Manage → Templates** the brief's button then shows its badge and "Done".
+
+![The Challenges section under the achievements: Starter home and Lived-in earned, the other four still locked](images/challenge-badges.png)
 
 Good to know:
 

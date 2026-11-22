@@ -17,7 +17,10 @@ With **ft** chosen in View options, the plan and the header measure in feet and 
 - Stairs as treads with an arrow showing the way up, with a hatch over the treads that sit under the stairwell, and on the floor above, the stairwell as a dashed "open below" void, drawn exactly as the floor is cut: stopped at the outside walls, and one outline where two stairwells overlap. The guard rail round it is a solid line just inside the dashed outline, open where the stairs arrive and along walls. See [[Floors and stairs|Floors-and-stairs]].
 - Room zones, tinted and labelled with their area, in the room's true shape. A room with a floor of its own shows that floor's colour; the plan shows no floor patterns.
 - Under each zone's name, the room its furniture makes and its stars, for example "Kitchen · ★★★☆☆", on a white tag drawn over the furniture so it stays readable. It's left off a zone that isn't a room yet, or one too small for the tag. The stars are game information, so only the plan on screen shows them: the minimap, the blueprint, the exports and the saved-layout thumbnails don't. See [Room scores](Achievements-and-statistics#room-scores).
-- The floor-plan image on the ground floor, at the opacity and fit you chose (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
+- The floor-plan image on the ground floor, at the opacity and fit you chose. Used as **a guide to trace walls over**, it shows on the plan only, under the walls, while the house is built as usual (see [[Tracing a floor plan|Tracing-a-floor-plan]]).
+- Garden surfaces on the ground floor's lot: paving, gravel, timber deck and lawn, each in its own colour and outline, under the garden items (see [[Site and neighbours|Site-and-neighbours]]).
+- Pinned dimensions: lines with ticks at both ends and their length, kept on the storey they were measured on (see [Measuring on the plan](#measuring-on-the-plan)).
+- A fenced lot cleanly: fence, hedge and stepping-stone runs round the edge of the lot are drawn whole, as lines of sections, without a size label on every section, and the plan fits them in rather than showing them as edge markers.
 - Wi-Fi coverage circles and camera wedges while coverage is on (**W**). See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Dimension labels for the room and each item, which **M** turns on and off. Lengths and areas are in metres, or in feet and inches with **ft** chosen in View options (see [[Views and tools|Views-and-tools]]); a zone too small for its area in square feet leaves the label off.
 - A cost heatmap, if you switch on **Cost heatmap** in the View options menu (the eye button). It tints the plan by how much money sits where, with a legend. See [[Views and tools|Views-and-tools]].
@@ -55,6 +58,14 @@ A drag that starts on an item, a wall or a zone handle still edits it, so pannin
 - A drag released over a panel or off the plan is cancelled and the item goes back.
 - A second finger cancels a drag in progress (the item goes back) and starts a pinch.
 
+## Measuring on the plan
+
+The **Distance tool** (View options) works on the plan as well as in 3D. Click or tap two points; each snaps to the nearest corner, item centre, middle of an item's side, item edge or wall face, and a dot under the mouse shows where it would land. **Shift** places a point exactly where you click. Dragging pans and pinching zooms as usual, so only a tap places a point.
+
+Once both points are down, **Pin** on the chip keeps the measurement as a dimension line on the storey, in the prints and exports too. Click a pinned line with the tool on to pick it, then **Unpin** to take it off. Both are one undo step. See [[Views and tools|Views-and-tools]] for the details.
+
+![Measuring on the plan: a snapped 2.70 m measurement with Pin on the chip, beside two pinned dimensions](images/plan-measure-pins.png)
+
 ## Walls on the plan
 
 Interior walls can be drawn, stamped, selected, moved and demolished on the plan as well as in 3D, by mouse or by touch. The drawing is the same as in 3D, and the full steps are on [[Rooms and zones|Rooms-and-zones]].
@@ -75,6 +86,12 @@ Controls that only make sense in 3D (the walls pill's **Up**, **Cut** and **Down
 Zones are named, coloured areas that say which part of the floor is the kitchen, the bedroom and so on. Start with **Build → Zones → ✏️ Draw zone**; a chip at the top says you're drawing, with **Done** to finish, and **Esc** or leaving the plan also ends it. While the tool is on, rooms your walls close and nobody has named yet are outlined in dashes with "Name this room": click one to make it a zone that follows its walls. Elsewhere, drag to add a rectangle, then click it to get its handles and move or resize it. A zone that follows its walls has no handles. Zones tint the plan, the minimap, the blueprint and the SVG, are outlined in the DXF, and the Statistics panel reports each one's items, cost and area. Selecting a zone that makes a room adds a line to the chip with its type, its stars and what would earn more, such as "For more stars: a lamp for the night". See [[Rooms and zones|Rooms-and-zones]] for the full steps.
 
 ![Draw zone with the living room selected: the chip says what the room lacks, and each room's type and stars are written under its name](images/room-stars-plan.png)
+
+With a zone selected, the chip has a second row for its room: **Select room** takes the closed room the zone names, with its furniture and walls, so you can move it, mirror it or copy it to paste on any storey. See [Moving, mirroring and copying a room](Rooms-and-zones#moving-mirroring-and-copying-a-room).
+
+## Garden surfaces
+
+**Build → Garden surfaces** draws paving, gravel, a timber deck or a lawn on the plan of the ground floor: pick a kind, then drag a rectangle outside the house. See [[Site and neighbours|Site-and-neighbours]].
 
 ## Lining up an upper storey
 

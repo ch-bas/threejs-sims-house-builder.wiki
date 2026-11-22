@@ -18,6 +18,7 @@ Large images are scaled down on upload so their longest side is at most 1500 pix
 
 ![The Floor Plan Image controls in Room Settings, with the 3D displacement effect on](images/floor-plan-panel.png)
 
+- **Use the plan as** chooses what the image is for; see [The ground floor or a guide](#the-ground-floor-or-a-guide) below.
 - **Opacity**: 0–100 % in 5 % steps, 50 % to start. Lower values let the floor colour show through, which helps when you're placing furniture; higher values make the drawing easier to trace.
 - **Calibrate scale**: scales the drawing from a length you know. See the next section. Once the drawing is scaled, the line above the button says how many image pixels make a metre, and the button reads **Measure again**.
 - **Fit Mode** decides how the image fills the floor, with a hint under the list. It's hidden while the drawing is scaled by calibration:
@@ -26,6 +27,15 @@ Large images are scaled down on upload so their longest side is at most 1500 pix
   - **Contain (Show All)**: keeps the proportions and shows the whole image, leaving gaps at the sides.
 - **Enable 3D Displacement Effect**: raises the floor in 3D according to the image's brightness, so the dark lines of a plan stand out in relief. This is a view setting: it's not saved, and it's off each time you open the editor.
 - **Remove Floor Plan**: takes the image off. Undo puts it back.
+
+## The ground floor or a guide
+
+**Use the plan as** has two choices:
+
+- **The ground floor** (the default, and how every traced house before 1.38.0 loads): "The image is the floor in 3D, and the ground floor builds no outer walls or foundation." The drawing lies on the 3D floor, so you see it as you build, and the ground floor is the drawing itself, without the shell walls, the foundation, the porch or the rooms' own floors over it.
+- **A guide to trace walls over**: "Shown on the 2D plan only, under the walls. The house is built as usual and the printout leaves it out." The ground floor keeps its walls, foundation and room floors in 3D, and the drawing is a tracing layer on the 2D plan, under the walls you draw. The printed blueprint and the GLB leave it out, and the **3D Displacement** switch is hidden, since the image no longer lies on the 3D floor. Opacity, fit and calibration work as before.
+
+Switching is one undo step, and the choice is saved with the house. A guide is the better choice once you've traced the walls and want to see the house as it will stand.
 
 ## Scaling the plan from a known length
 
@@ -57,7 +67,7 @@ On the 2D plan the drawing is shown at the same opacity and fit, which is often 
 
 ## Where the image goes
 
-- It shows in 3D, on the 2D plan, in the minimap and on the printed blueprint, always on the ground floor.
+- It shows in 3D, on the 2D plan, in the minimap and on the printed blueprint, always on the ground floor. Used as a guide, it shows on the 2D plan and the minimap only.
 - It's saved with the house and kept in **JSON** exports.
 - It's left out of **share links** (it would make them far too long; the message says so) and out of **restore points**. Restoring a point puts the image back only if it's the same image the point was taken with.
 - It's the most common reason the browser's storage fills up. If the header says "Storage full", removing or replacing the image is the first thing to try. See [[Saving, sharing and history|Saving-sharing-and-history]].

@@ -59,6 +59,8 @@ Separately from the tier, a **phone** (coarse pointer, short side up to 500 CSS 
 - **Indoor lamps stay indoors** (`three/outdoor-lamps.ts`): outdoor materials (the lot, the neighbours, the roof, and the outside face of shell walls and dormers, marked by a per-vertex attribute) scale each pool light by a shared per-slot uniform, 1 for a lamp outdoors and 0 for one behind the walls. A lamp assignment writes the array and recompiles nothing; by day, with the pool out of the scene, the patch compiles to the same program as an indoor material.
 - **Night glow** (`three/night-glow.ts`, planned by `nightGlowPlan` in `lib/night-lights.ts`) only writes material values: lit window glass (one shared room-light texture), lamp shades and bulbs, the neighbours' lit panes. Nothing recompiles and nothing runs per frame. A walker indoors at night gets a warm fill when a lamp on its storey reaches it with no partition between; that's checked every 400 ms, not per frame.
 - **The sky** (`three/sky.ts`) is a world-space dome with clouds and a sun disc, kept centred on the camera in `onBeforeRender`, so a camera move needs no rebuild. Only colours change per hour step. The lot's grass, paving and asphalt share generated tiles (`three/ground-surfaces.ts`) laid by world position.
+- **TV screens switched on in EXPLORE** (`three/tv-screens.ts`, since 1.38.0) glow through their material's emissive colour only: no light, no texture, so nothing recompiles. Screens are known by their material in a WeakSet, never `userData`, which the GLB would carry.
+- **Walkers' thought bubbles** (`three/need-bubbles.ts`, since 1.38.0) are one canvas atlas with a cell per need, drawn once per walker set, and one sprite per walker whose map swaps between the atlas's views; showing or hiding one is a `visible` flip, never a rebuild. The atlas textures are marked shared, so `disposeObject` on a walker leaves them.
 - The WebGL context is restored automatically if the GPU drops it, and the image-based light is baked again, so the scene keeps its lighting.
 
 ## Contact shadows and materials
@@ -79,7 +81,7 @@ A mesh that sits against a wall, the ground or the plinth needs a small gap, or 
 
 ## Scenery
 
-The lot's grass tufts, shrubs, flowers, road dashes and stepping stones are `InstancedMesh`es, static meshes bake their matrices once, and the perimeter trees are merged into one mesh per kind and part. Keep high-count decoration instanced or merged.
+Garden surfaces (`three/ground-patches.ts`, since 1.38.0) are one mesh of low slabs per kind, every patch of that kind merged into it, their tops just under the ground line at heights that keep the kinds and the grass apart; the GLB gets them in plain colours, since the view's tiles follow world position. The lot's grass tufts, shrubs, flowers, road dashes and stepping stones are `InstancedMesh`es, static meshes bake their matrices once, and the perimeter trees are merged into one mesh per kind and part. Keep high-count decoration instanced or merged.
 
 ## Checking your change
 

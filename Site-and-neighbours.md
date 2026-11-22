@@ -6,7 +6,7 @@ The street always runs along the **north** side of the lot, which is the front o
 
 ![The Site panel, with neighbours, pavement frontage and the recessed entrance switched on](images/site-panel.png)
 
-All of this is part of the house: it's saved, it's in share links and JSON exports, and Undo reverses every change. It is drawn **in 3D only**. While the 2D plan is up, the panel says "Shown in the 3D view only." and the controls keep working, so you see the result when you go back to 3D. The one exception is the recessed entrance, which the 2D plan and the exports do draw.
+All of this is part of the house: it's saved, it's in share links and JSON exports, and Undo reverses every change. It is drawn **in 3D only** (the [garden surfaces](#garden-surfaces) below are on the plans too). While the 2D plan is up, the panel says "Shown in the 3D view only." and the controls keep working, so you see the result when you go back to 3D. The one exception is the recessed entrance, which the 2D plan and the exports do draw.
 
 ## Sloped site
 
@@ -82,6 +82,28 @@ While the entrance is on:
 - Doors and windows settle on the wall either side of the porch opening.
 - It stops at the ceiling of its storey, even in an imported house whose porch is set taller, so the floor above never stands open to the street. On a storey too low for a porch, no door or wall is left behind.
 - The 2D plan, minimap, blueprint, SVG and DXF draw the opening in the front wall and the porch as outside space.
+
+## Garden surfaces
+
+Paving, gravel, a timber deck or a lawn can be laid on the lot around the house: a patio outside the back door, a gravel drive, a deck round the pool. They're in their own panel, **Build → 🌿 Garden surfaces**, just under Site.
+
+1. Press **Paving**, **Gravel**, **Timber deck** or **Lawn**. The editor switches to the 2D plan of the ground floor, since surfaces lie on the ground floor's lot, the side panel steps aside, and a chip at the top says "Drag outside the house to lay paving · Esc to stop".
+2. Drag a rectangle on the plan outside the house. Its corners land on a 0.1 m grid, and a corner within 0.2 m of the line of an outside wall lands on it, so a patio sits flush against the house.
+3. Drag more of the same kind, or pick another kind in the panel. **Done** on the chip, **Esc**, or the kind's button again stops.
+
+![Garden surfaces in 3D: a timber deck along the back of the house, paving under the picnic table, a lawn beside it and a gravel patch at the front by the street](images/garden-surfaces.png)
+
+Where a surface can go:
+
+- On the lot: up to 6 m out from the house on every side, and at the front only as far as the garden goes. With **Pavement** frontage there's no front garden, and a surface drawn there is refused: "The pavement runs up to the front wall: there is no front garden to lay it on."
+- Not on the house, the cut corner of an L excepted (that's open ground), not on the porch steps, not where a terrace neighbour stands, and not over another surface. A rectangle drawn across the house or the steps keeps its largest clear part beside them, as a zone does across the cut corner.
+- At least 30 cm each way. A lot holds up to 32 surfaces.
+
+A drag that can't be laid lays nothing, and a notice says why, for example "Garden surfaces go on the lot around the house, not on it." or "That overlaps another garden surface."
+
+The panel lists the surfaces on the lot, numbered by kind ("Paving 1", "Timber deck 1"), with their size and area. The list beside each one changes its kind, and **✕** removes it. A surface the house has grown over since, after a resize, a new corner cut or a porch, stays in the list with a note such as "not shown: the house covers it", and comes back if the house shrinks again.
+
+In 3D each kind is a low slab just under the grass line, following a sloped site: stone paving, loose gravel, deck boards and a fresh lawn. Garden items stand on them as on the grass, and walkers in the garden like to wander to them. They're part of the house: saved, in share links and JSON files, and each one laid, changed or removed is one undo step. The 2D plan, the minimap, the printed blueprint and the SVG draw them in their colours, the DXF as outlines with their kind on a GROUNDS layer, and the GLB includes them in plain colours, the one part of the lot it carries.
 
 ## Outdoor scenery
 

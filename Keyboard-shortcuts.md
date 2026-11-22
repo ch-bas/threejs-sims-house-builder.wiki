@@ -54,11 +54,21 @@ On a Mac the card and the tooltips write the keys the Mac way: **⌘** for Ctrl,
 | Sit down / stand up | E | E |
 | Free the mouse, again to leave | Esc | Esc |
 
+**E** does what the prompt in the middle of the walk says: sit down or stand up, switch a lamp off or on at night, or switch a TV on or off at any hour. See [[Walkthrough|Walkthrough]].
+
 ## More about the editing keys
 
 Deleting a selected interior wall removes it; deleting a selected outside wall hides it (bring it back from Wall visibility in the Paint panel). Nudging, rotating and resizing need the item unlocked: an arrow key or **R** on a locked item changes nothing, and a notice says how to unlock it. **U** works on the whole selection and can't be held down to flip back and forth. The nudge steps are metric whichever unit you've chosen; with feet and inches on, the card writes them as 4" and 3' 3". **Esc** closes the top menu or question first, then cancels what you're doing, then clears the selection. **W** only acts when the active floor has a Wi-Fi AP or an older CCTV Camera; the 3D camera cones have no key (use the camera-cones button in the mode panel). See [[Furnishing|Furnishing]], [[Views and tools|Views-and-tools]] and [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 A screen reader hears what a keyboard edit did: what Undo or Redo took back, where a nudged or turned item now stands, and that an item was locked or unlocked. See [[Accessibility|Accessibility]].
+
+## Measuring
+
+With the **Distance tool** on (View options), a point snaps to the nearest corner, centre or edge; hold **Shift** as you click to place it exactly where the pointer is. **Esc** puts the tool away. See [[Views and tools|Views-and-tools]].
+
+## A walker's card
+
+**Esc** closes an open walker card, and nothing else: the selection and an item in hand stay. See [[Furnishing|Furnishing]].
 
 ## Selecting from the keyboard
 

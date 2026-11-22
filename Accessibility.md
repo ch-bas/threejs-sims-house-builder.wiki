@@ -11,7 +11,7 @@ The **start chooser** on a first visit is a dialog too: focus starts on **Start 
 Turn on your system's "reduce motion" setting (on a Mac: System Settings → Accessibility → Display → Reduce motion; on Windows: Settings → Accessibility → Visual effects → Animation effects off) and the scene stops its ambient movement:
 
 - **Rain and snow** hang still in the air instead of falling.
-- **Walkers** stand where they appear instead of wandering about.
+- **Walkers** stand where they appear instead of wandering about, so they don't go out into the garden or to the table either.
 - **Camera cones** stop sweeping. They still turn red when a person is in view.
 - **The camera** stops as soon as you let go instead of gliding to a stop, and the camera presets, **Fit** and **F** (Focus) cut straight to the new view instead of gliding there.
 - In the [[Walkthrough|Walkthrough]], sitting down and standing up happen in one step, without the ease.
@@ -57,11 +57,14 @@ The full list is on [[Keyboard shortcuts|Keyboard-shortcuts]]. The walkthrough's
   - **Undo** and **Redo** say what they took back or put back, for example "Undone: move Sofa on Ground Floor.".
   - After a nudge with the arrow keys or a turn with **R**, the line says where the item now stands, measured to the nearest outer walls by compass side (north is the street, as on the plan), so it reads the same from any camera angle: "Sofa, 2.4 m from the west wall, 1.1 m from the north wall, turned 90°." A door or window is "in the north wall"; an item outside is "in the garden, 1.2 m from the east wall", and one in the recessed entrance "in the porch". If the item now collides, the reason follows. Holding an arrow key, or pressing it several times in a row, speaks once, when the item comes to rest. Turning a selection of several items says "3 items turned 90°", and how many locked ones stayed.
   - **U** says "Sofa locked." or "3 items unlocked.".
+  - Pinning a measurement says "Pinned 2.70 m on the plan".
   - Notices such as a refusal or "Removed Sofa" are spoken as notices, not repeated here, and dragging with the mouse stays silent.
 - The panels button says whether the panels are open, and the side-panel tabs are announced as tabs, with the one that's open marked as selected.
 - The **2D** switch at the head of the walls pill is announced as "2D plan", pressed while the plan is showing.
 - Catalogue tiles say the item's name as well as its price. **Sloped site** and **Recessed entrance** are switches named after their label, the drawer's **All** button says whether it's on, and the floor buttons say the floor's name. Selected item colours are announced as selected.
-- Each achievement says Locked or Unlocked, and the bar reads as a progress bar.
+- Each achievement says Locked or Unlocked, and the bar reads as a progress bar; the Challenges section has its own heading and its own progress bar, "Challenges completed".
+- A walker's card is a labelled region ("Ash, a walker") with its need bars, and **Esc** closes it without touching the selection. The room row's arrow buttons are named "Move the room west" and so on, and on a phone the mirror glyphs are named too.
+- The photo presets say their hour and weather, for example "Golden hour, 17:00 · Clear", and the chosen one is marked as pressed.
 - In the Placed Items list, the selected row is marked as current, the lock, mirror and collision icons are named, and the buttons say what they act on, for example "Rotate Sofa" and "Remove Sofa".
 
 ## Words and units

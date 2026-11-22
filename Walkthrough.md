@@ -22,7 +22,7 @@ While you walk, a few hints sit over the view:
 
 - **At the top**: the floor you're on and the time of day, with a sun or moon.
 - **At the bottom**, before you click: "Click to look around · Esc again to exit". Once the pointer is locked it lists the walking keys: **WASD** walk, **Shift** sprint, **PgUp/PgDn** floor (only in a house with more than one floor), **[ ]** time and **Esc** release.
-- **In the middle**, a small dot marks where you're looking. When a seat is in reach it grows into a ring with a prompt such as "E Sit on Sofa", or "E Stand up" while you're sitting. At night a lamp in reach gives "E Switch off Floor Lamp" or "E Switch on Floor Lamp" (see [Switching lamps](#switching-lamps)).
+- **In the middle**, a small dot marks where you're looking. When a seat is in reach it grows into a ring with a prompt such as "E Sit on Sofa", or "E Stand up" while you're sitting. At night a lamp in reach gives "E Switch off the lamp" or "E Switch on the lamp", and a TV, at any hour, "E Switch on the TV" (see [Switching lamps and the TV](#switching-lamps-and-the-tv)).
 
 ## Stairs and floors
 
@@ -51,25 +51,30 @@ Garden items are solid outside, like furniture is indoors.
 
 Stand near a chair, sofa, armchair, bench, bed or toilet, look towards it and press **E**. The seat has to be on your side of the wall: you can't sit on a seat behind a wall or a partition, or on an indoor sofa from the lawn outside. You sit down facing the nearest TV in front of the seat, if it's in the same room, or the way the seat faces if not. You sit at the same height as the walkers on the same sofa, chair or bench, and a resized seat raises you both. Press **E** again, or take a step, to stand up where you were. A garden bench works too. Sitting and standing ease you into place, unless the system's "reduce motion" setting is on, in which case they happen in one step.
 
-## Switching lamps
+## Switching lamps and the TV
 
-At night, when the lamps are lit (from 17:00 to 07:00), walk up to a lamp, floor lamp, pendant light or lamppost, look towards it and press **E** to switch it off; press **E** again to switch it back on. The prompt in the middle names the lamp and says which way it will go. A switched-off lamp casts no light, its shade goes dark and the windows of its room stop glowing if no other lamp lights them.
+At night, when the lamps are lit (from 17:00 to 07:00), walk up to a lamp, floor lamp, pendant light or lamppost, look towards it and press **E** to switch it off; press **E** again to switch it back on. The prompt in the middle says what **E** will do: "Switch off the lamp" or "Switch on the lamp". A switched-off lamp casts no light, its shade goes dark and the windows of its room stop glowing if no other lamp lights them.
 
-![At 22:00 in EXPLORE, facing a lit lamp in the bedroom: the prompt reads "E Switch off Lamp"](images/lamp-switch.png)
+A **TV** switches the same way, at any hour, since a screen shows by day too: walk up to it, look at it and press **E** for "Switch on the TV". Its screen lights up with a cool glow; **E** again switches it off. A lit screen adds no light to the room, only the glow of the picture.
 
-- Like a seat, a lamp has to be within reach and on your side of the wall. What you face comes first, and a seat before a lamp, so a lamp beside the sofa never takes **E** from sitting down.
+![At 22:00 in EXPLORE, facing a lit lamp in the bedroom, with the E prompt to switch it off](images/lamp-switch.png)
+
+- Like a seat, a lamp or a TV has to be within reach and on your side of the wall. What you face comes first, and a seat before a switch, so a lamp beside the sofa never takes **E** from sitting down. Sitting on the sofa in front of the TV, stand up first to switch it.
 - By day no lamp is offered: switching one would change nothing you can see.
-- Switching a lamp isn't an edit. It's only for this walk: there's no undo step and nothing is saved, every lamp is back on when you leave EXPLORE, and loading another house resets them.
-- On a touch screen the **Sit** button becomes **Switch off** or **Switch on**, with a lamp icon, while a lamp is in reach.
+- Switching isn't an edit. It's only for this walk: there's no undo step and nothing is saved, every lamp is back on and every TV back off when you leave EXPLORE, and loading another house resets them.
+- On a touch screen the **Sit** button becomes **Switch off** or **Switch on**, with a lamp or a TV icon, while one is in reach.
 
-## Rain and footsteps
+## Rain, footsteps, birds and doors
 
-The sound tile in the mode panel has a third setting, **Sounds + ambience** (see [[Views and tools|Views-and-tools]]). With it on, EXPLORE adds two sounds, both made by the browser on the spot:
+The sound tile in the mode panel has a third setting, **Sounds + ambience** (see [[Views and tools|Views-and-tools]]). With it on, EXPLORE adds these sounds, all made by the browser on the spot:
 
 - **Rain** while the weather is rain: soft and dull through the roof when you're indoors, louder and brighter out on the lot. It fades in and out rather than starting with a click. Snow is silent.
-- **Footsteps** paced by the distance you walk, about one every 0.75 m: standing still or walking into a wall makes no sound, and sprinting steps twice as often. They land on a floor indoors and, softer, on grass outside. With the system's "reduce motion" setting on, the footsteps are left out and the rain stays.
+- **Footsteps** paced by the distance you walk, about one every 0.75 m: standing still or walking into a wall makes no sound, and sprinting steps twice as often. They land on a floor indoors and, softer, on grass outside.
+- **Birds** by day: a dawn chorus from 05:00, loudest from 06:00 to 08:00, quieter through the day and gone by 20:30. Rain silences them, and in the snow only a few call.
+- **Crickets** at night, from about 21:00 until 04:00 or so, in clear weather only.
+- **Doors**: a creak as a door starts to swing open and a soft knock as it shuts, yours and the walkers' alike. A door is loudest close by and fades out by 12 m; one on another storey is faint.
 
-The ambience plays only on the 3D walk, and goes quiet while the tab is hidden.
+Indoors, the birds and the crickets are much quieter, as if heard through the walls and the glass. With the system's "reduce motion" setting on, the footsteps are left out and the rest stays. The ambience plays only on the 3D walk, and goes quiet while the tab is hidden.
 
 ## Time of day
 
@@ -99,6 +104,7 @@ See [[Phones and tablets|Phones-and-tablets]].
 - On a low attic or loft, pictures and curtains hang below the ceiling instead of poking through it. See [[Furnishing|Furnishing]].
 - Camera cones hide with their storey while you walk, and don't show through floors and ceilings.
 - If the walkers are on, they keep going about their day while you walk: wandering, sitting down, giving way, going to the fridge, the sofa, the TV, the computer or the bathroom when they need to, to bed at night and to the kitchen at mealtimes (see [[Furnishing|Furnishing]]). Walk up to a sleeper's bed or sofa and they get up: it's yours. You and they are solid to each other: you can't walk through a walker, and a walker never walks into you, but waits a moment and then goes round you. Nobody takes a seat someone else is sitting in, so a walker won't sit on top of you, and you can't sit where a walker sits. A walker who is in your way on the way to or from a seat steps aside after a couple of seconds.
+- In the daytime, in dry weather, the ground floor's walkers step out into the garden through any outside door: to the bench, the barbecue, the pool or the picnic table. They come back in at dusk or when it starts to rain or snow. Walkers also take a meal from the fridge to the dining table. See [[Furnishing|Furnishing]].
 - Walkers belong to their storey. Climbing the stairs, pressing PgUp or PgDn or switching floors doesn't make them vanish and reappear somewhere else: the walkers on the floor you left carry on where they were when you come back.
 - Security cameras spot you, as they spot the walkers: a camera's cone turns red when you walk into it. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 - Standing still costs nothing: the view only redraws when you move or something in it does. Walking speed stays the same on slow machines, down to about 10 frames per second. Ctrl, Cmd and Alt shortcuts never make you walk.
@@ -117,7 +123,7 @@ EXPLORE is for looking around, whichever view you're in. Controls that would cha
 - Surprise me, Add floor and the Hard budget switch;
 - the side panels' Arrange, Clear floor, Lock all, Import, Templates, Saved Layouts, themes and the Build and Buy tabs, and Restore and the delete buttons in Storage & backup.
 
-**Still on:** undo and redo, the exports, Back up all, time of day, the weather, and switching lamps with **E**, which isn't an edit.
+**Still on:** undo and redo, the exports, Back up all, time of day, the weather, and switching lamps and TVs with **E**, which isn't an edit.
 
 ## Limitations
 

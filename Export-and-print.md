@@ -27,15 +27,17 @@ The **Print**, **SVG**, **DXF** and **Print / PDF (to scale)** code isn't part o
 
 ### What the GLB holds
 
-The GLB has the building as the editor draws it on a computer: the storeys with their floor slabs, the walls with doors and windows set back in their reveals, the roof with its gable ends, verges and soffits, the dormers, and every item, with garden items at the height of a sloped site's ground. It leaves out the view's finer detail: the relief of the floor and wall patterns, the grain and weave of the furniture, the contact shadows and the night glow. The site, the sky and the scenery aren't in it.
+The GLB has the building as the editor draws it on a computer: the storeys with their floor slabs, the walls with doors and windows set back in their reveals, the roof with its gable ends, verges and soffits, the dormers, and every item, with garden items at the height of a sloped site's ground. It leaves out the view's finer detail: the relief of the floor and wall patterns, the grain and weave of the furniture, the contact shadows and the night glow. The site, the sky and the scenery aren't in it, but the garden surfaces are, in plain colours. A wall hidden under Wall visibility is left out with its doors and windows, and a traced plan used as a guide isn't on the floor.
 
 **Screenshot PNG** (Manage → Camera) saves what's on screen, 3D or the 2D plan, at the canvas's resolution. It's disabled during the walkthrough.
 
 ## The DXF
 
-The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD and other CAD software. Its layers are WALLS, INTERIOR, OPENINGS, FURNITURE, LABELS, STAIRWELL, COVERAGE, DIMENSIONS, ZONES and STAIR-CUT, so you can switch parts off. Units are metres, even with feet and inches chosen in View options, because CAD files are drawn in real units; the DXF buttons' tooltips say so. The SVG, the print to scale and the blueprint follow the unit you've chosen: their dimensions, areas, title, scale bar and item schedule are in feet and inches with **ft** on (see [[Views and tools|Views-and-tools]]).
+The DXF is a complete AutoCAD 2000 file that opens in AutoCAD, LibreCAD, QCAD and other CAD software. Its layers are WALLS, INTERIOR, OPENINGS, FURNITURE, LABELS, STAIRWELL, COVERAGE, DIMENSIONS, ZONES, STAIR-CUT and GROUNDS, so you can switch parts off. Units are metres, even with feet and inches chosen in View options, because CAD files are drawn in real units; the DXF buttons' tooltips say so. The SVG, the print to scale and the blueprint follow the unit you've chosen: their dimensions, areas, title, scale bar and item schedule are in feet and inches with **ft** on (see [[Views and tools|Views-and-tools]]).
 
 - **ZONES** has each room zone as a closed outline in its true shape, with its name and area.
+- **DIMENSIONS** has the opening chains below and the dimensions you've pinned on the plan, each with its extension lines, ticks and length.
+- **GROUNDS** has the garden surfaces on the ground floor, each a closed outline with its kind ("Paving", "Timber deck").
 - **STAIR-CUT** has the hatch over the treads under a stairwell.
 - **STAIRWELL** has the dashed void of each stairwell on the floor above and the guard rail round it.
 - **OPENINGS** has the door and window symbols. An archway's head is drawn with a DASHED linetype, which the file then defines; a drawing without an archway is unchanged.
@@ -47,6 +49,10 @@ The **SVG**, **DXF**, **SVG · all floors** and **DXF · all floors** downloads 
 Interior walls carry no chain, and a door in the back wall of a porch isn't on the chain. The blueprint and **Print / PDF (to scale)** leave the chains out, because their sheets have a fixed margin.
 
 Interior wall lengths on the SVG and DXF keep clear of door swings: a label moves to the other side of its wall, or along it, to the nearest clear spot. A door that opens outward through an outside wall swings out past the house, and the sheet grows to keep its arc on it.
+
+## Pinned dimensions
+
+Measurements you've pinned on the 2D plan with the distance tool (see [[Views and tools|Views-and-tools]]) go into the blueprint, the print to scale, the SVG and the DXF of their storey, in the unit you've chosen (the DXF in metres). A pin that reaches far out into the garden is left off a sheet the way far garden items are, furthest first, so it can't force a tiny scale.
 
 ## Print to scale
 
@@ -73,6 +79,6 @@ The drawing is much sharper than it used to be: about 480 dpi on a computer, and
 
 ## What the plans include
 
-All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: the real outline, L-shaped or not, outside and interior walls, doors (swinging from the right jamb when mirrored, and to the right side when set to open outward) and windows as the same plan symbols, with two leaves for a double door, the two panes of a sliding door and the dashed head of an archway, items, stairs with their treads and the stairwell void on the floor above (drawn exactly as the floor is cut: stopped at the outside walls, and one opening where two stairwells overlap) with its guard rail, the recessed entrance, zones, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Zones keep their true shape, so a room that follows its walls prints as that room, and zone areas leave out the porch. Rooms with a floor of their own show its colour on the plan, the minimap, the blueprint and the SVG, without a pattern. The DXF has no floor finishes. Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.
+All the 2D outputs (the plan on screen, the minimap, the blueprint, the SVG and the DXF) are drawn from the same floor data: the real outline, L-shaped or not, outside and interior walls, doors (swinging from the right jamb when mirrored, and to the right side when set to open outward) and windows as the same plan symbols, with two leaves for a double door, the two panes of a sliding door and the dashed head of an archway, items, stairs with their treads and the stairwell void on the floor above (drawn exactly as the floor is cut: stopped at the outside walls, and one opening where two stairwells overlap) with its guard rail, the recessed entrance, zones, garden surfaces, and Wi-Fi and camera coverage (a camera without a set range shows its default 7 m, 70° cone). Zones keep their true shape, so a room that follows its walls prints as that room, and zone areas leave out the porch. Rooms with a floor of their own show its colour on the plan, the minimap, the blueprint and the SVG, without a pattern. The DXF has no floor finishes. Things that only exist in 3D, such as the roof, the slope of the site and the neighbours, aren't on the plans.
 
 Names with stray control characters no longer stop an SVG from opening: the characters are left out.

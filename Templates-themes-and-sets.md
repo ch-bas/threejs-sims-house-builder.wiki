@@ -26,7 +26,7 @@ Under the [[hard budget|Budget]], the furniture the template replaces sells back
 
 ## Challenges
 
-Under the templates in **Manage → Templates**, the **Challenges** list has five briefs: "An empty lot, funds and goals to meet. Draw a zone round each room to score it." Each button shows the brief's name, its funds and one line about it; resting the mouse on it lists the goals.
+Under the templates in **Manage → Templates**, the **Challenges** list has six briefs: "An empty lot, funds and goals to meet. Draw a zone round each room to score it." Each button shows the brief's name, its funds and one line about it, and once you've completed the brief, its badge and "Done"; resting the mouse on it lists the goals.
 
 | Challenge | Lot | Funds | Goals |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Under the templates in **Manage → Templates**, the **Challenges** list has fiv
 | Family of four: "Two bedrooms, room to cook and wash, over two storeys." | 10 × 8 m | $20,000 | 2 bedrooms at 3★ or more, a kitchen and a bathroom at 3★ or more, 2 storeys |
 | Show home: "One perfect room to sell the rest." | 8 × 8 m | $12,000 | A room with all 5 stars, a living room at 4★ or more |
 | Night shift: "A home that works after dark." | 9 × 8 m | $10,000 | 3 rooms, every one with a lamp; a study at 3★ or more |
+| Lived-in: "Two storeys where nobody goes without, upstairs or down." | 8 × 7 m | $7,000 | 2 storeys, every need met on every storey, 2 bedrooms at 3★ or more |
 
 Pressing one **replaces the whole house** with an empty lot of that size, one storey high, with the brief's funds and the [[hard budget|Budget]] switched on. If the house on screen has any work in it, the editor asks first ("Replace your current house with the Family of four challenge?"), and the question says the challenge brings its own funds and that your house's funds come back with it on Undo. A brief's lot that nothing has been done on yet is replaced without asking. A restore point is taken first, as for a template, and a line under the list confirms: "Started the Family of four challenge. Undo brings back the house it replaced." Nothing is sold back: a challenge is a new game, not a purchase.
 
@@ -47,6 +48,9 @@ While the house is played under a brief, its checklist sits under the house card
 - **A zone is needed per room.** The room goals read the [room scores](Achievements-and-statistics#room-scores), and a room is scored only once a zone is drawn round it, so a furnished kitchen with no zone counts for nothing. While a room goal is still open, the checklist says "Draw a zone round each room to score it." See [[Rooms and zones|Rooms-and-zones]].
 - **Spend under** counts what you have spent as the hard budget does: the price of everything standing, plus what selling things back has lost. See [[Budget|Budget]].
 - **Storeys** counts the floors: add one with **+** in the floor pill. **3 rooms, every one with a lamp** needs at least three furnished rooms, and a lamp in every furnished room.
+- **Every need met on every storey** (Lived-in) reads the **Household** block in Statistics: each storey needs somewhere to eat, rest and wash, and something to do, as the walkers see it. On the ground floor the garden counts, through an outside door. See [Household](Achievements-and-statistics#household).
+- **Keep to the brief's terms.** A brief is completed only with the hard budget on, the funds no higher than the brief's, no more spent than those funds and the lot at the brief's size. Break one and the checklist doesn't say "Done!" but "Outside the brief's terms: the hard budget is off. No badge until it keeps to them." (or "funds raised over $7,000", "spent $250 over the funds", "the lot was resized"). Put it right and it counts again.
+- **Completing a brief earns its badge** in **Manage → Achievements**, under **Challenges**, with a "Challenge Complete" toast. Each badge is earned once, and a finished house you load earns nothing. See [Challenges](Achievements-and-statistics#challenges).
 - The brief is part of the house: it rides undo and redo, autosave, Saved Layouts, JSON files and share links. A template or another house loaded over it ends it.
 - The checklist isn't shown in a shared-link tour or while you walk the house, and it steps aside while the zone, wall or calibration chip would cover it. On a phone it sits at the top right, folded to its title; tap it to open. See [[Phones and tablets|Phones-and-tablets]].
 
