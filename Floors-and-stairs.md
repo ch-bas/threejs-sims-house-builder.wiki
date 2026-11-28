@@ -7,7 +7,7 @@ A house can have up to four floors: the ground floor and three above it. All flo
 You always edit one floor at a time, the **active floor**. Items you place, paste or arrange go onto it.
 
 - **Floor pill** (top right): one button per floor, numbered from the ground up, and **+** to add a floor on top.
-- **PgUp / PgDn** move up and down a floor.
+- **PgUp / PgDn** move up and down a floor. The camera glides up or down to the new storey rather than jumping (with the system's "reduce motion" setting on, it cuts straight there).
 - **Build → Floors** in the side panel lists the floors with their item counts and storey heights, and has more:
   - **+ Floor** adds a new empty floor; **Clone** duplicates the active floor with everything on it. Under the [[hard budget|Budget]], a clone you can't afford is refused with a message saying what it would buy and what's left.
   - The pencil renames a floor, as does a double-click on the name with a mouse.

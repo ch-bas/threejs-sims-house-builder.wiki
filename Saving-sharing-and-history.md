@@ -26,7 +26,7 @@ Each save notes which version of the app wrote it. The app can now open offline 
 - **Save here anyway** saves in this version, now and for the rest of the visit.
 - **Not now** leaves the house as the newer version saved it. The header then says "Not saved — a newer version saved this house" with its own **Save here anyway** button, so you can change your mind. **Manage → Export / share → JSON** keeps what's on screen either way.
 
-If a newer version is already waiting, the question adds that reloading the page opens it. Loading a saved layout that a newer version wrote says so too, since details only that version knows may be missing.
+If a newer version is already waiting, the question adds that reloading the page opens it. A version older than 1.39.0 can't read a floor-plan image that a save names rather than holds (see Floor-plan images below), so it opens that house without the plan; because the save was stamped by the newer version, it still asks before saving over it. Loading a saved layout that a newer version wrote says so too, since details only that version knows may be missing.
 
 Autosave keeps one house: the one on screen. To keep several, use the library.
 
@@ -159,6 +159,31 @@ Either way, a backup file is the copy that survives anything the browser does.
 ### Back up everything to one file
 
 **⬇ Back up all** downloads `house-builder-backup-<date>.json`: the house, saved layouts, restore points, kept versions, recovery copies, received houses, custom sets and settings. A saved layout that can't be read stays in the browser, and a notice says so. Keep this file somewhere safe: it's the only copy that survives clearing the browser's site data.
+
+Traced floor plans are in the file too, as pictures, even where this browser keeps them apart from the houses (see [Floor-plan images](#floor-plan-images) below), so the file stands alone. If one of them couldn't be read just then, the notice says so, and the backup isn't counted as done: reload and back up again.
+
+### The backup reminder
+
+Since 1.39.0 the editor reminds you to back up, quietly and at most once a week. A notice at the top says, for example, "Your houses are only in this browser. A backup file keeps a copy if it clears its data.", with a **Back up** button that downloads the same file as **Back up all**.
+
+![The backup reminder: "Your houses are only in this browser. A backup file keeps a copy if it clears its data." with a Back up button](images/backup-reminder.png)
+
+- **When**: if you've never backed up, after you've edited on three separate days; once you have, when the last backup is more than two weeks old and you've edited since. It looks a few seconds after an edit, once you pause, and never while you're in EXPLORE, in photo mode, with the side panels open or with a question on screen; it waits until they've gone. Opening a house, a template or a shared link isn't an edit, and a shared-house tour never reminds you.
+- **After a backup** the count starts again, so the next reminder is at least two weeks away.
+- **Turning it off**: untick **Remind me to back up** in **Manage → Storage & backup**, beside the Backup buttons. Tick it again to have it back. The setting belongs to this browser.
+- **On an iPhone or iPad**, the reminder also suggests **Add to Home Screen**: Safari clears a site's storage after seven days without a visit, but not for a site opened from the home screen. In Safari press **Share**, then **Add to Home Screen**, and open the builder from its icon from then on (see [[Getting started|Getting-started]]). Once you do, the suggestion goes.
+
+### Floor-plan images
+
+A traced floor plan (see [[Tracing a floor plan|Tracing-a-floor-plan]]) can be a few megabytes, and the browser's storage for houses is only about 5 MB. Since 1.39.0 the builder also keeps each floor-plan image in the browser's larger database (IndexedDB), and a save can then name the image instead of holding a copy of it:
+
+- **Where the browser keeps the site's storage** (Storage & backup says **Kept by the browser**), saves and saved layouts name the image, and copies of a house share the one stored image.
+- **Where it may be cleared**, saves still hold the image itself, as before, because a browser that clears the database but not the houses would lose the plan. Only when the house wouldn't fit any other way does the save name the image: better than not saving at all.
+- **Restore points** never hold the image, as before, but they now name it once it's stored, so restoring one brings its own plan back rather than only the current one.
+- **The house on screen always has the picture**, and so does everything that leaves the browser: JSON exports, the backup file, and a recovered copy's **Download** in History. Share links never carry it.
+- If the image can't be read back when a house opens, the house opens anyway and **Build → Room Settings** says why: either it couldn't be read just now (reload to try again; the save still names it), or the browser has cleared it (restore a backup that has it, or upload the image again). **Remove Floor Plan** there clears the note.
+
+Nothing is ever deleted from the image store by the builder, so an older copy of a house in the library or in History still finds its image.
 
 ### Restoring adds, and never replaces
 

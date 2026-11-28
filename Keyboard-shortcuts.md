@@ -1,8 +1,14 @@
 # Keyboard shortcuts
 
-The editor has one table of keys: the shortcuts, the walkthrough and the **Shortcuts** card at the bottom of the Manage tab all read it, and so do the tooltips that name a key ("Show the 2D plan (2)"). The three tables below are that table, row for row, in the card's words.
+The editor has one table of keys: the shortcuts, the walkthrough, the **?** overlay and the **Shortcuts** card at the bottom of the Manage tab all read it, and so do the tooltips that name a key ("Show the 2D plan (2)"). The three tables below are that table, row for row, in the card's words.
 
-On a Mac the card and the tooltips write the keys the Mac way: **⌘** for Ctrl, **⇧** for Shift, **⌥** for Alt, **Return** for Enter and **⌫** for Backspace. The editor itself takes Ctrl or ⌘ either way. Letter keys work with Caps Lock on, and shortcuts are ignored while you type in a text field.
+## The ? overlay
+
+Press **?** in the editor (Shift and the key with **/** on most keyboards) to see every shortcut over the scene, in three columns: Editing, Drawing walls and Walking through. **View options → Help → Keys** opens it too. Press **?** again, **Esc**, the **✕** or a click outside it to close it. While it's open, no key reaches the house behind it, so nothing changes by accident. It works in EXPLORE and in a shared-house tour too, but not while you walk through the house, in photo mode or while you type in a field. **Keys** isn't offered on a phone.
+
+![The keyboard shortcuts overlay over the editor, in the Mac's key names](images/shortcut-overlay.png)
+
+On a Mac the overlay, the card and the tooltips write the keys the Mac way: **⌘** for Ctrl, **⇧** for Shift, **⌥** for Alt, **Return** for Enter and **⌫** for Backspace. The editor itself takes Ctrl or ⌘ either way. Letter keys work with Caps Lock on, and shortcuts are ignored while you type in a text field.
 
 ![The Shortcuts card in the Manage tab, with its Editing section in the Mac's key names](images/shortcut-sheet.png)
 
@@ -37,6 +43,7 @@ On a Mac the card and the tooltips write the keys the Mac way: **⌘** for Ctrl,
 | Time of day | [ / ] | [ / ] |
 | Switch floor | PgUp / PgDn | PgUp / PgDn |
 | Show / hide panels | P | P |
+| Show / hide these shortcuts | ? | ? |
 
 ## Drawing walls
 
@@ -112,6 +119,7 @@ While the editor asks you something, these keys answer it and don't reach the ho
 
 | Action | Keys |
 | --- | --- |
+| Show or hide the keyboard shortcuts | ? |
 | Show or hide the side panels | P |
 | Next / previous tab (Build, Buy, Style, Manage), with a tab focused | Right arrow / Left arrow |
 | First / last tab | Home / End |
@@ -134,7 +142,7 @@ The walls pill's **Up**, **Cut** and **Down**, Paint's tabs, **Apply To** and **
 | Move through the chooser's buttons and templates | Tab / Shift+Tab |
 | Press a Getting started step (Walls, Door, Furnish, Explore, Share) | Tab to it, then Enter or Space |
 
-**Door** pressed from the keyboard places a door in the room, selected, so the arrow keys move it; Enter confirms and Esc cancels, as under Placing from the keyboard, and focus then comes back to the card. Holding Enter on a step presses it once. **Getting started** in View options brings the card back. See [[Getting started|Getting-started]].
+**Door** pressed from the keyboard places a door in the room, selected, so the arrow keys move it; Enter confirms and Esc cancels, as under Placing from the keyboard, and focus then comes back to the card. Holding Enter on a step presses it once. **View options → Help → Tips** brings the card back. See [[Getting started|Getting-started]].
 
 ## In a length field
 

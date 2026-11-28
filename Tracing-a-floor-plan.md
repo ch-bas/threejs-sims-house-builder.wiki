@@ -68,6 +68,9 @@ On the 2D plan the drawing is shown at the same opacity and fit, which is often 
 ## Where the image goes
 
 - It shows in 3D, on the 2D plan, in the minimap and on the printed blueprint, always on the ground floor. Used as a guide, it shows on the 2D plan and the minimap only.
-- It's saved with the house and kept in **JSON** exports.
-- It's left out of **share links** (it would make them far too long; the message says so) and out of **restore points**. Restoring a point puts the image back only if it's the same image the point was taken with.
+- It's saved with the house and kept in **JSON** exports and in the backup file.
+- Since 1.39.0 it's also kept in the browser's larger database (IndexedDB). Where the browser keeps the site's storage (**Manage → Storage & backup** says **Kept by the browser**), saves and saved layouts then name the image instead of holding a copy of it, so a large plan no longer fills the 5 MB the houses share. Where the browser may clear the storage, saves keep holding the image, unless the house wouldn't fit otherwise. JSON exports and backups always contain the picture itself. See [Floor-plan images](Saving-sharing-and-history#floor-plan-images).
+- It's left out of **share links** (it would make them far too long; the message says so). **Restore points** don't hold it either, but they name it once it's stored, so restoring a point brings back the plan it was taken with; from before 1.39.0, a point puts the image back only if it's the same image the point was taken with.
+- If **Build → Room Settings** says the floor-plan image "couldn't be read from this browser's storage just now", reload to try again: the house still names it. If it says the image "is no longer in this browser's storage", the browser has cleared it: restore a backup that has it, or upload the image again. **Remove Floor Plan** clears the note.
+- A version of the app older than 1.39.0 (an offline tab left open) can't read a plan that a save names, and shows the house without it; it asks before saving over that house.
 - It's the most common reason the browser's storage fills up. If the header says "Storage full", removing or replacing the image is the first thing to try. See [[Saving, sharing and history|Saving-sharing-and-history]].

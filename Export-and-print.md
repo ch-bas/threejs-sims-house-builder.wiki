@@ -8,10 +8,11 @@ Every export is in **Manage → Export / share**, except the screenshot, which i
 
 | Button | Gives you | Covers |
 | --- | --- | --- |
-| **JSON** | The complete house as a `.json` file, floor-plan image included. Re-import it with **Import**. | The whole house |
+| **JSON** | The complete house as a `.json` file, floor-plan image included, even where the browser keeps the image apart from the house. Re-import it with **Import**. | The whole house |
 | **Import** | Loads a `.json` file. Asks first if the house on screen has work in it; Undo brings it back. Files far too large to be a house are refused. | The whole house |
 | **CSV** | An inventory: one row per item with floor, size, colour, price, position, rotation, mirrored, locked and zone. | Every floor |
 | **Schedule** | A schedule CSV: items grouped per floor with quantities and totals. | Every floor |
+| **Download USDZ** / **View in AR** | The whole building at table size (1:50) as a USDZ model; on an iPhone or iPad, the house in AR. See [below](#view-in-ar-and-the-usdz-file). | The whole building |
 | **GLB** | A 3D model (glTF binary) of the whole building: every storey, the roof and dormers, every wall and item, the stairwell rails, room floors with their patterns, with parts named after the house, floor and item. Opens in any glTF viewer or Blender. | The whole building, whatever the view shows |
 | **Print** | The raster blueprint, in a new window, ready to print or save as PDF. | The active floor |
 | **SVG** | A scalable vector plan with dimensions, a chain of dimensions for the openings along each outside wall, a north arrow, a scale bar, zones, room floors, Wi-Fi and camera coverage, and an item schedule under the plan. | The active floor |
@@ -30,6 +31,18 @@ The **Print**, **SVG**, **DXF** and **Print / PDF (to scale)** code isn't part o
 The GLB has the building as the editor draws it on a computer: the storeys with their floor slabs, the walls with doors and windows set back in their reveals, the roof with its gable ends, verges and soffits, the dormers, and every item, with garden items at the height of a sloped site's ground. It leaves out the view's finer detail: the relief of the floor and wall patterns, the grain and weave of the furniture, the contact shadows and the night glow. The site, the sky and the scenery aren't in it, but the garden surfaces are, in plain colours. A wall hidden under Wall visibility is left out with its doors and windows, and a traced plan used as a guide isn't on the floor.
 
 **Screenshot PNG** (Manage → Camera) saves what's on screen, 3D or the 2D plan, at the canvas's resolution. It's disabled during the walkthrough.
+
+## View in AR and the USDZ file
+
+The button under the DXF buttons depends on the device:
+
+- **iPhone and iPad (Safari, or an app that uses Safari to show pages)**: **📱 View in AR**. The first tap prepares the model ("Preparing…"); the button then becomes **Open in AR**, and a second tap opens the house in AR Quick Look, Apple's viewer, standing on a table or the floor in front of you. Move round it, pinch to scale it up, or switch to Object view. If you change the house in the meantime, the button goes back to **View in AR**, so the model you see is never an old one.
+- **Computers, and tablets other than the iPad**: **📦 Download USDZ** saves the same model as a `.usdz` file named after the house (`maple-cottage.usdz`). Open it in a viewer that reads USDZ, such as Blender or Reality Composer, or send it to an iPhone or iPad, where Files and Messages open it in AR.
+- **Android phones** and other phones: neither button. AR Quick Look is only on iPhone and iPad, and a USDZ file is of little use on other phones.
+
+![The Export / share buttons with Download USDZ under the DXF buttons](images/download-usdz.png)
+
+The model is built from the same parts as the GLB (see above), shrunk to 1:50, so a 10 m house is 20 cm across: the size of a model on a table. Pinch it up in AR to see it at full size. Like the GLB, it leaves out the site, the sky and the scenery. The code that makes it loads on the first tap, so the first time takes a moment longer; offline, before that code has been fetched, it says "Couldn't load the AR model maker. Check your connection and try again."
 
 ## The DXF
 

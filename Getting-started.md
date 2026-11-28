@@ -30,13 +30,21 @@ The next step shows a few tips that help with it. A step is ticked when you do i
 
 ### Bringing the card back
 
-Open **View options** (the eye button at the end of the mode panel's lower row) and press **Getting started**, at the right of the Quality heading. The card comes back with its tips and the steps you've already ticked, whether you dismissed it, finished it or never saw it. Hovering over the button shows which version of the app you're running.
+Open **View options** (the eye button at the end of the mode panel's lower row) and press **Tips**, at the right of the Quality heading. The card comes back with its tips and the steps you've already ticked, whether you dismissed it, finished it or never saw it. Its neighbours are **New**, for the What's new card below (hover over it to see which version of the app you're running), and **Keys**, for the list of keyboard shortcuts.
 
-![View options open, with the Getting started button at the right of the Quality row](images/help-getting-started.png)
+![View options open, with Tips, New and Keys at the right of the Quality row](images/view-options-help.png)
 
 The card hides while you walk through the house and in photo mode. On a phone it's a single line above the dock with the next step and its button (see [[Phones and tablets|Phones-and-tablets]]).
 
 ![The editor on a desktop screen](images/editor-3d.png)
+
+## What's new after an update
+
+When you come back after a new version has been published, a **What's new** card appears where the Getting started card sits, at the top right, with up to five lines on what the version added and its number. It shows once: close it with **✕**, and it doesn't come back by itself until the next version that adds something. **View options → Help → New** opens it again whenever you like.
+
+![The What's new card for version 1.39.0, with five lines and "View options → Help brings this back."](images/whats-new.png)
+
+It only greets someone who has been here before: a browser with a house you've built in it. A first visit gets the start chooser instead, and a shared link opens its tour without it. It waits while you're in EXPLORE or photo mode and shows when you come back to the editor. A version that only fixes things has no card. On a phone it opens as a sheet above the dock.
 
 ## The screen
 
@@ -101,7 +109,11 @@ The installed app is the same site: it shares its saved houses with the browser 
 
 Once you've opened the builder online, it opens without a connection too, in the browser or as an installed app: it keeps a copy of its own files, checked against the published version before they're used. Your houses don't need the connection either, since they were always kept in your browser. Opening a share link offline works as long as the app has been opened online before.
 
-When a new version is published, a tab that's open while you're online fetches it in the background; the next reload of that tab opens the new version. With several tabs of the builder open, they keep the version they started with until you reload them all. If an older tab then tries to save over a house the newer version saved, it asks first (see [[Saving, sharing and history|Saving-sharing-and-history]]).
+### Updating
+
+When a new version is published, a tab that's open while you're online fetches it in the background (a tab left open looks again about once an hour, when you come back to it). Once it's ready, a notice says **A new version is ready** with a **Reload** button. **Reload** saves your latest change first and then opens the new version; if the change couldn't be saved, it says so and doesn't reload. The notice waits for a quiet moment: never during a drag, while a question or dialog is open, while you type, in EXPLORE or in photo mode, or while you're drawing walls or placing an item. If you let it go, it comes back after half an hour, three times at most. You can always just reload the page yourself.
+
+With several tabs of the builder open, updating one leaves the others on the version they started with. They then say **This tab is on an older version**, with the same **Reload** button. If an older tab tries to save over a house the newer version saved, it asks first (see [[Saving, sharing and history|Saving-sharing-and-history]]).
 
 The copy of the app's files is not a copy of your houses: clearing it loses nothing, and clearing the site's data loses the houses as well. Keep a backup with **Manage → Storage & backup → Back up all**.
 

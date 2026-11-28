@@ -13,7 +13,7 @@ Turn on your system's "reduce motion" setting (on a Mac: System Settings → Acc
 - **Rain and snow** hang still in the air instead of falling.
 - **Walkers** stand where they appear instead of wandering about, so they don't go out into the garden or to the table either.
 - **Camera cones** stop sweeping. They still turn red when a person is in view.
-- **The camera** stops as soon as you let go instead of gliding to a stop, and the camera presets, **Fit** and **F** (Focus) cut straight to the new view instead of gliding there.
+- **The camera** stops as soon as you let go instead of gliding to a stop, and the camera presets, **Fit**, **F** (Focus) and switching floors cut straight to the new view instead of gliding there.
 - In the [[Walkthrough|Walkthrough]], sitting down and standing up happen in one step, without the ease.
 - The achievement notice and the saving icon don't pulse.
 - On an Android touch screen, nothing vibrates (see [[Phones and tablets|Phones-and-tablets]]).
@@ -41,6 +41,7 @@ The glass panels are dark enough that their text stays readable over the grass, 
 - **The Getting started card**: each step's button arms its tool. From the keyboard, **Door** places a door in the room, selected and ready to move with the arrow keys, and focus comes back to the card afterwards. Holding Enter presses a step once, so it never places a second door. Dismissing the card with **✕** moves focus to the current mode's button in the mode panel.
 - **The shared-house tour**: the bar's buttons (**Walk through**, **Keep a copy**, **Build your own**) are ordinary buttons, and holding Enter presses each once. So does the header's **Share** button.
 - **P** opens and closes the side panels, and **2** switches between 3D and the [[2D plan|The-2D-plan]].
+- **?** opens an overlay of every keyboard shortcut (also **View options → Help → Keys**). It's a dialog: focus moves into it and stays there, its title is read first, and **Esc**, **?** or the close button shut it and put focus back where it was. No other key reaches the editor while it's open.
 - **The Shortcuts card** at the bottom of the Manage tab lists every key from the same table the editor uses, with ⌘, ⇧ and ⌥ on a Mac, and tooltips name their key from it too, for example "Show the 2D plan (2)".
 - **The Android back gesture** closes what's open, in the order **Esc** would: a question or dialog, then the side panels, then the item sheet (see [[Phones and tablets|Phones-and-tablets]]).
 

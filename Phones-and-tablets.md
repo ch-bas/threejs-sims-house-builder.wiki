@@ -89,6 +89,10 @@ Zones have handles sized for fingers, and with **Draw zone** on a tap on an unna
 
 Status messages and achievement toasts show one at a time near the top and never cover the item sheet. A new Undo notice replaces the earlier ones, so the Undo on screen is always the one that works, and it gets its full time. "Save failed" and "Changed in another tab" are shown on every screen size; on a touch screen, tap the save notice to read its advice.
 
+### What's new, the backup reminder and updates
+
+After an update, the What's new card opens as a sheet over the dock; **View options → Help → New** brings it back, beside **Tips** (there's no **Keys** on a phone). The weekly backup reminder and the **A new version is ready** notice show here like the others. On an iPhone or iPad the reminder also suggests **Add to Home Screen**, because Safari clears a site's storage after seven days without a visit unless it's opened from the home screen. See [[Saving, sharing and history|Saving-sharing-and-history]].
+
 ## The 2D plan
 
 On a phone, the **2D / 3D** switch is in the **⋯** tray. The plan fits above the dock.
@@ -148,6 +152,10 @@ Walk onto the stairs to climb them, or use the floor buttons. Doors swing open a
 To **calibrate a traced plan**, open the side panels, press **Calibrate scale** in Room Settings and tap the two points on the plan; a drag between taps pans, as usual. See [[Tracing a floor plan|Tracing-a-floor-plan]].
 
 ![Walking on a phone: the floor, clock and leave button at the top, the thumb stick and the floor buttons at the bottom left](images/walk-touch.png)
+
+## The house in AR
+
+On an iPhone or iPad, **Manage → Export / share → 📱 View in AR** shows the house at table size in AR Quick Look: tap it once to prepare the model, then **Open in AR**. Android phones don't have AR Quick Look, so the button isn't there. See [[Export and print|Export-and-print]].
 
 ## What needs a desktop
 

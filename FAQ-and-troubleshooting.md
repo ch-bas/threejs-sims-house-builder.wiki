@@ -47,6 +47,18 @@ No. The catalogue's items are built by the app. You can export the whole buildin
 **What third-party code and assets does the app use, and under which licences?**
 The app is MIT-licensed. The site publishes [third-party-licenses.txt](https://ch-bas.github.io/threejs-sims-house-builder/third-party-licenses.txt), written with every build: the licence of each package that reaches your browser, of the fonts (Sora and Nunito) and of the people model.
 
+**Why don't I see What's new after an update?**
+The card greets a returning visit only: a browser with a house you've built, opened after a version that added something. It doesn't show on a first visit (the start chooser does), when you open a shared link, or after a version that only fixed things, and it shows once per version: once closed, it waits for the next one. In EXPLORE or photo mode it waits until you're back in the editor. A tab still on the old version shows it only after it reloads into the new one. **View options → Help → New** opens it whenever you like. See [[Getting started|Getting-started]].
+
+**Is there a list of the keyboard shortcuts?**
+Press **?** (or **View options → Help → Keys**) for an overlay of all of them, with ⌘ and ⇧ on a Mac. See [[Keyboard shortcuts|Keyboard-shortcuts]].
+
+**Can I see the house in AR?**
+On an iPhone or iPad, yes: **Manage → Export / share → 📱 View in AR**, then **Open in AR**, shows the house at table size in AR Quick Look. AR Quick Look is Apple's and is only on iPhone and iPad. On a computer, **📦 Download USDZ** saves the same model to send to one; Android phones get neither button. See [[Export and print|Export-and-print]].
+
+**"A new version is ready": is my house safe if I press Reload?**
+Yes. **Reload** saves your latest change first and only then reloads; if the save fails it says so and doesn't reload. "This tab is on an older version" means another tab has already updated: reload this one too. See [[Getting started|Getting-started]].
+
 ## Editing
 
 **An item won't move, turn or resize.**
@@ -291,6 +303,22 @@ The browser's storage was so full that the house on screen couldn't be saved eve
 
 **Storage & backup says "May be cleared by the browser".**
 The browser hasn't agreed to keep the site's storage for sure, so it may clear it when the disk runs low, or after weeks without a visit. The editor asks for it after your first edit of a visit; browsers decide by how much you use the site, and Firefox asks you. Either way, **Back up all** now and then keeps you safe; the line under it says when you last did.
+
+**How do I stop the backup reminder?**
+Untick **Remind me to back up** in **Manage → Storage & backup**. It comes at most once a week anyway, and backing up with its **Back up** button (or **Back up all**) puts the next one at least two weeks away. On an iPhone or iPad, opening the builder from the home screen also takes away its Add to Home Screen line. See [The backup reminder](Saving-sharing-and-history#the-backup-reminder).
+
+**Why does the reminder tell me to add the site to my home screen?**
+On an iPhone or iPad, Safari clears a site's storage, houses included, after seven days without a visit, unless the site is opened from the home screen. In Safari press **Share**, then **Add to Home Screen**, and open the builder from that icon. Keep a backup either way.
+
+**My floor plan says it couldn't be read.**
+Since 1.39.0 a traced floor plan is also kept in the browser's IndexedDB, and saves may name it instead of holding it. **Build → Room Settings** says which of two things happened:
+- "couldn't be read from this browser's storage just now": usually a passing problem, such as another tab holding the database during an update. Reload. The house still names the image, so nothing is lost.
+- "is no longer in this browser's storage": the browser has cleared it. Restore a backup that has it (**Manage → Storage & backup → Restore…**; backups hold the picture itself), or upload the image again in Room Settings. **Remove Floor Plan** clears the note if you don't need the plan.
+
+The rest of the house is unaffected either way. See [Floor-plan images](Saving-sharing-and-history#floor-plan-images).
+
+**My backup says a floor-plan image couldn't be put in it.**
+The file was downloaded, but one stored plan couldn't be read at that moment, so the file names it without holding it, and the backup isn't counted as done. Reload and back up again.
 
 ## When things go wrong
 
