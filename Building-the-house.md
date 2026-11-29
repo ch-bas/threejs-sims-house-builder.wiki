@@ -81,7 +81,7 @@ In DESIGN mode, press **Openings** and drag a door or window onto the lot. It sn
 
 ### Door and window types
 
-Openings has more than the plain **Door** and **Window**. The strip holds them all, with the **Picture Window** on its second page:
+Openings has more than the plain **Door** and **Window**. The strip holds them all over three pages, with the stairs and the **Column**; version 2.0.0 added seven doors and five windows:
 
 | Type | Size | What it is |
 | --- | --- | --- |
@@ -92,14 +92,44 @@ Openings has more than the plain **Door** and **Window**. The strip holds them a
 | **Window** | 1.2 × 1.2 m | The usual four-pane window. |
 | **Tall Window** | 0.8 × 2.0 m | Tall and narrow, with a low 0.3 m sill. |
 | **Picture Window** | 1.8 × 1.4 m | One large fixed pane. |
+| **French Doors** | 1.5 × 2.1 m | Two glazed leaves that swing open, meeting in the middle. |
+| **Glazed Door** | 0.9 × 2.05 m | One swinging leaf with glass panes. |
+| **Barn Door** | 1.0 × 2.1 m | A plank leaf hung from a rail over the opening; it slides along the wall. |
+| **Pocket Door** | 0.9 × 2.05 m | Slides into a pocket inside the wall. Interior walls only. |
+| **Bi-fold Door** | 0.9 × 2.05 m | Two panels that fold to one side of the opening. |
+| **Garage Door** | 2.4 × 2.2 m | A panelled door that lifts up under the ceiling. |
+| **Front Door with Side Lights** | 1.6 × 2.1 m | One swinging leaf between two glazed side panels. |
+| **Round Window** | 0.7 × 0.7 m | A porthole, with a 1.3 m sill. |
+| **Casement Window** | 1.0 × 1.2 m | Side-hung casements. |
+| **Arched Window** | 0.9 × 1.6 m | A round-headed window, with a 0.6 m sill. |
+| **High Strip Window** | 2.0 × 0.4 m | A long, low strip high up the wall, with a 1.7 m sill. |
+| **Shuttered Window** | 1.0 × 1.2 m | A four-pane window with a pair of shutters folded back outside. |
 
-To change a door or window you've already placed, select it and pick another **Type** in the item editor: **Single**, **Double**, **Sliding** or **Arch** for a door, **Panes**, **Tall** or **Fixed** for a window. It takes that type's size and price, and its name if you hadn't renamed it, and stays on its wall. Under the [[hard budget|Budget]], a dearer type you can't afford is refused with the reason. A locked door or window has to be unlocked first.
+To change a door or window you've already placed, select it and pick another **Type** in the item editor: **Single**, **Double**, **Sliding**, **Arch**, **French**, **Glazed**, **Barn**, **Pocket**, **Bi-fold**, **Garage** or **Front** for a door, **Panes**, **Tall**, **Fixed**, **Round**, **Casement**, **Arched**, **Strip** or **Shutters** for a window. It takes that type's size and price, and its name if you hadn't renamed it, and stays on its wall. Under the [[hard budget|Budget]], a dearer type you can't afford is refused with the reason. A locked door or window has to be unlocked first.
 
 ![From the garden: a double door, a tall window, a sliding door, another tall window and an archway on the ground floor, and picture windows either side of a four-pane window upstairs](images/door-types.png)
 
+![The new doors and windows from outside: a garage door, a round window, a front door with side lights, an arched window, French doors, a glazed door and a shuttered window](images/doors-windows-outside.png)
+
+All the new doors open in the [[walkthrough|Walkthrough]] and for the walkers: the hinged ones swing, a barn door slides along its rail, a pocket door into its wall, a bi-fold folds and a garage door lifts.
+
+### Barn and pocket doors need room for their track
+
+A barn door slides along the wall on a rail, and a pocket door slides into a cavity inside the wall, so each needs a door's width of clear wall beside its opening. A barn door's rail runs out past one jamb (**Mirror** sends it the other way); a pocket door's pocket is on the other side. Placing, dragging, turning, copying, mirroring or switching to one of these types is refused, with the reason, when the track would:
+
+- run past the end of the wall, or into another wall that meets it;
+- run across the recessed porch's opening in the front wall;
+- run across another door or window in the same wall (and a door or window can't be put down in an existing track).
+
+A **pocket door** goes only in an interior wall: an outer wall has no cavity for it ("A pocket door slides into a partition: put it in an inside wall."). A **barn door** can go in either; in an outer wall its leaf hangs on the inside. A pocket door hides inside the wall, so nothing stands in its way, but anything standing along a barn door's path, including a picture or mirror hung low enough, is flagged like furniture in a door's swing (see below), and a room's room-to-move star counts the barn door's slide on the inside of the wall.
+
+A **shuttered window** folds its shutters back on the outside of the house; one that would lie across the porch's opening is left off, and a shuttered window in an interior wall has none.
+
+![Inside the same house: a fireplace, a barn door on its rail, a column, a pocket door, a room divider, a bi-fold door and a wood-burning stove](images/barn-pocket-bifold.png)
+
 ### Which way a door opens
 
-A door with leaves (a single or double door) has an **Opens** row in the item editor: **Inward**, into the room it faces, or **Outward**. On the plan and in the exports its swing is drawn on that side, and in the [[walkthrough|Walkthrough]] an outward door always opens that way. **Mirror** still swings it from the other jamb. Sliding doors and archways have no swing, so they have no Opens row.
+A door with hinged leaves (a single, double, French, glazed or front door) has an **Opens** row in the item editor: **Inward**, into the room it faces, or **Outward**; a bi-fold has one too, for the side it folds out to. On the plan and in the exports its swing is drawn on that side, and in the [[walkthrough|Walkthrough]] an outward door always opens that way. **Mirror** still swings it from the other jamb. Sliding, barn, pocket and garage doors and archways have no swing, so they have no Opens row. The plan, the SVG and the DXF draw each new type in its own way: a barn door's leaf on the wall's face with its rail running on past the opening, a pocket door's leaf with the pocket it slides into, a bi-fold's two panels as a zig-zag, a garage door shut across the opening with where it lies open under the ceiling, a front door's side lights, a casement's sashes swung out and a window's shutters folded back. Parts that are overhead or out of the way (the rail, the pocket, the open garage door, the swung sashes) are dashed where the format can.
 
 The plan warns you when something stands where a door swings open: the quarter circle the leaf sweeps is washed amber, and the door's editor says so, for example "The Armchair stands where it swings open." Select the armchair instead and it says "It stands where the Door swings open." It's a warning, not a collision: nothing turns red and Arrange isn't held up, but since 1.38.0 a room with furniture in a door's swing loses its room-to-move star (see [Room scores](Achievements-and-statistics#room-scores)). Rugs, mats, people, pets and anything on or in the wall don't count. See [[The 2D plan|The-2D-plan]].
 
@@ -109,7 +139,7 @@ The plan warns you when something stands where a door swings open: the quarter c
 
 - Doors and windows are wall-mounted: **Centre** is disabled for them, and typed positions, Align or a group rotate always put them back on a wall. One dragged quickly past the end of its wall stops at that end.
 - A window's **Sill height** is in the size panel (Style tab, with the window selected). The hole in the wall always matches the window.
-- **Mirror** swings a door from the other jamb, in 3D and on the exported plans. On a sliding door it swaps which pane slides.
+- **Mirror** swings a door from the other jamb, in 3D and on the exported plans. On a sliding door it swaps which pane slides, on a bi-fold the side it folds to, and on a barn or pocket door the side its track runs to.
 
 In an outside wall, a door or window sits back in a lined reveal (head, jambs and, under a window, a sill board), so the sun shades a real recess and the window sill still sticks out. Curtains hung in front of one stand clear of it. Only the look changes: the item's position, the plan and collisions are as before. Phones leave the reveals out, and the doors and windows sit flush in the wall.
 

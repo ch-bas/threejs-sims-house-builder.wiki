@@ -3,7 +3,7 @@
 ## General
 
 **Do I need an account? Is my house uploaded anywhere?**
-No. The app is a static web page. Your house is stored in your browser's local storage, and a share link carries the house inside the link itself. Nothing is sent to a server, and the site's Content-Security-Policy stops the page from loading anything from other sites.
+No. The app is a static web page. Your house is stored in your browser's local storage, and a share link carries the house inside the link itself. Your house is never sent to a server, and the site's Content-Security-Policy stops the page from loading anything from other sites. Since 2.0.0 the live site sends one thing: an anonymous visit count, with nothing of the house in it, which you can turn off (see below).
 
 **Which browsers work?**
 Current desktop versions of Chrome, Edge, Firefox and Safari, and their mobile versions, with WebGL and hardware acceleration enabled. If the 3D view can't start, you'll see "WebGL Not Available" with suggestions: enable hardware acceleration, update your graphics drivers, or try another browser.
@@ -50,6 +50,38 @@ The app is MIT-licensed. The site publishes [third-party-licenses.txt](https://c
 **Why don't I see What's new after an update?**
 The card greets a returning visit only: a browser with a house you've built, opened after a version that added something. It doesn't show on a first visit (the start chooser does), when you open a shared link, or after a version that only fixed things, and it shows once per version: once closed, it waits for the next one. In EXPLORE or photo mode it waits until you're back in the editor. A tab still on the old version shows it only after it reloads into the new one. **View options → Help → New** opens it whenever you like. See [[Getting started|Getting-started]].
 
+**Which languages is the editor in?**
+English, German, Turkish, French, Simplified Chinese and Japanese, since 2.0.0. A first visit opens in your browser's language if it's one of these, and in English otherwise. To change it, open **View options** (the eye at the end of the mode panel's lower row) and press **EN**, **DE**, **TR**, **FR**, **中文** or **JA**; on a phone, View options is in the **⋯** tray. The choice is kept in this browser. See [[Getting started|Getting-started]].
+
+**Will switching language change my house?**
+No. Saves, share links, house files and backups are the same in every language: the names the editor makes up ("Ground Floor", "Sofa", "Untitled Home") are stored in English and shown translated, and names you typed stay as you typed them. A house built in German opens unchanged in Japanese, and a share link opens in the visitor's own language. See [Languages and your saves](Saving-sharing-and-history#languages-and-your-saves).
+
+**Why is my DXF (or CSV) still in English?**
+On purpose. The SVG, the blueprint and the print to scale follow the editor's language, but the DXF stays English so it reads the same in every CAD program, and the CSV files, the JSON, the GLB and the USDZ are language-neutral like the saves. See [[Export and print|Export-and-print]].
+
+**Why is the wiki only in English?**
+The editor is translated, but this wiki describes every feature in detail and changes with every release, so it's kept in one language, where it can stay complete and correct. The editor's own help (the tips on the Getting started card, the What's new card, the **?** shortcut list and every notice) is in your language. Screenshots on these pages are in English, apart from the ones that show another language on purpose.
+
+**My keyboard isn't a US one. Do the shortcuts work?**
+Yes. Letter shortcuts go by the letter printed on the key (Ctrl+Z is the key marked Z on QWERTZ, Turkish and AZERTY keyboards alike), the walk keys by their place (Z Q S D on AZERTY), and the clock keys are the two keys right of P. A Chinese or Japanese input method keeps the keys it's composing with. See [[Keyboard shortcuts|Keyboard-shortcuts]].
+
+**What does the anonymous visit count count?**
+Since 2.0.0 the live site at ch-bas.github.io counts visits with [GoatCounter](https://www.goatcounter.com/). The app sends the count itself, with no GoatCounter script on the page, no cookie set or sent, and nothing stored to recognise you. Exactly this is sent:
+
+- **One page view per visit**, as the path `/` for the editor or `/tour` for a share link, with the page title "House builder" or "Shared house tour".
+- **The site you came from**, if you followed a link from another site: its address only (such as `https://example.org`), never the page on it.
+- **Your screen's width** in pixels, as GoatCounter's own script would send it.
+- **A few actions, each at most once per visit**, by a fixed name: starting EXPLORE, taking a photo, opening AR or saving a USDZ, saving a backup, making a share link, and loading a template.
+
+Never sent: your house, its name or anything in it, the page address or its `#` part (a share link carries the whole house there, which is why a shared visit counts only as `/tour`), your achievements or settings, or any id. Like any web request, it reaches GoatCounter's server with your IP address and your browser's user agent; GoatCounter's own privacy policy covers what it does with them.
+
+Nothing at all is sent when your browser sends **Do Not Track** or **Global Privacy Control**, while you're offline (nothing is queued for later, and a failed send isn't retried), from an automated browser, when the app runs anywhere but the live site (a local copy, for instance), or when you've turned it off.
+
+**How do I turn the visit count off?**
+Untick **Anonymous usage count** in **Manage → Storage & backup**, under the Backup buttons. It stops at once, even if the browser can't store the choice, and stays off in this browser. Turned off during a shared-house tour, the choice is stored when the tour ends, since a tour writes nothing to your storage before then. Setting Do Not Track or Global Privacy Control in your browser has the same effect everywhere.
+
+![The Storage & backup card, with the Anonymous usage count switch under the Backup buttons: "Counts visits and a few actions, anonymously: no cookies, no house data."](images/usage-count-switch.png)
+
 **Is there a list of the keyboard shortcuts?**
 Press **?** (or **View options → Help → Keys**) for an overlay of all of them, with ⌘ and ⇧ on a Mac. See [[Keyboard shortcuts|Keyboard-shortcuts]].
 
@@ -60,6 +92,15 @@ On an iPhone or iPad, yes: **Manage → Export / share → 📱 View in AR**, th
 Yes. **Reload** saves your latest change first and only then reloads; if the save fails it says so and doesn't reload. "This tab is on an older version" means another tab has already updated: reload this one too. See [[Getting started|Getting-started]].
 
 ## Editing
+
+**Why can't I put a pocket door in an outside wall?**
+A pocket door slides into a cavity inside the wall, and the outer walls have none: put it in an interior wall. Both pocket and barn doors also need a door's width of clear wall beside the opening for their pocket or rail; the refusal says what's in the way (the end of the wall, another wall, the porch, or another door or window). Mirror sends the track to the other side. See [[Building the house|Building-the-house]].
+
+**Why don't the walkers use the bunk bed or the cot?**
+Walkers sleep sitting up, so the lower bunk has no headroom for them, and the cot is a baby's: both are there to furnish a room. They do use the single bed, the day bed, the loveseat, the recliner, the dining bench, the sun lounger, the hammock and more; see [[Furnishing|Furnishing]].
+
+**I can't click the counter under a wall cupboard on the plan, or the cupboard over it.**
+On the plan, a click selects the unit standing on the floor first. Click it again, once it's selected, to select the wall cupboard, cooker hood, boiler or mirror cabinet over it, and again to go back. In 3D you can click either directly.
 
 **An item won't move, turn or resize.**
 It's locked. Items lock themselves when placed and after every drag. Select it and press **U** or **Unlock** in the item editor. See [[Furnishing|Furnishing]].

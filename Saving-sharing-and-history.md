@@ -144,6 +144,7 @@ A house that crashes the editor is never saved over the last good one, so a relo
 - The bar and the list show how much is used, split into the open house, saved layouts, restore points, kept versions, recovery copies, received houses, custom sets, settings and other sites on this address. GitHub Pages serves many projects from one address, and they share the storage. A warning appears when it's nearly full. The meter updates as soon as you save or delete a layout, and once after a backup restore.
 - **Saved layouts** lists each one with its size and a delete button.
 - **Delete all restore points** frees their space, after asking. Saved layouts and the open house are kept.
+- **Anonymous usage count**, under the Backup buttons, turns the live site's anonymous visit count on or off for this browser. [[FAQ and troubleshooting|FAQ-and-troubleshooting]] says exactly what it counts and what it never sends.
 
 ### Kept by the browser, and the last backup
 
@@ -200,6 +201,14 @@ The notice afterwards says what was added and names whatever didn't fit, for exa
 ## Working in two tabs
 
 Each tab autosaves the house it shows. If another tab saves over this one, the header says **Changed in another tab** with **Load** (take the other tab's version; Undo reverses it) and **✕** (keep this tab's version, which wins at the next save).
+
+## Languages and your saves
+
+A house doesn't depend on the language you build it in. The autosave, the library, exported JSON files, share links, restore points and backups are the same in every language: the names the editor gives things are stored in English, and a house saved in German opens unchanged in Japanese, or on a friend's browser set to French.
+
+- **Default names show translated.** "Ground Floor", "First Floor" and the other floor names the editor makes up, "Untitled Home", the catalogue's item names ("Sofa", "Barn Door") and colour names ("Sage") are stored in English and shown in the language you've chosen. Switch the language and they follow at once.
+- **Names you type stay as you typed them.** A house called "Sommerhaus", a floor called "屋根裏" or an item you renamed is stored and shown exactly as written, in every language.
+- **The language isn't in the house.** It's a setting of the browser (see [[Getting started|Getting-started]]), so a share link opens in the visitor's own language, and loading a house never changes yours.
 
 ## Moving houses between browsers
 

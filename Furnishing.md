@@ -4,14 +4,14 @@ Furniture, fittings, garden pieces and people are all **items**: they come from 
 
 ## The catalogue
 
-There are 78 items in 12 categories: Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, and doors and windows of several types). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
+There are 158 items in 12 categories (80 of them new in 2.0.0): Seating, Tables, Bedroom, Storage, Kitchen, Bathroom, Electronics (labelled **Tech** in the Furniture panel), Security, Decor, Outdoor, People and Structure (stairs, and doors and windows of several types). Every item has a price. The [[Catalogue|Catalogue]] page lists them all with their sizes and prices.
 
 - **FURNISH** mode shows the furniture categories in the **Furniture** panel and their items in the catalogue strip, a page at a time. **DESIGN** mode shows the structure.
 - **Buy → Catalogue** in the side panel lists everything, with a search box and category filters. Typing a search also outlines matching items already placed on the floor in amber.
 
 ### Colours before you place
 
-Some items come in a few colours, and you choose before you place: the sofa, armchair, double bed, refrigerator, bar stool, microwave, washing machine and ceiling fan. Their tiles carry a row of small colour dots in the top-right corner, in the catalogue strip and in **Buy → Catalogue**. Click a dot to pick that colour; the ringed dot is the one the tile will place, whichever way you place it (a click, a drag or the keyboard). The pick stays on the tile until you change it, and a tile you haven't touched places its first colour. On a touch screen the dots would be too small for a finger, so the corner holds one round colour button instead: it shows the picked colour with the next one peeking out behind it, and each tap moves on to the next colour.
+Some items come in a few colours, and you choose before you place: the sofa, armchair, double bed, refrigerator, bar stool, microwave, washing machine and ceiling fan, and since 2.0.0 many of the new pieces, from the loveseat and the single bed to the wall cupboard, the chandelier and the parasol (the [[Catalogue|Catalogue]] lists every item's colours). Their tiles carry a row of small colour dots in the top-right corner, in the catalogue strip and in **Buy → Catalogue**. Click a dot to pick that colour; the ringed dot is the one the tile will place, whichever way you place it (a click, a drag or the keyboard). The pick stays on the tile until you change it, and a tile you haven't touched places its first colour. On a touch screen the dots would be too small for a finger, so the corner holds one round colour button instead: it shows the picked colour with the next one peeking out behind it, and each tap moves on to the next colour.
 
 ![The seating tiles in the catalogue strip, with colour dots on the armchair, sofa and bar stool](images/catalogue-colours.png)
 
@@ -22,6 +22,27 @@ After placing, the item editor offers the same colours again among its swatches,
 Four everyday pieces joined the catalogue in 1.33.0: a **Microwave** (it comes on its own base cupboard, because items stand on the floor), a **Washing Machine** (under Bathroom), a **Bar Stool** to set along a counter or an island, and a **Ceiling Fan**, which hangs from the ceiling like the pendant light. See the [[Catalogue|Catalogue]] for their sizes and prices.
 
 ![A kitchen with the four new pieces: a microwave in the run, a washing machine at its end, bar stools at the island and a ceiling fan overhead](images/new-staples.png)
+
+### Catalogue II (2.0.0)
+
+Version 2.0.0 doubled the catalogue with 80 items:
+
+- **Seating and tables**: an office chair, rocking chair, recliner, loveseat, corner sofa, chaise longue, ottoman, bean bag, high chair and dining bench; round dining, bistro, console, farmhouse, glass coffee and bar tables.
+- **Bedroom and storage**: single and bunk beds, a cot, a day bed, a vanity table, a chest of drawers and a blanket box; a coat stand, shoe cabinet, sideboard, display cabinet, filing cabinet, cube shelving, ladder shelf, wine rack and toy box.
+- **Kitchen, bathroom and utility**: a kitchen island, oven tower, American fridge freezer, corner counter, double vanity, freestanding bath, corner shower, tumble dryer, laundry basket and ironing board, and six pieces that hang on the wall: a cooker hood, wall cupboard, heated towel rail, mirror cabinet, radiator and combi boiler.
+- **Decor and lighting**: a chandelier, wall light and arc floor lamp, which all light up at night, an upright piano, aquarium, hi-fi speakers, a cactus and an indoor palm, and a fireplace and wood-burning stove whose fires glow after dark, a folding room divider and (in DESIGN → Openings) a column.
+- **Garden**: a sun lounger, parasol, hammock, swing set, trampoline, garden shed, vegetable patch and fire pit.
+- **Doors and windows**: French, glazed, barn, pocket, bi-fold and garage doors, a front door with side lights, and round, casement, arched, high strip and shuttered windows. See [[Building the house|Building-the-house]].
+
+![The editor in Japanese with Catalogue II pieces: a kitchen with an oven tower, an American fridge, a wall cupboard, a cooker hood and an island with bar stools, a farmhouse table under a chandelier, a fireplace, loveseat, recliner and upright piano, and outside a parasol over two sun loungers, a fire pit, a trampoline and a vegetable patch](images/editor-japanese.png)
+
+#### Wall-hung kitchen and bathroom units
+
+The cooker hood, wall cupboard, towel rail, mirror cabinet, radiator and boiler snap to a wall like a picture and hang at their usual height, so a wall cupboard goes over a counter and a mirror cabinet over a basin without a collision. On the [[2D plan|The-2D-plan]] the cooker hood, wall cupboard, boiler and mirror cabinet are drawn as a **dashed outline** over whatever stands below them. A click on the plan selects the piece standing on the floor first; **click the selected worktop again** to select the unit above it, and again to go back. A selected wall cupboard drags as usual.
+
+#### The parasol's shade
+
+The parasol stands on a small weighted base, and only the base and pole count for collisions: a sun lounger, a bench, a picnic table or the fire pit can stand under the canopy, as long as it's lower than the canopy's edge. Walkers and you in EXPLORE walk under it too.
 
 ### How items look
 
@@ -144,7 +165,7 @@ The item editor says why in a red box at the top, and the Style tab says it too:
 
 A door with something standing where it swings open isn't a collision: the plan washes the swing amber and the item editor says what's in the way. See [[Building the house|Building-the-house]].
 
-The check is sensible about what can share space: a rug goes under furniture, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. A chair, armchair or bench counts as colliding when it stands inside a dresser, nightstand, coffee table or counter; seats still tuck under desks and tables when the seat clears the tabletop. Garden items collide as soon as any part of them is inside the house.
+The check is sensible about what can share space: a rug goes under furniture, a lounger goes under a parasol, a wall cupboard hangs over a counter, a lamp or a vase can sit on a table or a side table, chairs tuck under a table, and pictures, mirrors and shelves can hang over a sofa. Doors, windows and cameras only collide with each other. A chair, armchair or bench counts as colliding when it stands inside a dresser, nightstand, coffee table or counter; seats still tuck under desks and tables when the seat clears the tabletop. Garden items collide as soon as any part of them is inside the house.
 
 Wall decor never ends up over a door or window by itself. Moving or shortening a wall that would leave a picture, mirror, shelf or clock over a door or window is refused, with a notice naming both ("Painting would end up over Door: move one first."), and cutting a corner off the house moves such decor along its wall to the nearest clear spot. Curtains are meant to hang over a window and are left alone.
 
@@ -201,21 +222,21 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 ![Five placed people, each dressed differently, in a furnished living room](images/people-dressed.png)
 
 - **Show walkers** (the person button in the mode panel) adds three people to each storey you can see, each dressed differently, who wander around it. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, and idle or chat for a moment; now and then they dance, reach for something or pick something up instead. They walk on afterwards.
-- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, or the end of a bed, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. They sit at the same height as you do in the walkthrough, and a resized seat raises you both. Each place takes one walker; a sofa or bench has places for more than one, side by side. A bed takes one walker, or two if it's a double (1.35 m wide or more, like the catalogue's Double Bed). Corner sofas aren't used. Moving or removing the seat stands the sitter up.
+- **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, or the end of a bed, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. They sit at the same height as you do in the walkthrough, and a resized seat raises you both. Each place takes one walker; a sofa or bench has places for more than one, side by side. A bed takes one walker, or two if it's a double (1.35 m wide or more, like the catalogue's Double Bed). Since 2.0.0 they also use the office and rocking chairs, the recliner, loveseat, chaise longue, ottoman, bean bag and dining bench, the single bed and day bed, and in the garden the sun lounger and the hammock (one walker each). The corner sofa and the high chair aren't used, and the **bunk bed** and the **cot** are furniture only: walkers sit up to sleep, so the bunk bed has no headroom for them, and the cot is a baby's. Moving or removing the seat stands the sitter up.
 - **Chairs pushed in at a desk or table** are reached from the side, or else from behind, when their front is blocked, as long as the way in crosses nothing but the chair. A chair tucked right under a table is left alone.
 - **Walkers give way to each other.** A walker with someone just ahead stops, waits a moment, then carries on or heads somewhere else. In EXPLORE they treat you the same way; see [[Walkthrough|Walkthrough]].
 - **Walkers have needs.** Each walker gets hungry, tired, bored and in need of a wash as time passes. Once a need runs below half, the walker goes to something that meets it:
 
   | Need | Goes to | What it does there |
   | --- | --- | --- |
-  | Hungry | the **refrigerator** or the **stove** | reaches in, then often takes it to the dining table to eat (see below) |
-  | Tired | the **sofa** or the end of a **bed**, or the **garden bench** | sits a while longer |
-  | Bored | the **TV** or the **computer**, or the **bookshelf**; in the garden the **barbecue**, the **pool** or the **picnic table** | sits in a seat facing the screen (for the computer, the desk chair within about 1.3 m), or stands in front of it if no seat faces it; takes a book from the shelf; stands at the barbecue or the pool's edge, or sits on one of the picnic table's benches |
-  | A wash | the **toilet**, the **shower**, the **bathtub** or the **bathroom sink** | uses the toilet, or washes at the others |
+  | Hungry | the **refrigerator**, the **American fridge freezer**, the **stove** or the **oven tower** | reaches in, then often takes it to the dining table to eat (see below) |
+  | Tired | the **sofa**, **loveseat**, **recliner** or **chaise longue**, the end of a **bed**, **single bed** or **day bed**, or in the garden the **garden bench**, a **sun lounger** or the **hammock** | sits a while longer |
+  | Bored | the **TV** or the **computer**, the **bookshelf**, the **upright piano** or the **toy box**; in the garden the **barbecue**, the **pool**, the **picnic table**, the **trampoline** or the **swing set** | sits in a seat facing the screen (for the computer, the desk chair within about 1.3 m), or stands in front of it if no seat faces it; takes a book from the shelf; stands at the barbecue or the pool's edge, or sits on one of the picnic table's benches |
+  | A wash | the **toilet**, the **shower** or **corner shower**, the **bathtub** or **freestanding bath**, or the **bathroom sink** or **double vanity** | uses the toilet, or washes at the others |
 
   The more pressing the need and the nearer the thing, the likelier the walker picks it, and it won't head for a spot another walker, or you, already holds. A use that runs its course meets the need, and a walker whose needs are all met just wanders as before. Needs aren't saved: they're there to make the house look lived in, and a floor without a fridge, sofa or TV simply sees more wandering. **Manage → Statistics** says which floors lack somewhere to eat, rest or wash, or something to do; see [Household](Achievements-and-statistics#household).
-- **Walkers eat at the table.** A walker who has fetched something from the fridge or the stove takes it to a free chair at a dining table it can reach, sits down and eats there: always at mealtimes, now and then between them. A chair pushed right in under the table, which walkers otherwise leave alone, is pulled out for a meal. With no free chair at a table, reaching into the fridge or the stove is the meal, as before.
-- **Walkers go into the garden.** On the ground floor they step out through any outside door, a sliding door included, and come back in the same way. Out there they rest on the garden bench, stand at the barbecue or at the edge of the pool, sit at the picnic table, and wander along the paths and the garden surfaces (see [[Site and neighbours|Site-and-neighbours]]). They walk round fences, hedges, the pool and the neighbours' houses, and keep to the lot. The garden is open from 06:00 to 19:30 in dry weather: at dusk, and as soon as it rains or snows, nobody heads out and anyone outside comes in at their next stop. A walker shut out by a fence you've just put across the way in is brought indoors.
+- **Walkers eat at the table.** A walker who has fetched something from the fridge or the stove takes it to a free chair or a place on a dining bench at a table it can reach (a dining, farmhouse, round or bistro table, or the plain table), sits down and eats there: always at mealtimes, now and then between them. A chair pushed right in under the table, which walkers otherwise leave alone, is pulled out for a meal. With no free chair at a table, reaching into the fridge or the stove is the meal, as before.
+- **Walkers go into the garden.** On the ground floor they step out through any outside door, a sliding door included, and come back in the same way. Out there they rest on the garden bench, a sun lounger or the hammock, play in front of the trampoline or the swing set, stand at the barbecue or at the edge of the pool, sit at the picnic table, and wander along the paths and the garden surfaces (see [[Site and neighbours|Site-and-neighbours]]). They walk round fences, hedges, the pool and the neighbours' houses, and keep to the lot. The garden is open from 06:00 to 19:30 in dry weather: at dusk, and as soon as it rains or snows, nobody heads out and anyone outside comes in at their next stop. A walker shut out by a fence you've just put across the way in is brought indoors.
 - **A walker who can't meet a need says so.** When a walker's most pressing need runs low and nothing on its storey (or in its garden) can meet it, a thought bubble appears over its head with a mark for that need: food, a bed, something to do or a wash. It goes once the need is met, or once you add something that meets it. Photo mode hides the bubbles.
 - **Tap a walker to see how it's doing.** A click or a tap on a walker opens its card beside it: its first name (each walker in the house has its own), what it's doing ("Eating", "Off for a rest", "Having fun", "Asleep", "Pottering about" and so on), and a bar for each need, **Food**, **Energy**, **Fun** and **Hygiene**, fuller when the need is met. A walker with a thought bubble also gets a line in red saying what it can't find, for example "Hungry, and can't find food". The card follows the walker live; **✕**, **Esc**, the back gesture or a tap on empty floor closes it, and so does the walker leaving the view. It isn't shown on a walk or in photo mode.
 
@@ -239,7 +260,7 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 
 ### Lamps, Wi-Fi and cameras
 
-- **Lamps** (Lamp, Floor Lamp, Pendant Light, Lamppost) light up at night. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
+- **Lamps** (Lamp, Floor Lamp, Arc Floor Lamp, Pendant Light, Chandelier, Wall Light, Lamppost) light up at night, and so do the fires in the fireplace and the wood-burning stove. See [[Lighting, weather and time of day|Lighting-weather-and-time]].
 - **Wi-Fi access points** show their signal range as rings, and **security cameras** (FURNISH → Security) show a vision cone that turns red when furniture or a person is inside it, a walker or you in EXPLORE. See [[Wi-Fi and security planning|Wi-Fi-and-security-planning]].
 
 ## Statistics and achievements

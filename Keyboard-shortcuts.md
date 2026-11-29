@@ -10,6 +10,18 @@ Press **?** in the editor (Shift and the key with **/** on most keyboards) to se
 
 On a Mac the overlay, the card and the tooltips write the keys the Mac way: **⌘** for Ctrl, **⇧** for Shift, **⌥** for Alt, **Return** for Enter and **⌫** for Backspace. The editor itself takes Ctrl or ⌘ either way. Letter keys work with Caps Lock on, and shortcuts are ignored while you type in a text field.
 
+## Other keyboards and languages
+
+Since 2.0.0 the shortcuts fit the keyboard you type on, not only a US one:
+
+- **Letter shortcuts go by the letter on the key.** **Ctrl+Z** is the key marked Z, wherever your layout puts it: on a German **QWERTZ** keyboard, a Turkish **Q** or **F** keyboard and a French **AZERTY** keyboard alike. The same goes for R, U, F, M, G, W, P, D, C, V and Y.
+- **Walking goes by the key's place.** The four walk keys are the ones where W, A, S and D sit on a US keyboard, whatever is printed on them: on AZERTY that's **Z Q S D**, which the French sheet names as "ZQSD/WASD". In Chrome and Edge the hints read your keyboard and name the keys as they're printed on it.
+- **The clock keys are the two keys to the right of P**: **[** and **]** on a US keyboard, **Ü** and **+** on a German one, **Ğ** and **Ü** on a Turkish Q. Typing **[** or **]** however your layout makes them (AltGr+8 and AltGr+9 on Windows QWERTZ, ⌥5 and ⌥6 on a German Mac) works too.
+- **2** for the plan is the character 2 or the key marked 2, so on AZERTY the unshifted key (which types é) works. **?** is wherever your layout puts it: Shift+, on AZERTY.
+- **Input methods are left alone.** While a Chinese, Japanese or other input method is composing text, the keys it uses (Space, Enter, letters, the arrows) go to it and never to the editor, the placement preview or the walkthrough, and Enter that ends a composition in a name field doesn't also save or submit it.
+
+Key names follow the language you've chosen (see [[Getting started|Getting-started]]): in German the overlay and tooltips say **Strg**, **Umschalt** and **Entf**, in French **Maj** for Shift. A Mac keeps ⌘, ⇧ and ⌥ in every language. The tables below use the English names.
+
 ![The Shortcuts card in the Manage tab, with its Editing section in the Mac's key names](images/shortcut-sheet.png)
 
 ## Editing

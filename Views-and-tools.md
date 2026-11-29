@@ -2,7 +2,7 @@
 
 This page collects the controls that change how you look at the house rather than the house itself: the camera, the walls pill, the View options menu (metres or feet and inches, photo mode and the photo album, distance tool, item labels, cost heatmap, outdoor scenery, snapping, render quality), the minimap, hover tooltips, sounds and the debug overlay.
 
-None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The exceptions are **Quality** and the length unit (**m | ft**), which this browser remembers.
+None of these are saved with the house. They're reset every time you open the editor (coverage, camera cones and the scenery on; everything else off), and they never create an undo step. The exceptions are **Quality**, the length unit (**m | ft**) and the language, which this browser remembers.
 
 ## The mode panel buttons
 
@@ -24,7 +24,7 @@ A lit button means the feature is on. Buttons marked 3D only are disabled on the
 
 ## The View options menu
 
-Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading, and the Help buttons, **Tips**, **New** and **Keys**, at the right of the Quality heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
+Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading, the language buttons (**EN**, **DE**, **TR**, **FR**, **中文**, **JA**; see [[Getting started|Getting-started]]) at the right of the Snapping heading, and the Help buttons, **Tips**, **New** and **Keys**, at the right of the Quality heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
 
 **View**
 

@@ -4,6 +4,15 @@ Every export is in **Manage → Export / share**, except the screenshot, which i
 
 ![The Export / share buttons with the print options open](images/export-and-library.png)
 
+## Exports and languages
+
+Since 2.0.0 the drawings you print or share follow the language the editor is in (see [[Getting started|Getting-started]]):
+
+- **SVG**, **SVG · all floors**, the **Print** blueprint and **Print / PDF (to scale)** are written in that language: the title block, the labels, the room and item names the editor gave, the schedule's headings, numbers and dates. Names you typed yourself stay as you typed them. In English they're exactly as before.
+- **DXF** files stay in English, so layer names, labels and the text in them are the same for every CAD program and every reader.
+- The **CSV** inventory and schedule, the **JSON** file and the **GLB** and **USDZ** models are language-neutral too: their headings and part names are English, like the house itself (see [Languages and your saves](Saving-sharing-and-history#languages-and-your-saves)).
+- File names come from the house and floor names as stored, so `maple-cottage-ground-floor.svg` is the same whichever language you export in.
+
 ## What each button does
 
 | Button | Gives you | Covers |

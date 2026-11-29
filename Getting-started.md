@@ -38,13 +38,32 @@ The card hides while you walk through the house and in photo mode. On a phone it
 
 ![The editor on a desktop screen](images/editor-3d.png)
 
+## Choosing your language
+
+The editor speaks **English**, **German** (Deutsch), **Turkish** (Türkçe), **French** (Français), **Simplified Chinese** (中文) and **Japanese** (日本語). The first time you open it, it picks the first of these in your browser's language list (any Chinese setting opens in Simplified Chinese), and English if none matches.
+
+To change it, open **View options** (the eye button at the end of the mode panel's lower row) and press **EN**, **DE**, **TR**, **FR**, **中文** or **JA**, in the row of buttons beside the Snapping heading. The whole editor switches at once, without a reload, and keeps that language on this browser from then on. Your houses don't change: see [Languages and your saves](Saving-sharing-and-history#languages-and-your-saves).
+
+![View options, with the language buttons EN, DE, TR, FR, 中文 and JA beside the Snapping heading](images/view-options-language.png)
+
+What follows the language:
+
+- Every label, button, notice, tip and achievement, the catalogue's item and colour names, and the names of the default floors ("Ground Floor") and of an untitled house.
+- **Numbers, dates and ages**: "1.234,5" and "vor 3 Min." in German, "1 234,5" in French, and a decimal comma in typed lengths in German, Turkish and French; in Chinese and Japanese a length typed with full-width digits is read too. Dates follow the language as well. Money stays in dollars, grouped the language's way ("$1.200" in German).
+- The keys' names in the shortcut list and tooltips ("Strg" in German), and the walk keys on an AZERTY keyboard; see [[Keyboard shortcuts|Keyboard-shortcuts]].
+- The **What's new** card, and the SVG and printed plans (see [[Export and print|Export-and-print]]). DXF files stay in English.
+
+![The editor in Japanese, with the What's new card for 2.0.0 and the Seating tiles in the catalogue strip](images/editor-japanese.png)
+
+The language is a setting of this browser, like metres or feet: it isn't part of the house and isn't sent in a share link, so a friend opening your link sees the editor in their own language. If you change it while touring a shared house, the change shows at once and is stored once the tour ends. This wiki is in English only.
+
 ## What's new after an update
 
 When you come back after a new version has been published, a **What's new** card appears where the Getting started card sits, at the top right, with up to five lines on what the version added and its number. It shows once: close it with **✕**, and it doesn't come back by itself until the next version that adds something. **View options → Help → New** opens it again whenever you like.
 
 ![The What's new card for version 1.39.0, with five lines and "View options → Help brings this back."](images/whats-new.png)
 
-It only greets someone who has been here before: a browser with a house you've built in it. A first visit gets the start chooser instead, and a shared link opens its tour without it. It waits while you're in EXPLORE or photo mode and shows when you come back to the editor. A version that only fixes things has no card. On a phone it opens as a sheet above the dock.
+It only greets someone who has been here before: a browser with a house you've built in it. A first visit gets the start chooser instead, and a shared link opens its tour without it. It waits while you're in EXPLORE or photo mode and shows when you come back to the editor. A version that only fixes things has no card. The card is in the language you've chosen. On a phone it opens as a sheet above the dock.
 
 ## The screen
 
