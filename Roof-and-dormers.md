@@ -11,7 +11,18 @@ The roof sits on top of the highest floor and covers the whole footprint, L-shap
 
 A gable roof has two slopes. Unless you turn it, its ridge runs along the longer side of the house, so the slopes face the two longer walls and the triangular gable ends sit on the short walls. Each gable end is the wall carried up to the roof, in the outside finish of the top storey's wall below it, and the slopes run on past it as a thin verge with a painted soffit underneath. A hipped roof slopes on all four sides, with soffits and fascias along its eaves. A flat roof has no slopes, so it takes no dormers.
 
-An L-shaped house takes **Flat** or **No roof** for now. **Gable** and **Hipped** are greyed out, and the panel says "A gable or hipped roof can't cover an L-shaped house yet. Remove the corner cut-out first." To cut a corner out of a house with a pitched roof, change the roof first. See [[Building the house|Building-the-house]].
+### On an L-shaped house
+
+Since 2.1.0 an L-shaped house takes every style (see [[Building the house|Building-the-house]]). Its pitched roof is built as two wings, one along each arm of the L:
+
+- **Gable**: one wing's ridge runs the whole length of the house, gable end to gable end, and the other wing's ridge runs from its own gable end into that ridge, with a valley on each side where the slopes meet. The other wing's ridge never stands above the main one, so a wider side wing is pitched a little lower.
+- **Hipped**: each arm is a hipped roof at the same slope, joined into one, with a valley at the inner corner.
+
+![An L-shaped house under a gable roof: the main ridge runs the length of the house, and the side wing's ridge runs into it with a valley on each side](images/l-shaped-gable-roof.png)
+
+On an L, **Ridge** chooses which wing's ridge runs through. **Along the longer side** gives it to the wider wing (its ridge stands higher); **East–west** or **North–south** picks it yourself. The **Pitch** label gives the main wing's angle. A terrace keeps the through ridge east–west, as on a rectangle. The L's roof is in the GLB and USDZ exports like any other; the plan exports leave roofs out.
+
+An L-shaped house takes no dormers: see [Dormers](#dormers).
 
 ![The same house with a flat, a gable and a hipped roof](images/roof-styles.png)
 
@@ -32,7 +43,7 @@ The roof follows the house: it grows with the width and depth, and rises when yo
 
 ## Dormers
 
-Dormers are only for **Gable** and **Hipped** roofs; the Dormers section appears under the colour when one of those is chosen.
+Dormers are only for **Gable** and **Hipped** roofs on a rectangular house; the Dormers section appears under the colour when one of those is chosen. On an L-shaped house **Add dormer** is greyed out and the section says "Dormers stand only on a rectangular house's roof: fill in the corner cut-out to add one." A corner can't be cut while the roof has dormers ("Remove the dormers before cutting the corner."), and switching an L's flat roof to gable or hipped drops any dormers it kept, with **Undo** in the notice.
 
 1. Press **Add dormer**. A new dormer goes on the garden (south) slope if the roof has one (otherwise the first slope it has), 2 m wide, with French doors and a Juliet balcony.
 2. In the dormer's box, set:

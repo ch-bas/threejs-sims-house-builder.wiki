@@ -29,7 +29,7 @@ While you walk, a few hints sit over the view:
 - Walk onto a flight and you climb it step by step; the floor you're on becomes the active floor as you reach the landing. Walking down works the same way. You can't step onto a flight from the side half way up, or walk off a landing into the stairwell: on the floor above, a guard rail runs round the hole, open only where the stairs arrive and along the walls. It stops you but not your view, and from the top treads you can't climb over it sideways onto the landing. See [[Floors and stairs|Floors-and-stairs]].
 - **PgUp** and **PgDn** change floor without walking. Going up you land at the top of the stairs; going down, at the foot of the flight, facing away from it. Picking a floor in the floor pill, or the floor buttons beside the thumb stick on a touch screen, does the same.
 - Indoors you see your own storey. Near the stairs the storeys above and below are drawn too, so you can look up and down the flight. Stairwells are lined, so you look up a shaft rather than at the sky.
-- Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over. At night a room with a lamp on fills with a soft warm light while you stand in it.
+- Lamps light the storey you're on; from the top tread of a flight, the lamps of the storey above take over. At night a room with a lamp on fills with a soft warm light while you stand in it, and since 2.1.0 the view out through a window is dark too, no longer lit like dusk; at dusk the glass keeps its glow.
 
 ## Doors
 

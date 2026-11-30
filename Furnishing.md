@@ -144,7 +144,7 @@ A locked item says so, and says what to do. The item editor shows "Locked in pla
 
 - **Drag** an unlocked item. With several items selected, dragging any one of them moves them all by the same amount; locked members stay put.
 - **Arrow keys** nudge by 0.1 m, or 1 m with **Shift**.
-- **R** rotates by 90°, **Shift+R** by 15°. With several items selected, each one turns; doors and windows in the selection stay on their walls.
+- **R** rotates by 90°, **Shift+R** by 15°. With several items selected, each one turns; doors and windows in the selection stay on their walls. A door or window selected on its own turns round on its wall with **R** (half a turn, to open the other way); **Shift+R** leaves it where it is and says why. See [[Building the house|Building-the-house]].
 - On a touch screen, **twist two fingers** on an unlocked item in 3D to turn it in 15° steps; one Undo takes the whole twist back. A pinch or a slide still moves the camera. See [[Phones and tablets|Phones-and-tablets]].
 - Releasing a drag over a panel, or off the canvas, cancels it and puts the item back. So does switching to another window or app in the middle of a drag, so the item is never left stuck to the pointer.
 - Each drag, nudge or turn is one undo step.
@@ -219,11 +219,14 @@ Removing is quick to take back. **Demolish**, the remove button in the Placed It
 - The Adult is an animated mannequin that stands in a relaxed idle pose, dressed in a top, trousers or shorts and shoes, with a skin tone and a hair style (short, buzzed, long, a bun, or bald). Its colour is the colour of the top; the rest of the outfit follows from the item itself, so a person keeps their look when you reload or move them. Resizing it scales the whole figure evenly.
 - The mannequin model (about 730 KB) is only downloaded once the house has a person in it or the walkers are on. Until it arrives, or if it can't be downloaded, a simple jointed figure stands in.
 
+- Since 2.1.0 placed people and pets stand on a small soft shadow at their feet, so they read as standing on the floor rather than hovering.
+
 ![Five placed people, each dressed differently, in a furnished living room](images/people-dressed.png)
 
 - **Show walkers** (the person button in the mode panel) adds three people to each storey you can see, each dressed differently, who wander around it. They find their way: each picks a spot, often beside a piece of furniture, and walks there around the furniture, partitions and stairs, going from room to room through the doorways in interior walls. When they arrive they turn to face what they came to see, and idle or chat for a moment; now and then they dance, reach for something or pick something up instead. They walk on afterwards.
 - **Walkers sit down.** Now and then a walker heads for a free chair, dining chair, armchair, sofa or bench, or the end of a bed, turns round, sits for a few seconds (idle or chatting), then gets up and walks on. They sit at the same height as you do in the walkthrough, and a resized seat raises you both. Each place takes one walker; a sofa or bench has places for more than one, side by side. A bed takes one walker, or two if it's a double (1.35 m wide or more, like the catalogue's Double Bed). Since 2.0.0 they also use the office and rocking chairs, the recliner, loveseat, chaise longue, ottoman, bean bag and dining bench, the single bed and day bed, and in the garden the sun lounger and the hammock (one walker each). The corner sofa and the high chair aren't used, and the **bunk bed** and the **cot** are furniture only: walkers sit up to sleep, so the bunk bed has no headroom for them, and the cot is a baby's. Moving or removing the seat stands the sitter up.
 - **Chairs pushed in at a desk or table** are reached from the side, or else from behind, when their front is blocked, as long as the way in crosses nothing but the chair. A chair tucked right under a table is left alone.
+- **Walkers stand on the ground.** Since 2.1.0 each walker has a soft shadow under its feet, and out in the sun a soft streak on the ground away from the sun, longer as the sun gets lower. They no longer cast the sun's shadow themselves, so a houseful of walkers costs the shadow map nothing.
 - **Walkers give way to each other.** A walker with someone just ahead stops, waits a moment, then carries on or heads somewhere else. In EXPLORE they treat you the same way; see [[Walkthrough|Walkthrough]].
 - **Walkers have needs.** Each walker gets hungry, tired, bored and in need of a wash as time passes. Once a need runs below half, the walker goes to something that meets it:
 

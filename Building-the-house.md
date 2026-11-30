@@ -38,8 +38,9 @@ Selecting an outside wall of an L-shaped house outlines every face that side's p
 
 ### What an L-shaped house can't do
 
-- **Roof**: flat or none. **Gable** and **Hipped** are greyed out in the Roof panel, and the panel says "A gable or hipped roof can't cover an L-shaped house yet. Remove the corner cut-out first." See [[Roof and dormers|Roof-and-dormers]].
-- **Dormers**: none, because they need a sloping roof.
+Since 2.1.0 an L-shaped house takes any roof: flat, gable or hipped, or none (see [[Roof and dormers|Roof-and-dormers]]). Room Settings says so under the shape: "A flat, gable or hipped roof; dormers need a rectangular house."
+
+- **Dormers**: none. A roof with dormers can't have its corner cut until they're removed, and the Roof panel's **Add dormer** is greyed out on an L, with "Dormers stand only on a rectangular house's roof: fill in the corner cut-out to add one." Switching an L's flat roof to gable or hipped drops any dormers the roof still kept, with a notice ("The dormers are gone: an L-shaped house's roof takes none.") and **Undo**.
 
 ### When a cut is refused
 
@@ -47,7 +48,7 @@ The house stays as it was and a notice gives the reason:
 
 | Notice | What to do |
 | --- | --- |
-| "A gable or hipped roof can't cover an L-shaped house yet. Choose a flat roof or no roof first." | Change **Build → Roof** first. |
+| "Dormers stand only on a rectangular house's roof. Remove the dormers before cutting the corner." | Remove the dormers in **Build → Roof** first. |
 | "A cut-out has to leave 2 m of house on each wing." | Make the cut smaller. |
 | "The Stairs stands in that corner. Move it first." | Move the stairs, on whichever floor they're on. |
 | "The Double Bed is locked and would have to move. Unlock it first." | Unlock the item, or move it yourself. |
@@ -71,13 +72,15 @@ Doors and windows hide with their wall, on an L-shaped house too, so none is lef
 
 ## Interior walls and rooms
 
-In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length, in metres or in feet and inches. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. A move that would leave a picture, mirror, shelf or clock over a door or window is refused. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
+In DESIGN mode, **Walls** in Build Tools draws interior walls point by point, with snapping to corners, wall ends, T-junctions, 15° steps and a 0.1 m grid, and you can type an exact length, in metres or in feet and inches. The **Room Stamp** panel drops a whole room outline (rectangle, L, U, T, plus, hexagon or octagon) where you click, or at the size you drag. Click any wall to select it; **Delete** removes an interior wall, with the doors, windows and hung decor on it (sold back in the same undoable step), or hides an outside one. Drag a selected interior wall or either of its ends to move it, and connected walls, doors, windows and hung decor come along. A move that would leave a picture, mirror, shelf or clock over a door or window is refused. All of this works in 3D and on the [[2D plan|The-2D-plan]], and the full steps, with closed rooms and zones, are on [[Rooms and zones|Rooms-and-zones]].
 
 ![The wall tool: the Paint panel and Room Stamp on the left, and the first-point hint at the top](images/wall-tool.png)
 
 ## Doors and windows
 
 In DESIGN mode, press **Openings** and drag a door or window onto the lot. It snaps to the nearest wall, outside or interior, faces the right way and cuts its opening through the wall. Dragging it later slides it along walls in the same way.
+
+A placed door or window stays lined up with its wall. **R** turns it round on that wall, so it opens to the other side, and the **Rotation (°)** field in the item editor takes only those two ways. **Shift+R**, or another angle typed in the field, is refused with a reason, for example "Door stays lined up with its wall: it can only be turned round." A barn or pocket door that would run its track off the wall when turned round is refused too.
 
 ### Door and window types
 
@@ -181,7 +184,7 @@ A room can have its own floor, separate from the storey's. Name it as a zone, th
 
 ## Roof and dormers
 
-**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped**, its colour and, for a pitched roof, its pitch and the gable's ridge direction, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. An L-shaped house takes a flat roof or none. See [[Roof and dormers|Roof-and-dormers]].
+**Build → Roof** chooses **No roof**, **Flat**, **Gable** or **Hipped**, its colour and, for a pitched roof, its pitch and the gable's ridge direction, and adds dormers (ribbon window, casement pair, French doors with side lights, or French doors with a Juliet balcony) to a sloping roof. The roof sits on the highest floor and is drawn in 3D only. An L-shaped house takes any of them, but no dormers. See [[Roof and dormers|Roof-and-dormers]].
 
 ## Site, street and entrance
 

@@ -38,6 +38,10 @@ The keys, all prefixed `standalone-room-organizer-`:
 | `saved-by` | The app version that last saved the house (`lib/saved-by.ts`) |
 | `storage-care` | The browser's answer to `persist()`, when it last said no, when the last backup was written, the days with edits since, when the backup reminder last showed and whether it's turned off (`lib/backup-reminder.ts`) |
 | `seen-version` | The last app version this browser opened (`lib/app-version.ts`) |
+| `app-mode` | Game or Home builder, and game mode's "show every tool" (`lib/career/app-mode.ts`, since 2.1.0). Absent for a player from before the choice, who is in Home builder |
+| `layout-mode` | Which mode the main save belongs to: the stamp `lib/career/mode-guard.ts` checks before a save |
+| `mode-house-home`, `mode-house-game` | The parked house of the mode not on screen (`lib/career/mode-houses.ts`) |
+| `career` | The architect career: earnings, reputation, finished commissions (newest 200), the active commission and the daily streak (`lib/career/career-store.ts`) |
 
 `saved-by`, `storage-care` and `seen-version` describe this browser, not the houses, so backups don't carry them.
 
@@ -52,6 +56,8 @@ The meter re-measures when something in this tab changes what it counts. Restore
 **Restore points are the lowest-priority tenant.** The main save, the library, the paste-board and custom sets all write through `setItemEvictingSnapshots` (`lib/version-history.ts`), which on a quota error drops restore points oldest-first and retries. Never add a writer that can fill the quota without yielding the same way.
 
 **Kept versions sit above restore points and below the open house.** They live in their own key, which the ring never evicts, and the library, the paste-board, sets and backups never evict them either. Their own writes evict nothing: a keep from the ring takes the room of the ring copy it replaces, a keep or unpin that fails puts the bytes it changed back exactly, and a keep is refused when it would leave the open house too little room to grow (`keepRoomShortfall`, the same headroom rule as the library). Only the open house's own save passes `setItemEvictingSnapshots(..., { evictKept: true })`: once the ring is empty, kept versions go too, oldest kept first, each named in a notice ("A kept version, “…”, was removed so your house could be saved."). If the save still fails, they're put back, since nothing was gained for them.
+
+**The career yields like a house.** `saveCareer` writes through `setItemEvictingSnapshots`, so restore points give way to it, but the open house's save never does, and a career write is refused when it would leave the autosave too little room. Nothing in a tour writes it. A forged record is refused value by value (reputation per star, pay past the ceilings), and a commission id is paid once (`hasFinishedId`), so a copy of a house or a brief started again can't be paid twice. `finishCommission` saves the finished house as its own library entry and then the pay: both or neither.
 
 Recovered copies outrank restore points. If a recovery copy still can't be written, autosave stays suspended, so the unreadable save is never overwritten by the fallback house.
 
@@ -104,7 +110,8 @@ Since 1.39.0 the traced plan's data URL is also kept in IndexedDB (`lib/plan-ima
 - **Only on persistent storage.** Chromium can evict IndexedDB under storage pressure while `localStorage` survives, and a ref without its image is a lost image. So `compactPlanImage` names by ref only when `navigator.storage.persisted()` is true; elsewhere the save stays inline unless inline won't fit at all (`saveLayout` retries by ref on a quota error, before kept versions give way; `saveNamedLayout` does the same against the autosave headroom). `compactStoredHouse` migrates an existing inline save once its image is confirmed and storage is persistent, and stamps saved-by.
 - **Loading.** A saved house that names a ref opens behind a placeholder while the image is fetched, for up to `PLAN_IMAGE_WAIT_MS` (5 s); meanwhile `setOpeningHouse` makes the replace question and the restore point about the saved house, not the placeholder. If the image can't be had, the house opens with the ref kept (so the next save still names it) and Room Settings shows `planImageProblemText`: `unreadable` (try again) or `gone` (restore a backup or upload again).
 - **Files stand alone.** JSON export, the backup (`inlineBackupPlanImages`) and a recovered copy's download (`downloadStoredHouse`) put the image back in. A backup that still names a ref after that says so (`PLAN_IMAGES_NOT_IN_BACKUP`) and isn't recorded as a backup. A restore stores the backup's images first, so restored library copies can name them.
-- **Never deleted.** Library copies, recovered copies, restore points, other tabs and older builds may still name an image, so the store never removes one.
+- **One per storey (since 2.1.0).** The ground floor's plan stays on the house (`RoomLayout.floorPlanImage` and its fields), where every older save has it, so an old save loads as stored and an older build still opens the ground floor's; every other storey's sits on its own `FloorLayout` under the same field names. `lib/storey-plans.ts` is the only way in (`storeyPlan`, `withStoreyPlan`), and a reorder or removal moves each plan with its storey (`plansFollowFloors`). Saves, the library and backups compact, store and inline every storey's image; restore points name the upper storeys' images by fingerprint and ref in their header; share links and received houses drop them all.
+- **Never deleted.** Library copies, recovered copies, restore points, the parked mode house, other tabs and older builds may still name an image, and an older tab's undo can name one again, so the store never removes one, not even one nothing seems to name.
 - **No store, no change.** Where IndexedDB can't be used (some private windows, blocked storage, a newer page holding the database, no `crypto.subtle`), nothing is stored and every save stays inline.
 - **Older builds.** A build before 1.39.0 doesn't know the ref and opens the house without its plan; since a compacted save is stamped by the newer build, the saved-by check makes the older one ask before saving over it.
 
@@ -128,6 +135,17 @@ Since 1.37.0 a service worker (`out/sw.js`, written by `scripts/build-sw.mjs`, r
 - **Only known keys.** A crafted file can't plant arbitrary keys or reach another site's data.
 - **Images included.** Since 1.39.0 stored floor-plan images are put back into the file (`inlineBackupPlanImages`), so a backup never depends on this browser's IndexedDB; see Floor-plan images above.
 - **Report honestly.** `describeRestore` says only what happened: what was added, what wasn't and why, and how many older restore points gave way.
+- **The career and the modes' houses (since 2.1.0).** The file carries `career` (validated whole by `parseCareer`) and `modeHouses` (each mode's parked house, through `parseStoredLayout`). The restore stays add-only: `mergeCareer` gives a browser without a career the file's, and otherwise adds the finished commissions it lacks with their pay and reputation, counting only entries that stay in the capped history, so a second restore of the same file changes nothing. A mode house goes into its parked slot only when that mode isn't shown and has none; otherwise it's filed in the library (unless it's already there or untouched). `app-mode` is among the settings, written only where none is stored.
+
+### Replace restore
+
+Since 2.1.0 **Replace…** (`offerBackupReplace` in `lib/backup-file.ts`, the plan in `lib/backup-replace.ts`) makes the library, the received houses, the custom sets and the settings match a backup exactly, as a plan and then a commit:
+
+1. `planReplace` works out every write and every delete up front, from the stored keys themselves, so index entries the library can't list and house blobs no entry names are in the plan too, and counted for the question.
+2. Before anything changes, the caller keeps a **safety copy** of every value the plan overwrites or deletes (`recoveryRecordFor`) in IndexedDB (`lib/replace-recovery.ts`, database `standalone-room-organizer-replace-recovery`), written with strict durability and read back. In `localStorage` it would take the very room the restore needs. Without a working store there is no Replace.
+3. `commitPlan` checks storage still holds what was planned (else `changed`), applies the plan with plain writes, never `setItemEvictingSnapshots`, and stops at the first refused write and puts every key it touched back, byte for byte. A plan that would leave the autosave too little room is refused (`autosave-room`).
+
+Out of its reach: the open house, restore points, kept versions, recovery copies, the career, the mode (`REPLACE_SETTINGS_KEYS` is `BACKUP_SETTINGS_KEYS` without `app-mode`), the save's mode stamp and the parked mode houses, because the mode follows the house on screen. What the file holds of those is named in the question as left out. **Undo replace** puts the newest safety copy back through the same plan and commit, after taking a safety copy of what is there now, so a put-back can be undone too; the three newest copies whose restore ran are kept, and whether one ran is decided on read (`copyRan`).
 
 ## House ids
 
@@ -144,6 +162,12 @@ Every new house is called "My Home", so names can't tell houses apart. The store
 - A crash never saves the house that caused it: see When saves happen above.
 - A JavaScript chunk that 404s or hangs (stale HTML after a deploy) triggers one automatic reload per ten minutes, guarded by a `sessionStorage` stamp shared between the head script in `app/layout.tsx` and `lib/chunk-reload.ts`. If it keeps failing, the page stops on "Couldn't load the app" instead of looping.
 
+## Game and Home builder: one house each
+
+Since 2.1.0 each mode keeps its own house (`lib/career/mode-houses.ts`). The main save holds the shown mode's house and is stamped with that mode (`layout-mode`); the other mode's house waits in `mode-house-<mode>`. A switch (`commitModeSwitch`) is one transaction, all written before the screen changes: the outgoing house is parked, the stamp turns, the incoming house becomes the main save, then the mode is stored. Any refused write rolls back what was written, so the mode and both houses stay as they were. `reconcileModeSave` runs before the saved house opens and finishes or undoes a switch that was interrupted (a stamp that disagrees with the mode means it didn't finish). Nothing deletes a house unless the same content is stored elsewhere; an unreadable parked house is kept as a recovered copy before its slot is reused.
+
+In React (`useSwitchAppMode` in `hooks/use-app-mode.ts`) a switch flushes a pending save first, takes a restore point of the outgoing house and clears the undo history, so undo never brings the other mode's house back. A tab whose mode another tab switched is stale: `saveLayout` refuses with `otherMode` until it loads that tab's house or reloads.
+
 ## Several tabs
 
 Autosave is last-writer-wins across tabs. `use-layout-persistence.ts` listens for `storage` events; when another tab saves a different version of the house, the header shows "Changed in another tab" with Load (an undoable replacement, with a restore point first) and dismiss. A tab doesn't warn about its own echo, or about an identical house.
@@ -152,8 +176,8 @@ Autosave is last-writer-wins across tabs. `use-layout-persistence.ts` listens fo
 
 - Ingesting data? Route it through `parseStoredLayout`, with a size check first.
 - Writing to storage? Use `safe-storage`, and `setItemEvictingSnapshots` for anything that can be large.
-- Replacing the whole house? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then `history.commitNow()`, `applyLayout`, `markLayoutLoaded()`. A dropped or launched house file reuses `handleImport`, which does all of that.
+- Replacing the whole house (a template, a commission, the quick job, a mode switch)? `confirmReplace`, then `snapshotBeforeReplace(outgoing)`, then `history.commitNow()`, `applyLayout`, `markLayoutLoaded()`. A dropped or launched house file reuses `handleImport`, which does all of that.
 - Writing the main save? Go through `saveLayout`, which checks and writes the saved-by stamp and is the only writer allowed to evict kept versions.
 - Asking or refusing? `askConfirm` and `notifyRefused`, never a native dialog. See [[Architecture|Architecture]].
 - Adding a stored key? Decide its storage-meter tenant, and whether a backup carries it. Large binary data (like the album) belongs in IndexedDB, not `localStorage`.
-- Adding a layout field? Teach the schema to validate and repair it, keep it optional so old saves still load, and add tests in `lib/schema.test.ts`. The challenge brief (`layout.challenge`, 1.35.0) is the latest example: `repairChallenge` drops an unknown brief and the house loads without it, never refused.
+- Adding a layout field? Teach the schema to validate and repair it, keep it optional so old saves still load, and add tests in `lib/schema.test.ts`. The commission (`layout.commission`, 2.1.0) is the latest example: the house stores the client's brief itself, `repairCommission` checks it (the fee is always worked out again with `feeFor`, the funds capped, a daily brief's ref checked against its date's seed) and drops one that doesn't validate, and the house loads without it, never refused.

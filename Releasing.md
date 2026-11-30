@@ -46,7 +46,7 @@ When the milestone's pull requests have all been merged into its branch:
 
    Write for people using the app: what they'll notice, not how it was done. Link every issue.
 
-   The **What's new** card shows the newest version's `### Added` lines, so keep each one's lead short (110 characters or fewer, or the card cuts it at a word). Since 2.0.0 it also comes in the other languages, from `docs/changelog/<lang>.md` (`de`, `tr`, `fr`, `zh`, `ja`): add the version there too, with exactly one translated bullet per English `### Added` bullet, in the same order. A language without the version shows the English lines.
+   The **What's new** card shows the newest version's `### Added` lines, so keep each one's lead short (110 characters or fewer, or the card cuts it at a word). Since 2.0.0 it also comes in the other languages, from `docs/changelog/<lang>.md` (`de`, `tr`, `fr`, `zh`, `ja`, and since 2.1.0 `id`, `es`, `pt`): add the version there too, with exactly one translated bullet per English `### Added` bullet, in the same order. A language without the version shows the English lines.
 4. Commit (`Release 1.32.0: bump version, lockfile, and changelog`), push, and open the pull request into `main`.
 5. In its description, list **one closing keyword per issue, each on its own line** (`Closes #616`, then `Closes #612` on the next line). A comma-separated list closes only the first issue.
 6. Merge it with a **merge commit**, so the small pull requests' history stays on `main` as it was reviewed.

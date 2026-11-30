@@ -160,6 +160,7 @@ Tips:
 - Questions are in-app dialogs, not native ones: answer them with `page.getByRole('alertdialog')` and its buttons.
 - Mobile layouts: use a Playwright device such as `devices['iPhone 13']` and `tap()` rather than `click()`.
 - You can simulate a lost GPU with the `WEBGL_lose_context` extension, and a stale deploy by routing a `/_next/static/chunks/` request to a 404.
+- The welcome flag alone leaves a new browser in Home builder. To check the game, leave the flag out and answer the start chooser's **Play the game**, which starts the quick job, or switch in the House menu. A build made with `NEXT_PUBLIC_CAREER_FIXTURES=1` exposes `window.__pcCareerFixtures` (`startQuickJob`, `playMoveIn`, `skipMoveIn`, `finishMoveIn`) to drive the career with a fixture commission and result; any other build drops it.
 
 Headless browsers have limits: they can't take pointer lock (the walkthrough stops at "Click again to look around"), modifier-click multi-select is unreliable to script, and software rendering says nothing about real shadow quality or frame rates. Check those by hand in a real browser.
 

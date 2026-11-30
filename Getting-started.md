@@ -4,19 +4,28 @@ Open <https://ch-bas.github.io/threejs-sims-house-builder/> in a desktop browser
 
 ## Your first visit
 
-The first time, the editor asks how you'd like to start:
+The first time, the editor asks **How would you like to start?**, with a **Language** list above the question:
 
-![The start chooser: Start empty, Surprise me with a template, and the seven templates with a small plan of each](images/start-chooser.png)
+![The start chooser: the language list, then Play the game and Just build a home](images/start-chooser-mode.png)
+
+- **Play the game**: the architect career. Clients bring commissions with a budget, a lot and wishes, move in and rate the house. It starts with a quick first job. See [[Architect career|Architect-career]].
+- **Just build a home**: the free builder, with every tool and item open. It goes on to the choices below; **Back** returns to the question.
+
+You can switch between the two later in the **House menu** (the **🌐** button beside the house's name), and each keeps its own house. If you used the builder before 2.1.0, you're in Home builder and nothing changes.
+
+**Just build a home** then offers:
+
+![The start chooser's next step: Start empty, Surprise me with a template, and the seven templates with a small plan of each](images/start-chooser.png)
 
 - **Start empty**: an empty 8 m × 8 m lot with one storey, a road along the front and a garden behind.
 - **Surprise me with a template**: one of the seven templates, picked at random.
 - **Or pick a template**: Bedroom, Living Room, Home Office, Kitchen, Bathroom, Studio Apartment or Two-Story Home, each with a small plan so you can see what you're choosing.
 
-A template loads like any other: **Ctrl+Z** takes you back to the empty lot, and loading it earns no achievements. **Esc** or a click outside the box starts empty. Whatever you choose, the chooser doesn't come back. It doesn't appear when you open a shared link (that opens as a tour, see [[Saving, sharing and history|Saving-sharing-and-history]]), and it doesn't appear over a house you've already built.
+A template loads like any other: **Ctrl+Z** takes you back to the empty lot, and loading it earns no achievements. **Esc** or a click outside the box starts empty, in Home builder, at either step. Whatever you choose, the chooser doesn't come back. It doesn't appear when you open a shared link (that opens as a tour, see [[Saving, sharing and history|Saving-sharing-and-history]]), and it doesn't appear over a house you've already built.
 
 ### The Getting started card
 
-Once you've chosen, a **Getting started** card appears under the pills at the top right with five steps:
+In Home builder, once you've chosen, a **Getting started** card appears under the pills at the top right with five steps (in the game, the quick job's own hints take its place):
 
 1. **Draw a room**: **Walls** switches to DESIGN and picks up the wall tool.
 2. **Add a door**: **Door** picks up a door to put on a wall. From the keyboard it's placed in the room straight away, ready to move with the arrow keys.
@@ -40,16 +49,22 @@ The card hides while you walk through the house and in photo mode. On a phone it
 
 ## Choosing your language
 
-The editor speaks **English**, **German** (Deutsch), **Turkish** (Türkçe), **French** (Français), **Simplified Chinese** (中文) and **Japanese** (日本語). The first time you open it, it picks the first of these in your browser's language list (any Chinese setting opens in Simplified Chinese), and English if none matches.
+The editor speaks nine languages: **English**, **German** (Deutsch), **Turkish** (Türkçe), **French** (Français), **Simplified Chinese** (中文), **Japanese** (日本語), **Indonesian** (Bahasa Indonesia), **Spanish** (Español) and **Brazilian Portuguese** (Português). The first time you open it, it picks the first of these in your browser's language list (any Chinese setting opens in Simplified Chinese, any Portuguese one in Brazilian Portuguese), and English if none matches.
 
-To change it, open **View options** (the eye button at the end of the mode panel's lower row) and press **EN**, **DE**, **TR**, **FR**, **中文** or **JA**, in the row of buttons beside the Snapping heading. The whole editor switches at once, without a reload, and keeps that language on this browser from then on. Your houses don't change: see [Languages and your saves](Saving-sharing-and-history#languages-and-your-saves).
+There are three places to change it:
 
-![View options, with the language buttons EN, DE, TR, FR, 中文 and JA beside the Snapping heading](images/view-options-language.png)
+- the **Language** list in the start chooser, on a first visit;
+- the **Language** list at the top of the **House menu** (the **🌐** button beside the house's name, or the top of the side panels on the narrowest phones), with each language under its own name;
+- **View options** (the eye button at the end of the mode panel's lower row), where the **Language** row has a button per language in two rows: **EN**, **DE**, **TR**, **FR**, **中文**, then **JA**, **ID**, **ES** and **PT**.
+
+The whole editor switches at once, without a reload, and keeps that language on this browser from then on. Your houses don't change: see [Languages and your saves](Saving-sharing-and-history#languages-and-your-saves).
+
+![View options, with the Language row's nine buttons from EN to PT under the Snapping switches](images/view-options-language.png)
 
 What follows the language:
 
 - Every label, button, notice, tip and achievement, the catalogue's item and colour names, and the names of the default floors ("Ground Floor") and of an untitled house.
-- **Numbers, dates and ages**: "1.234,5" and "vor 3 Min." in German, "1 234,5" in French, and a decimal comma in typed lengths in German, Turkish and French; in Chinese and Japanese a length typed with full-width digits is read too. Dates follow the language as well. Money stays in dollars, grouped the language's way ("$1.200" in German).
+- **Numbers, dates and ages**: "1.234,5" and "vor 3 Min." in German (Turkish, Indonesian, Spanish and Portuguese write numbers the same way), "1 234,5" in French, and a decimal comma in typed lengths in all six of these; in Chinese and Japanese a length typed with full-width digits is read too. Dates follow the language as well. Money stays in dollars, grouped the language's way ("$1.200" in German).
 - The keys' names in the shortcut list and tooltips ("Strg" in German), and the walk keys on an AZERTY keyboard; see [[Keyboard shortcuts|Keyboard-shortcuts]].
 - The **What's new** card, and the SVG and printed plans (see [[Export and print|Export-and-print]]). DXF files stay in English.
 

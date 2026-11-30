@@ -3,6 +3,7 @@
 **Using the app**
 
 - [[Getting started|Getting-started]]
+- [[Architect career|Architect-career]]
 - [[Building the house|Building-the-house]]
 - [[Rooms and zones|Rooms-and-zones]]
 - [[Roof and dormers|Roof-and-dormers]]

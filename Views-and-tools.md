@@ -24,7 +24,7 @@ A lit button means the feature is on. Buttons marked 3D only are disabled on the
 
 ## The View options menu
 
-Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading, the language buttons (**EN**, **DE**, **TR**, **FR**, **中文**, **JA**; see [[Getting started|Getting-started]]) at the right of the Snapping heading, and the Help buttons, **Tips**, **New** and **Keys**, at the right of the Quality heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
+Press the eye button to open it. It has two groups of switches, each showing whether it's on, and the **Quality** choice at the bottom. The **m | ft** switch and the **Photo mode** button sit at the right of the View heading, the **Language** row under the Snapping switches, with a button per language in two rows (**EN**, **DE**, **TR**, **FR**, **中文**, **JA**, **ID**, **ES**, **PT**; see [[Getting started|Getting-started]]), and the Help buttons, **Tips**, **New** and **Keys**, at the right of the Quality heading. Press **Esc** or click anywhere else to close the menu. On a short window the menu scrolls inside rather than running under the pills at the top.
 
 **View**
 
@@ -182,7 +182,7 @@ The **Quality** row at the bottom of the menu trades looks for speed. Pick one o
 | **Auto** | The default. Each device keeps the picture it had before the choice existed: phones draw as on **Low**, other touch screens as on **Medium**, computers with a mouse as on **High**, all with the usual sun shadow. |
 | **Low** | Fewer pixels (at most 1.5 per screen pixel), a coarser sun shadow and ground, a simpler sky without clouds, no kerb, and no ground or road fading out past the lot. The fastest. |
 | **Medium** | Full sharpness on high-density screens, the usual sun shadow, and all the scenery. |
-| **High** | As Medium, with a sharper sun shadow and textures that stay crisp at a low angle. It uses more graphics memory, and the sharper shadow is only redrawn when something that casts it, or the sun, moves. |
+| **High** | As Medium, with a sharper sun shadow and textures that stay crisp at a low angle. Since 2.1.0, when the camera comes to rest the picture also settles into soft shading in corners and under furniture, which fades in over a moment and goes as soon as anything moves; photos and PNG screenshots get it too. It uses more graphics memory, and the sharper shadow is only redrawn when something that casts it, or the sun, moves. **Auto** never adds the settled shading, even on a computer with a mouse: choose **High** for it. |
 
 The choice takes effect at once. It's remembered on this device, in this browser, and isn't saved with the house or put in share links.
 

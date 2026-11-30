@@ -27,11 +27,11 @@ A right-click in 3D places no wall point: the right button pans the camera.
 ### Selecting and deleting walls
 
 - Click any wall in 3D, in any mode, to select it, or click or tap an interior wall on the 2D plan where no item is in the way. It's outlined, with a round handle on each end, and the Paint panel targets it, so the next colour you pick paints just that wall, on the side you clicked (see [[Building the house|Building-the-house]]). EXPLORE selects no walls on the plan.
-- **Demolish wall** in the Paint panel removes a selected interior wall. **Delete** (or Backspace) does the same.
+- **Demolish wall** in the Paint panel removes a selected interior wall. **Delete** (or Backspace) does the same. Since 2.1.0 the wall takes what stands on it: its doors and windows, a camera on it, and the pictures, mirrors, shelves and clocks hung on it, so nothing is left floating in the room. They're sold back like any removed item (see [[Budget|Budget]]), and the wall and its items go in one step: the notice says what went, for example "Removed the wall and its Door", with **Undo**. Anything another wall still holds where it stands stays.
 - **Delete** on an outside wall hides it instead, leaving that side open; bring it back from **Wall visibility** in the Paint panel.
 - **Esc** clears the selected wall.
 - The back wall of a recessed porch goes with the entrance: selecting it offers no **Demolish wall**, and **Delete** says to remove the entrance instead.
-- **Manage → Layout actions → 🧹 Clear interior walls** removes every interior wall on the floor after asking. It's disabled when there are none, and it keeps the back wall of a recessed entrance.
+- **Manage → Layout actions → 🧹 Clear interior walls** removes every interior wall on the floor after asking. It's disabled when there are none, and it keeps the back wall of a recessed entrance. The walls' doors, windows and decor go with them, sold back in the same step ("Removed the walls and the 4 items on them", with **Undo**).
 
 ### Moving walls
 
@@ -178,6 +178,8 @@ It works on rectangle zones and on those that follow their walls, and it stops a
 ### Zones and the porch
 
 A recessed porch is outside the house, so it isn't part of any room. A zone drawn across the front of the house stays a rectangle, but its tint stops at the porch and its area leaves the porch out, in the Zones panel, the Statistics panel, the plans and the exports.
+
+A stairwell isn't floor either. Since 2.1.0 a rectangle zone drawn over a stairwell leaves the stairwell's hole out of its area, as a zone that follows its walls always did, so the two agree for the same room: in the Zones panel, the Statistics panel, the room scores, the plans and the SVG and DXF exports.
 
 A zone that would be all porch isn't allowed. Drawn there, nothing is added; dragged there, it goes back when you let go. Either way a notice says "The porch is outside the house, so it can't be a zone." See [[Site and neighbours|Site-and-neighbours]].
 

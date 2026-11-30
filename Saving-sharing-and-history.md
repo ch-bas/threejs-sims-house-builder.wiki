@@ -104,7 +104,7 @@ To keep a friend's house beside yours rather than in its place, paste their link
 
 - at most one every five minutes while you edit;
 - one when you close the page;
-- one before anything replaces the whole house: keeping a copy of a shared house, loading a template, a saved layout or a received house, restoring another point, importing JSON, or loading another tab's version.
+- one before anything replaces the whole house: keeping a copy of a shared house, loading a template, a saved layout or a received house, restoring another point, importing JSON, loading another tab's version, starting a commission or the quick job in the game, or switching between Game and Home builder.
 
 Each row names the house it belongs to, says how long ago it was taken ("3 min ago", "2 h ago", "4 days ago") and what changed since the previous one (items and floors added or removed), with a thumbnail. The question **Restore** asks names the house and the time. The list leaves out a restore point that is the house on screen. **Restore** brings it back, and Undo reverses the restore.
 
@@ -159,9 +159,9 @@ Either way, a backup file is the copy that survives anything the browser does.
 
 ### Back up everything to one file
 
-**⬇ Back up all** downloads `house-builder-backup-<date>.json`: the house, saved layouts, restore points, kept versions, recovery copies, received houses, custom sets and settings. A saved layout that can't be read stays in the browser, and a notice says so. Keep this file somewhere safe: it's the only copy that survives clearing the browser's site data.
+**⬇ Back up all** downloads `house-builder-backup-<date>.json`: the house, saved layouts, restore points, kept versions, recovery copies, received houses, custom sets and settings, and since 2.1.0 your [[architect career|Architect-career]] and the other mode's house (the one Game or Home builder keeps while you're in the other). A saved layout that can't be read stays in the browser, and a notice says so. Keep this file somewhere safe: it's the only copy that survives clearing the browser's site data.
 
-Traced floor plans are in the file too, as pictures, even where this browser keeps them apart from the houses (see [Floor-plan images](#floor-plan-images) below), so the file stands alone. If one of them couldn't be read just then, the notice says so, and the backup isn't counted as done: reload and back up again.
+Traced floor plans are in the file too, every storey's, as pictures, even where this browser keeps them apart from the houses (see [Floor-plan images](#floor-plan-images) below), so the file stands alone. If one of them couldn't be read just then, the notice says so, and the backup isn't counted as done: reload and back up again.
 
 ### The backup reminder
 
@@ -176,7 +176,7 @@ Since 1.39.0 the editor reminds you to back up, quietly and at most once a week.
 
 ### Floor-plan images
 
-A traced floor plan (see [[Tracing a floor plan|Tracing-a-floor-plan]]) can be a few megabytes, and the browser's storage for houses is only about 5 MB. Since 1.39.0 the builder also keeps each floor-plan image in the browser's larger database (IndexedDB), and a save can then name the image instead of holding a copy of it:
+A traced floor plan (see [[Tracing a floor plan|Tracing-a-floor-plan]]), one per storey since 2.1.0, can be a few megabytes, and the browser's storage for houses is only about 5 MB. Since 1.39.0 the builder also keeps each floor-plan image in the browser's larger database (IndexedDB), and a save can then name the image instead of holding a copy of it:
 
 - **Where the browser keeps the site's storage** (Storage & backup says **Kept by the browser**), saves and saved layouts name the image, and copies of a house share the one stored image.
 - **Where it may be cleared**, saves still hold the image itself, as before, because a browser that clears the database but not the houses would lose the plan. Only when the house wouldn't fit any other way does the save name the image: better than not saving at all.
@@ -184,7 +184,7 @@ A traced floor plan (see [[Tracing a floor plan|Tracing-a-floor-plan]]) can be a
 - **The house on screen always has the picture**, and so does everything that leaves the browser: JSON exports, the backup file, and a recovered copy's **Download** in History. Share links never carry it.
 - If the image can't be read back when a house opens, the house opens anyway and **Build → Room Settings** says why: either it couldn't be read just now (reload to try again; the save still names it), or the browser has cleared it (restore a backup that has it, or upload the image again). **Remove Floor Plan** there clears the note.
 
-Nothing is ever deleted from the image store by the builder, so an older copy of a house in the library or in History still finds its image.
+Nothing is ever deleted from the image store by the builder, not even an image no house seems to name any more, so an older copy of a house in the library or in History, another tab, or an older version of the app still finds its image. Clearing the site's data in the browser is the only thing that removes them.
 
 ### Restoring adds, and never replaces
 
@@ -195,8 +195,26 @@ Nothing is ever deleted from the image store by the builder, so an older copy of
 - Kept versions come back as kept, up to the five-version limit.
 - Received houses, custom sets and restore points only fill the room left beside your own. Older restore points may give way to make room.
 - A setting is only written where none is stored.
+- The career: a browser with none takes the backup's; otherwise the finished houses this browser lacks are added, with their pay and reputation. Restoring the same file twice adds nothing the second time.
+- A Game or Home builder house goes back into that mode's place when that mode isn't the one on screen and has no house here yet. Otherwise it's added to **Saved Layouts** (unless it's already here), and the notice gives its name: "Your game house from the backup was added to Saved layouts as “…”."
 
 The notice afterwards says what was added and names whatever didn't fit, for example "Added 1 saved layout, 1 restore point. Nothing here was replaced or deleted." To open a single house rather than a backup, use **Import** in Layout actions, or drop the house file on the page.
+
+### Replacing from a backup, and Undo replace
+
+Since 2.1.0, **⬆ Replace…**, beside **Restore…**, makes this browser match a backup instead of adding to it: "Make this browser's saved layouts, received houses, sets and settings match a backup file". Use it when this browser should hold exactly what the file holds, for example to go back to a known state, where a restore would only add and leave the extra houses behind.
+
+1. Pick the backup file. The question, "Replace with “…”?", lists what will change, for example "2 saved layouts added, 1 saved layout overwritten, 3 saved layouts deleted, custom sets: 4 → 2". Press **Replace**. If this browser already matches the file, it says so and changes nothing.
+2. Before anything changes, a **safety copy** of everything the Replace will overwrite or delete is written to the browser's database (IndexedDB) and read back. If it can't be kept, nothing is replaced: "Nothing was replaced: this browser couldn't keep a safety copy first. Use Restore to add what's missing instead."
+3. The saved layouts, received houses, custom sets and settings are made to match the file. If the browser refuses a write part-way, everything written is put back as it was.
+
+What a Replace leaves alone:
+
+- **The open house** stays as it is; it keeps saving as usual.
+- **Restore points, kept versions and recovery copies** are kept. A Replace never drops restore points to make room: if the file doesn't fit beside them, nothing is replaced, and the notice says to delete some in Storage & backup or use Restore. It's also refused if it would leave no room for the autosave.
+- **The mode, your career and the other mode's house** stay this browser's own: the mode follows the house on screen, and the career and the parked house are never in a Replace's reach. The question and the notice say when the file holds them and leaves them out ("your architect career: a Replace keeps this browser's").
+
+Afterwards the notice says what changed, and **↩ Undo replace (…)**, with how long ago, appears in **Storage & backup**: it puts back everything the safety copy holds, after asking "Undo the Replace made 2 min ago?". Undoing takes a safety copy of what's there first too, so the button then reads **↩ Undo put-back** and can undo the undo. The three newest safety copies are kept.
 
 ## Working in two tabs
 
@@ -212,4 +230,4 @@ A house doesn't depend on the language you build it in. The autosave, the librar
 
 ## Moving houses between browsers
 
-Local storage belongs to one browser on one computer. To move a house, send yourself a share link, or export a JSON file and import it (or drop it on the page) on the other side. See [[Export and print|Export-and-print]]. To move everything, use **Back up all** and **Restore…** (see Storage & backup above).
+Local storage belongs to one browser on one computer. To move a house, send yourself a share link, or export a JSON file and import it (or drop it on the page) on the other side. See [[Export and print|Export-and-print]]. To move everything, use **Back up all** and **Restore…**, or **Replace…** to make the other browser match the file exactly (see Storage & backup above). Your architect career travels in the backup too.

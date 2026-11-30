@@ -51,7 +51,7 @@ The app is MIT-licensed. The site publishes [third-party-licenses.txt](https://c
 The card greets a returning visit only: a browser with a house you've built, opened after a version that added something. It doesn't show on a first visit (the start chooser does), when you open a shared link, or after a version that only fixed things, and it shows once per version: once closed, it waits for the next one. In EXPLORE or photo mode it waits until you're back in the editor. A tab still on the old version shows it only after it reloads into the new one. **View options → Help → New** opens it whenever you like. See [[Getting started|Getting-started]].
 
 **Which languages is the editor in?**
-English, German, Turkish, French, Simplified Chinese and Japanese, since 2.0.0. A first visit opens in your browser's language if it's one of these, and in English otherwise. To change it, open **View options** (the eye at the end of the mode panel's lower row) and press **EN**, **DE**, **TR**, **FR**, **中文** or **JA**; on a phone, View options is in the **⋯** tray. The choice is kept in this browser. See [[Getting started|Getting-started]].
+Nine: English, German, Turkish, French, Simplified Chinese and Japanese since 2.0.0, and Indonesian, Spanish and Brazilian Portuguese since 2.1.0. A first visit opens in your browser's language if it's one of these, and in English otherwise. To change it, pick it from the **Language** list in the **House menu** (the **🌐** button beside the house's name), or open **View options** (the eye at the end of the mode panel's lower row) and press **EN**, **DE**, **TR**, **FR**, **中文**, **JA**, **ID**, **ES** or **PT**; on a phone, View options is in the **⋯** tray. The choice is kept in this browser. See [[Getting started|Getting-started]].
 
 **Will switching language change my house?**
 No. Saves, share links, house files and backups are the same in every language: the names the editor makes up ("Ground Floor", "Sofa", "Untitled Home") are stored in English and shown translated, and names you typed stay as you typed them. A house built in German opens unchanged in Japanese, and a share link opens in the visitor's own language. See [Languages and your saves](Saving-sharing-and-history#languages-and-your-saves).
@@ -90,6 +90,23 @@ On an iPhone or iPad, yes: **Manage → Export / share → 📱 View in AR**, th
 
 **"A new version is ready": is my house safe if I press Reload?**
 Yes. **Reload** saves your latest change first and only then reloads; if the save fails it says so and doesn't reload. "This tab is on an older version" means another tab has already updated: reload this one too. See [[Getting started|Getting-started]].
+
+## The game
+
+**How do I switch between the game and the free builder?**
+Press the **🌐** button beside the house's name to open the **House menu**, and choose **Game** or **Home builder**. Each mode keeps its own house, so switching back brings yours back. Not in EXPLORE. See [[Architect career|Architect-career]].
+
+**Where did the plan exports, dimensions and Wi-Fi go?**
+The game hides the professional planning tools. Switch **Show every tool** on in the House menu, or play in **Home builder**, which always has them.
+
+**A catalogue tile is greyed out with "Lv 3".**
+Your architect level hasn't opened it yet. Hand over houses to earn reputation; the career screen in **Manage** says what the next level opens. Home builder has every item.
+
+**I handed over a house and was paid nothing.**
+The clients refused it: a house with no toilet, no way in from outside, a storey no stairs reach, nothing to cook or eat with, or nowhere to wash can't be lived in. A house already handed over, a copy of it, and a daily brief played again don't pay either.
+
+**Will a backup keep my career?**
+Yes. **Back up all** carries the career and both modes' houses; restoring it adds the finished houses this browser lacks. See [[Saving, sharing and history|Saving-sharing-and-history]].
 
 ## Editing
 
@@ -166,10 +183,10 @@ A section would stand in something already in the garden. Draw the run clear of 
 Yes. Name the room as a zone, then set a pattern and colour on its row in **Build → Zones**. See [[Rooms and zones|Rooms-and-zones]].
 
 **How do I make an L-shaped house?**
-**Build → Room Settings → House shape**. It takes a flat roof or none, so change a gable or hipped roof first. See [[Building the house|Building-the-house]].
+**Build → Room Settings → House shape**. Since 2.1.0 it takes any roof, flat, gable or hipped, but no dormers, so remove any dormers first. See [[Building the house|Building-the-house]].
 
-**I can't choose a gable or hipped roof.**
-The house is L-shaped. Pitched roofs only cover a rectangle for now, so dormers aren't available either. Set **House shape** back to **Rectangle** first.
+**I can't add a dormer.**
+Dormers need a gable or hipped roof on a rectangular house. On an L-shaped house **Add dormer** is greyed out: set **House shape** back to **Rectangle** first. A roof takes six dormers at most.
 
 **How do I make the roof steeper, or turn the ridge?**
 **Build → Roof**: the **Pitch** slider (with its angle in degrees) for a gable or hipped roof, and **Ridge** for a gable. Dormers move to the turned slopes and come back when you turn it back. See [[Roof and dormers|Roof-and-dormers]].
@@ -411,7 +428,7 @@ Add `?debug` to the address, for example `https://ch-bas.github.io/threejs-sims-
 ## Known limitations
 
 - The building is one footprint (2–20 m a side in Room Settings), a rectangle or an L with one corner cut out, with up to four floors. Rooms are made with interior walls inside it.
-- An L-shaped house takes a flat roof or none, and no dormers.
+- An L-shaped house takes no dormers.
 - Rooms aren't worked out on a floor with over 120 interior walls.
 - On a desktop, the walkthrough needs a click on the view to start looking around (pointer lock). Neighbours' houses are scenery you walk round, not into.
 - A large floor-plan image can fill the browser's storage on its own.
